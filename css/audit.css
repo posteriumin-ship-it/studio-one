@@ -1,0 +1,210 @@
+/* ============================================================
+   AUDIT PAGE — Web audit landing
+   Reuses kontakt-* hero, form, success, alt and close blocks.
+   Adds three new section types: intro (Za koga je),
+   includes (Free + Paid side-by-side), and pricing strip.
+   ============================================================ */
+
+/* ── Intro: "Za koga je audit" ───────────────
+   Editorial, two-column block. Left: short label + heading.
+   Right: three concise audience entries on hairlines —
+   matches the visual rhythm of kontakt-trust without copying it. */
+.audit-intro {
+  background: var(--bone);
+  padding: clamp(72px,9vw,140px) var(--gutter);
+  border-bottom: 1px solid rgba(10,10,10,.07);
+}
+.audit-intro__inner {
+  max-width: var(--max);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1.4fr;
+  gap: clamp(40px,7vw,120px);
+  align-items: start;
+}
+.audit-intro__label {
+  font-family: var(--font-mono);
+  font-size: var(--t-xs); letter-spacing: .22em; text-transform: uppercase;
+  opacity: .5;
+  margin-bottom: clamp(20px,2.5vw,28px);
+  display: flex; align-items: center; gap: 14px;
+}
+.audit-intro__label::before {
+  content: ""; width: 22px; height: 1px; background: currentColor; opacity: .6; flex-shrink: 0;
+}
+.audit-intro__title {
+  font-family: var(--font-serif); font-weight: 300;
+  font-size: clamp(28px,4vw,52px);
+  line-height: 1.05; letter-spacing: -.035em;
+  max-width: 18ch;
+}
+.audit-intro__title em { font-style: italic; opacity: .55; }
+.audit-intro__list { display: flex; flex-direction: column; }
+.audit-intro__item {
+  display: grid;
+  grid-template-columns: 52px 1fr;
+  gap: clamp(16px,2vw,24px);
+  padding: clamp(20px,2.6vw,28px) 0;
+  border-top: 1px solid rgba(10,10,10,.09);
+}
+.audit-intro__item:last-child { border-bottom: 1px solid rgba(10,10,10,.09); }
+.audit-intro__n {
+  font-family: var(--font-serif); font-weight: 300; font-style: italic;
+  font-size: clamp(28px,3.5vw,42px);
+  line-height: 1; letter-spacing: -.03em;
+  opacity: .18;
+}
+.audit-intro__h {
+  font-size: var(--t-base); letter-spacing: -.01em; font-weight: 400;
+  margin-bottom: 6px;
+}
+.audit-intro__t {
+  font-size: 14px; line-height: 1.6; opacity: .65; max-width: 52ch;
+}
+/* Mobile single-column collapse handled in css/responsive.css
+   under the AUDIT PAGE block. */
+
+/* ── Includes: "Šta uključuje" ───────────────
+   Two cards side-by-side. Free (light) + Paid (ink).
+   Same internal structure so both panels read at the same
+   pace. Ink card carries the conversion weight. */
+.audit-includes {
+  background: var(--fog);
+  padding: clamp(72px,9vw,140px) var(--gutter);
+}
+.audit-includes__inner { max-width: var(--max); margin: 0 auto; }
+.audit-includes__head {
+  display: flex; align-items: end; justify-content: space-between;
+  gap: clamp(20px,4vw,48px);
+  margin-bottom: clamp(40px,5vw,64px);
+  flex-wrap: wrap;
+}
+.audit-includes__label {
+  font-family: var(--font-mono);
+  font-size: var(--t-xs); letter-spacing: .22em; text-transform: uppercase;
+  opacity: .5;
+  display: flex; align-items: center; gap: 14px;
+}
+.audit-includes__label::before {
+  content: ""; width: 22px; height: 1px; background: currentColor; opacity: .6;
+}
+.audit-includes__sub {
+  font-size: 13px; line-height: 1.6; opacity: .6; max-width: 42ch;
+}
+.audit-includes__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(20px,3vw,36px);
+}
+/* Mobile single-column collapse handled in css/responsive.css
+   under the AUDIT PAGE block. */
+
+.audit-card {
+  background: var(--bone);
+  padding: clamp(28px,3.5vw,44px);
+  display: flex; flex-direction: column;
+  border: 1px solid rgba(10,10,10,.06);
+}
+.audit-card--ink {
+  background: var(--ink);
+  color: var(--bone);
+  border-color: var(--ink);
+}
+.audit-card__kicker {
+  font-family: var(--font-mono); font-size: 10px;
+  letter-spacing: .22em; text-transform: uppercase;
+  opacity: .42;
+  margin-bottom: clamp(14px,2vw,20px);
+}
+.audit-card__title {
+  font-family: var(--font-serif); font-weight: 300;
+  font-size: clamp(22px,2.6vw,32px);
+  line-height: 1.1; letter-spacing: -.03em;
+  margin-bottom: clamp(8px,1vw,12px);
+}
+.audit-card__price {
+  font-family: var(--font-serif); font-weight: 300; font-style: italic;
+  font-size: clamp(20px,2.2vw,28px);
+  letter-spacing: -.02em;
+  opacity: .55;
+  margin-bottom: clamp(18px,2.5vw,28px);
+}
+.audit-card__list {
+  display: flex; flex-direction: column;
+  margin-bottom: clamp(20px,2.5vw,28px);
+}
+.audit-card__list li {
+  display: flex; gap: 14px;
+  padding: 12px 0;
+  font-size: 14px; line-height: 1.5; letter-spacing: -.005em;
+  opacity: .82;
+  border-top: 1px solid rgba(10,10,10,.08);
+}
+.audit-card__list li::before {
+  content: "·";
+  font-family: var(--font-serif);
+  opacity: .5;
+  width: 8px; flex-shrink: 0;
+  line-height: 1.4;
+}
+.audit-card--ink .audit-card__list li {
+  border-top-color: rgba(246,243,238,.1);
+  opacity: .85;
+}
+.audit-card__foot {
+  margin-top: auto;
+  padding-top: clamp(14px,2vw,20px);
+  font-family: var(--font-mono); font-size: 10px;
+  letter-spacing: .18em; text-transform: uppercase;
+  opacity: .5;
+  display: flex; align-items: center; gap: 10px;
+}
+.audit-card__foot-dot {
+  width: 6px; height: 6px; border-radius: 50%;
+  background: var(--accent);
+  flex-shrink: 0;
+  box-shadow: 0 0 0 4px rgba(195,247,58,.12);
+}
+
+/* ── Pricing strip: cena + isporuka ──────────
+   Calm, single-line block reinforcing the public price and
+   delivery promise just before the form. Mirrors the spacing
+   logic of marquee/manifesto strips already in the system. */
+.audit-pricing {
+  background: var(--bone);
+  padding: clamp(40px,5vw,64px) var(--gutter);
+  border-top: 1px solid rgba(10,10,10,.07);
+  border-bottom: 1px solid rgba(10,10,10,.07);
+}
+.audit-pricing__inner {
+  max-width: var(--max);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: clamp(20px,4vw,56px);
+  align-items: end;
+}
+.audit-pricing__cell { display: flex; flex-direction: column; gap: 10px; }
+.audit-pricing__label {
+  font-family: var(--font-mono); font-size: 10px;
+  letter-spacing: .22em; text-transform: uppercase;
+  opacity: .42;
+}
+.audit-pricing__value {
+  font-family: var(--font-serif); font-weight: 300;
+  font-size: clamp(26px,3.2vw,40px);
+  line-height: 1; letter-spacing: -.03em;
+}
+.audit-pricing__value em { font-style: italic; opacity: .55; }
+.audit-pricing__note {
+  font-size: 13px; line-height: 1.55; opacity: .55;
+  max-width: 32ch;
+}
+/* Mobile single-column collapse + small-mobile typography
+   handled in css/responsive.css under the AUDIT PAGE block. */
+
+/* ── Form section heading override (audit only) ──
+   The audit form is shorter than kontakt — single section.
+   We reuse the same .kontakt-form classes but tighten the
+   top spacing so the label sits closer to the hero. */
+.audit-form-wrap { padding-top: clamp(8px,1vw,16px); }

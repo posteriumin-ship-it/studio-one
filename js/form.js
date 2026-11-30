@@ -39,29 +39,33 @@
     emailJoin  : ' na '
   };
 
-  var FALLBACK_EMAIL   = 'posterium.in@gmail.com';
+  var FALLBACK_EMAIL   = 'hello@studio-one.rs';
   var MAILTO_SUBJECT   = isEN ? 'Project inquiry — Studio One'
                               : 'Upit za projekat — Studio One';
   var FIELD_LABELS     = isEN ? {
-    name    : 'Full name',
-    email   : 'Email address',
-    company : 'Brand or company name',
-    website : 'Existing website link',
-    service : 'Requested service',
-    message : 'Project description',
-    timeline: 'Timeline',
-    budget  : 'Rough investment'
+    name      : 'Full name',
+    email     : 'Email address',
+    company   : 'Brand or company name',
+    website   : 'Existing website link',
+    service   : 'Requested service',
+    package_interest: 'Package interest',
+    audit_type: 'Audit type',
+    message   : 'Project description',
+    timeline  : 'Timeline',
+    budget    : 'Rough investment'
   } : {
-    name    : 'Ime i prezime',
-    email   : 'Email adresa',
-    company : 'Naziv brenda ili firme',
-    website : 'Link postojećeg sajta',
-    service : 'Koja usluga vas zanima',
-    message : 'Kratki opis projekta',
-    timeline: 'Okvirni rok',
-    budget  : 'Okvirna investicija'
+    name      : 'Ime i prezime',
+    email     : 'Email adresa',
+    company   : 'Naziv brenda ili firme',
+    website   : 'Link postojećeg sajta',
+    service   : 'Koja usluga vas zanima',
+    package_interest: 'Interesovanje za paket',
+    audit_type: 'Tip audit-a',
+    message   : 'Kratki opis projekta',
+    timeline  : 'Okvirni rok',
+    budget    : 'Okvirna investicija'
   };
-  var MAILTO_FIELD_ORDER = ['name', 'email', 'company', 'website', 'service', 'message', 'timeline', 'budget'];
+  var MAILTO_FIELD_ORDER = ['name', 'email', 'company', 'website', 'service', 'package_interest', 'message', 'timeline', 'budget'];
   var META_FIELDS = {
     _gotcha     : true,
     subject     : true,
@@ -73,6 +77,27 @@
     'REPLACE_WITH_SR_FORM_ID',
     'REPLACE_WITH_EN_FORM_ID'
   ];
+  var PACKAGE_OPTIONS = isEN ? {
+    starter: { label: 'One Page / Starter (from €490)', budgetId: 'b-start' },
+    'one-page-starter': { label: 'One Page / Starter (from €490)', budgetId: 'b-start' },
+    business: { label: 'Business Website (from €890)', budgetId: 'b-business' },
+    'business-website': { label: 'Business Website (from €890)', budgetId: 'b-business' },
+    growth: { label: 'Growth Website (from €1,490)', budgetId: 'b-mid' },
+    'growth-website': { label: 'Growth Website (from €1,490)', budgetId: 'b-mid' },
+    signature: { label: 'Signature / Custom (from €2,490)', budgetId: 'b-premium' },
+    custom: { label: 'Signature / Custom (from €2,490)', budgetId: 'b-premium' },
+    'signature-custom': { label: 'Signature / Custom (from €2,490)', budgetId: 'b-premium' }
+  } : {
+    starter: { label: 'One Page / Starter (od 490 €)', budgetId: 'b-start' },
+    'one-page-starter': { label: 'One Page / Starter (od 490 €)', budgetId: 'b-start' },
+    business: { label: 'Business Website (od 890 €)', budgetId: 'b-business' },
+    'business-website': { label: 'Business Website (od 890 €)', budgetId: 'b-business' },
+    growth: { label: 'Growth Website (od 1.490 €)', budgetId: 'b-mid' },
+    'growth-website': { label: 'Growth Website (od 1.490 €)', budgetId: 'b-mid' },
+    signature: { label: 'Signature / Custom (od 2.490 €)', budgetId: 'b-premium' },
+    custom: { label: 'Signature / Custom (od 2.490 €)', budgetId: 'b-premium' },
+    'signature-custom': { label: 'Signature / Custom (od 2.490 €)', budgetId: 'b-premium' }
+  };
 
   /* ── Validation helpers ──────────────────── */
   function isValidEmail(v) {
@@ -116,6 +141,57 @@
     input.addEventListener('input', function() { clearError(input); });
     input.addEventListener('change', function() { clearError(input); });
   });
+
+  function normalizePackageParam(value) {
+    return String(value || '')
+      .trim()
+      .toLowerCase()
+      .replace(/[_\s/]+/g, '-')
+      .replace(/[^a-z0-9-]+/g, '')
+      .replace(/-+/g, '-')
+      .replace(/^-|-$/g, '');
+  }
+
+  function ensurePackageInterestField() {
+    var field = form.querySelector('[name="package_interest"]');
+    if (field) return field;
+
+    field = document.createElement('input');
+    field.type = 'hidden';
+    field.name = 'package_interest';
+    field.id = 'packageInterest';
+    form.appendChild(field);
+    return field;
+  }
+
+  function initPackageInterest() {
+    var rawPackage = '';
+
+    try {
+      var params = new URLSearchParams(window.location.search);
+      rawPackage = params.get('paket') || params.get('package') || '';
+    } catch (e) {
+      rawPackage = '';
+    }
+
+    var normalizedPackage = normalizePackageParam(rawPackage);
+    if (!normalizedPackage) return;
+
+    var option = PACKAGE_OPTIONS[normalizedPackage];
+    if (!option) {
+      ensurePackageInterestField().value = rawPackage.trim();
+      return;
+    }
+
+    ensurePackageInterestField().value = option.label;
+
+    var budgetInput = option.budgetId ? document.getElementById(option.budgetId) : null;
+    if (budgetInput && budgetInput.name === 'budget') {
+      budgetInput.checked = true;
+    }
+  }
+
+  initPackageInterest();
 
   /* ── Validate all fields ─────────────────── */
   function validate() {

@@ -45,6 +45,7 @@
   letter-spacing: -.03em;
   display: inline-flex; align-items: center; gap: 8px;
   color: var(--nav-fg);
+  min-height: 44px;
 }
 .nav__logo-dot {
   width: 7px; height: 7px; border-radius: 50%;
@@ -106,8 +107,8 @@ body[data-dark-hero] .nav:not(.is-scrolled) {
   display: none;                       /* Shown at ≤767px */
   flex-direction: column;
   justify-content: space-between;
-  width: 28px; height: 14px;
-  padding: 0;
+  width: 44px; height: 44px;
+  padding: 15px 8px;
   background: none; border: 0;
   cursor: pointer;
 }

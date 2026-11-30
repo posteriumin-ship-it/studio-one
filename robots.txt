@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 
 # Update this if the final production domain differs from studioone.rs.
-Sitemap: https://studioone.rs/sitemap.xml
+Sitemap: https://studio-one.rs/sitemap.xml

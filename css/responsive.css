@@ -92,14 +92,18 @@ body {
   /* Touch-friendly tap targets */
   .btn-primary,
   .btn-accent,
+  .btn-primary-light,
   .btn-outline-light,
   .nav__cta,
+  .nav__logo,
+  .nav__burger,
   .pkg-sel__item,
   .filter__tab {
     min-height: 44px;
   }
   .btn-primary,
   .btn-accent,
+  .btn-primary-light,
   .btn-outline-light {
     padding: 14px 24px;
   }
@@ -177,6 +181,8 @@ body {
      on short phones without crowding the marquee below.
   */
   .hero {
+    min-height: auto;
+    justify-content: flex-start;
     padding-top: calc(56px + clamp(24px,5vw,44px));
     padding-bottom: clamp(48px,8vw,80px);
   }
@@ -194,6 +200,10 @@ body {
   /* hero__bottom already 1col at 768px via hero.css */
   .hero__actions {
     gap: 12px;
+  }
+  .hero__actions .btn-ghost {
+    min-height: 44px;
+    justify-content: center;
   }
 
   /* ── Marquee ──────────────────────────────── */
@@ -567,6 +577,7 @@ body {
   .svc-nav__item {
     font-size: 10px;
     letter-spacing: .12em;
+    min-height: 44px;
   }
 
   /* ── Service sections ─────────────────────── */
@@ -822,6 +833,17 @@ body {
     padding: 10px 14px;
   }
 
+  .proof-card__link,
+  .proof__cta,
+  .svc-card__link,
+  .svc-text__cta,
+  .pkg-teaser__cta,
+  .work-card__cta,
+  .faq-home__more {
+    min-height: 44px;
+    align-items: center;
+  }
+
   /* ── Submit area ──────────────────────────── */
   .kontakt-submit {
     flex-direction: column;
@@ -900,6 +922,69 @@ body {
   }
   .kontakt-close__title {
     font-size: clamp(24px,7vw,40px);
+  }
+
+
+  /* ══ AUDIT PAGE ═════════════════════════════════════════ */
+
+  /* ── Intro: "Za koga je" ──────────────────── */
+  /* Two-column layout collapses to a single readable column,
+     matching the kontakt-hero collapse pattern at the same
+     breakpoint. */
+  .audit-intro {
+    padding: clamp(52px,7vw,80px) var(--gutter);
+  }
+  .audit-intro__inner {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+  .audit-intro__title {
+    max-width: none;
+    font-size: clamp(26px,7vw,40px);
+  }
+  .audit-intro__item {
+    grid-template-columns: 40px 1fr;
+    padding: clamp(16px,4vw,22px) 0;
+  }
+  .audit-intro__n {
+    font-size: clamp(24px,7vw,32px);
+  }
+
+  /* ── Includes: free + paid cards ──────────── */
+  /* Stack the two cards vertically. The dark (paid) card
+     keeps its visual weight; ordering stays Free → Paid so
+     the page reads cheapest-option-first on mobile. */
+  .audit-includes {
+    padding: clamp(52px,7vw,80px) var(--gutter);
+  }
+  .audit-includes__grid {
+    grid-template-columns: 1fr;
+  }
+  .audit-includes__head {
+    margin-bottom: clamp(32px,5vw,48px);
+  }
+  .audit-card {
+    padding: clamp(24px,5vw,32px);
+  }
+  .audit-card__title {
+    font-size: clamp(22px,6vw,28px);
+  }
+  .audit-card__list li {
+    font-size: 13.5px;
+  }
+
+  /* ── Pricing strip ────────────────────────── */
+  /* Three-column strip stacks; row gap dominates over the
+     desktop column gap. */
+  .audit-pricing {
+    padding: clamp(36px,6vw,56px) var(--gutter);
+  }
+  .audit-pricing__inner {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+  .audit-pricing__value {
+    font-size: clamp(24px,7vw,34px);
   }
 
 }
@@ -1093,5 +1178,15 @@ body {
   .faq-body .faq__q h3 {
     font-size: 14px;
   }
+
+
+  /* ══ AUDIT PAGE ═════════════════════════════════════════ */
+
+  /* Small-mobile typography tightening for new audit sections.
+     Keeps headline weights legible without overflow at ≤479px. */
+  .audit-intro__title  { font-size: clamp(24px, 7vw, 36px); }
+  .audit-card__title   { font-size: clamp(20px, 6vw, 28px); }
+  .audit-pricing__value{ font-size: clamp(22px, 7vw, 32px); }
+  .audit-pricing__cell { gap: 6px; }
 
 }

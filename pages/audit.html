@@ -1,0 +1,508 @@
+<!doctype html>
+<html lang="sr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Web Audit — Studio One</title>
+  <meta name="description" content="Pošaljite link sajta i dobićete strukturiran web audit sa konkretnim popravkama. Besplatni 10-minutni snimak ili pun audit za 350 €, isporuka u 5 radnih dana." />
+  <link rel="canonical" href="https://studio-one.rs/pages/audit.html" />
+  <link rel="alternate" hreflang="sr" href="https://studio-one.rs/pages/audit.html" />
+  <meta property="og:title" content="Web Audit — Studio One" />
+  <meta property="og:description" content="Pošaljite link sajta i dobićete strukturiran web audit sa konkretnim popravkama. Besplatni 10-minutni snimak ili pun audit za 350 €, isporuka u 5 radnih dana." />
+  <meta property="og:url" content="https://studio-one.rs/pages/audit.html" />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Web Audit — Studio One" />
+  <meta name="twitter:description" content="Pošaljite link sajta i dobićete strukturiran web audit sa konkretnim popravkama. Besplatni 10-minutni snimak ili pun audit za 350 €, isporuka u 5 radnih dana." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,ital,wght@9..144,0,300;9..144,0,400;9..144,1,300;9..144,1,400&family=Inter+Tight:wght@300;400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+
+  <link rel="stylesheet" href="../css/tokens.css">
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/animations.css">
+  <link rel="stylesheet" href="../css/nav.css">
+  <link rel="stylesheet" href="../css/misc.css">
+  <link rel="stylesheet" href="../css/kontakt.css">
+  <link rel="stylesheet" href="../css/audit.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body class="page-audit lang-sr" data-dark-hero>
+
+  <!-- ── CURSOR ─────────────────────────────── -->
+  <div class="c-ring" id="cRing"></div>
+  <div class="c-dot"  id="cDot"></div>
+
+  <!-- ── NAVIGATION ────────────────────────── -->
+  <nav class="nav" id="nav" aria-label="Glavna navigacija">
+    <a href="../index.html" class="nav__logo" aria-label="Studio One — naslovna">
+      <span class="nav__logo-dot" aria-hidden="true"></span>Studio One
+    </a>
+
+    <div class="nav__links">
+      <a href="usluge.html">Usluge</a>
+      <a href="audit.html" class="nav__link--active">Audit</a>
+      <a href="radovi.html">Radovi</a>
+      <a href="faq.html">FAQ</a>
+      <a href="kontakt.html">Kontakt</a>
+    </div>
+
+    <div class="nav__lang" aria-label="Jezik">
+      <span class="nav__lang-item is-active" aria-current="true">SR</span>
+      <span class="nav__lang-sep" aria-hidden="true">·</span>
+      <a href="../en/index.html" class="nav__lang-item" hreflang="en">EN</a>
+    </div>
+
+    <a href="kontakt.html" class="nav__cta" data-cursor="book">Zakaži poziv</a>
+
+    <button
+      class="nav__burger"
+      id="navBurger"
+      type="button"
+      aria-label="Otvori meni"
+      aria-expanded="false"
+      aria-controls="navMobile">
+      <span aria-hidden="true"></span>
+      <span aria-hidden="true"></span>
+      <span aria-hidden="true"></span>
+    </button>
+  </nav>
+
+  <nav class="nav__mobile" id="navMobile" aria-label="Mobilni meni" aria-hidden="true">
+    <a href="usluge.html">Usluge</a>
+    <a href="audit.html">Audit</a>
+    <a href="radovi.html">Radovi</a>
+    <a href="faq.html">FAQ</a>
+    <a href="kontakt.html">Kontakt</a>
+
+    <div class="nav__mobile-lang" aria-label="Jezik">
+      <span class="nav__lang-item is-active" aria-current="true">SR</span>
+      <span class="nav__lang-sep" aria-hidden="true">·</span>
+      <a href="../en/index.html" class="nav__lang-item" hreflang="en">EN</a>
+    </div>
+
+    <a href="kontakt.html" class="nav__mobile-cta">Zakaži poziv →</a>
+  </nav>
+
+  <!-- ══════════════════════════════════════════
+       HERO — dark
+  ══════════════════════════════════════════════ -->
+  <section class="kontakt-hero">
+    <div class="kontakt-hero__inner">
+
+      <!-- Levo: headline -->
+      <div>
+        <p class="kontakt-hero__label reveal">— Web Audit</p>
+        <h1 class="kontakt-hero__title reveal-clip">
+          <span>Pošaljite sajt.</span>
+          <span>Vraćamo ga sa popravkama.</span>
+        </h1>
+        <p class="kontakt-hero__sub reveal-blur">
+          Web audit je strukturiran pregled vašeg sajta — tehnika, UX, konverzija, mobilni prikaz, brzina i poruka. Bez nagađanja, bez generičkih saveta. Konkretna lista šta da se popravi i kojim redom.
+        </p>
+      </div>
+
+      <!-- Desno: "Na prvi pogled" trust list -->
+      <div class="kontakt-hero__right reveal reveal-d2">
+        <p class="kontakt-trust__label">Na prvi pogled</p>
+        <ul class="kontakt-trust">
+          <li>
+            <span class="kontakt-trust__n">01</span>
+            <span class="kontakt-trust__t">Besplatni 10-minutni Loom snimak</span>
+          </li>
+          <li>
+            <span class="kontakt-trust__n">02</span>
+            <span class="kontakt-trust__t">Pun audit · 350 € · 5 radnih dana</span>
+          </li>
+          <li>
+            <span class="kontakt-trust__n">03</span>
+            <span class="kontakt-trust__t">Podaci ostaju između nas — bez deljenja</span>
+          </li>
+        </ul>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       INTRO — Za koga je audit
+  ══════════════════════════════════════════════ -->
+  <section class="audit-intro">
+    <div class="audit-intro__inner">
+
+      <div class="reveal">
+        <p class="audit-intro__label">Za koga je</p>
+        <h2 class="audit-intro__title">
+          Audit ima smisla kada postoji <em>sajt koji već nešto radi</em> — ali ne radi dovoljno.
+        </h2>
+      </div>
+
+      <div class="audit-intro__list reveal reveal-d2">
+        <div class="audit-intro__item">
+          <span class="audit-intro__n">01</span>
+          <div>
+            <div class="audit-intro__h">Vlasnici e-commerce prodavnica</div>
+            <p class="audit-intro__t">Shopify, WooCommerce ili custom — ako sumnjate da gubite korpe u checkout-u, audit pokazuje gde i koliko.</p>
+          </div>
+        </div>
+        <div class="audit-intro__item">
+          <span class="audit-intro__n">02</span>
+          <div>
+            <div class="audit-intro__h">Klinike, ordinacije i specijalistički centri</div>
+            <p class="audit-intro__t">Kada booking flow ili kontakt forma rade ispod nivoa same usluge — audit otkriva tačke trenja koje smanjuju zakazivanja.</p>
+          </div>
+        </div>
+        <div class="audit-intro__item">
+          <span class="audit-intro__n">03</span>
+          <div>
+            <div class="audit-intro__h">B2B firme sa sajtom starijim od 3 godine</div>
+            <p class="audit-intro__t">Sajt koji nije ažuriran godinama obično ima više skrivenih troškova nego što vlasnik vidi — od mobilnih problema do nedostatka jasnih trust signala.</p>
+          </div>
+        </div>
+        <div class="audit-intro__item">
+          <span class="audit-intro__n">04</span>
+          <div>
+            <div class="audit-intro__h">Pre redizajna ili većeg projekta</div>
+            <p class="audit-intro__t">Audit pre redizajna sprečava da se ponovo plati za iste greške. Daje pisanu osnovu sa kojom ulazite u sledeći projekat.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       INCLUDES — Šta uključuje
+  ══════════════════════════════════════════════ -->
+  <section class="audit-includes">
+    <div class="audit-includes__inner">
+
+      <div class="audit-includes__head reveal">
+        <p class="audit-includes__label">Šta uključuje</p>
+        <p class="audit-includes__sub">Dva načina za početak — kratak besplatan snimak da vidite kako razmišljamo, ili pun audit kao osnovu za odluke.</p>
+      </div>
+
+      <div class="audit-includes__grid">
+
+        <!-- Free 10-min Loom audit -->
+        <article class="audit-card reveal">
+          <p class="audit-card__kicker">01 · Besplatni snimak</p>
+          <h3 class="audit-card__title">10-minutni Loom audit</h3>
+          <p class="audit-card__price">0 €</p>
+
+          <ul class="audit-card__list">
+            <li>Snimak ekrana sa glasom — pregled vašeg sajta uživo</li>
+            <li>Tri konkretna problema koja vidimo u prvih 10 minuta</li>
+            <li>Jedan brzi predlog koji se može uraditi odmah</li>
+            <li>Email sa linkom na snimak i kratkom napomenom</li>
+            <li>Bez prodaje i bez naknadnog kontakta ako ne odgovara</li>
+          </ul>
+
+          <div class="audit-card__foot">
+            <span class="audit-card__foot-dot" aria-hidden="true"></span>
+            Isporuka: do 48 sati
+          </div>
+        </article>
+
+        <!-- Paid full audit -->
+        <article class="audit-card audit-card--ink reveal reveal-d2">
+          <p class="audit-card__kicker">02 · Pun audit</p>
+          <h3 class="audit-card__title">Strukturiran web audit</h3>
+          <p class="audit-card__price">350 €</p>
+
+          <ul class="audit-card__list">
+            <li>Tehnički pregled — performanse, kod, mobilni, brzina</li>
+            <li>UX i konverzija — flow, forme, navigacija, CTA</li>
+            <li>Poruka i copy — jasnoća, hijerarhija, trust signali</li>
+            <li>Prioritetna lista popravki sa procenom napora i uticaja</li>
+            <li>Pisana isporuka u Notion-u (ili PDF na zahtev)</li>
+            <li>30-minutni walkthrough call kada je dokument spreman</li>
+          </ul>
+
+          <div class="audit-card__foot">
+            <span class="audit-card__foot-dot" aria-hidden="true"></span>
+            Isporuka: 5 radnih dana
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       PRICING STRIP — Cena i isporuka
+  ══════════════════════════════════════════════ -->
+  <section class="audit-pricing reveal">
+    <div class="audit-pricing__inner">
+      <div class="audit-pricing__cell">
+        <span class="audit-pricing__label">Pun audit</span>
+        <span class="audit-pricing__value">350 <em>€</em></span>
+        <span class="audit-pricing__note">Fiksna cena · Definisan obim · Bez skrivenih stavki</span>
+      </div>
+      <div class="audit-pricing__cell">
+        <span class="audit-pricing__label">Isporuka</span>
+        <span class="audit-pricing__value">5 <em>radnih dana</em></span>
+        <span class="audit-pricing__note">Od trenutka uplate do predaje dokumenta i walkthrough call-a</span>
+      </div>
+      <div class="audit-pricing__cell">
+        <span class="audit-pricing__label">Ako krenemo dalje</span>
+        <span class="audit-pricing__value">Audit <em>ide u plus</em></span>
+        <span class="audit-pricing__note">Ako u 30 dana krenemo na implementaciju, cena audita se odbija od projekta</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       FORMA — Pošalji sajt na audit
+  ══════════════════════════════════════════════ -->
+  <section class="kontakt-main">
+    <div class="kontakt-main__inner">
+
+      <!-- ── Forma ─────────────────────────── -->
+      <div class="reveal audit-form-wrap">
+        <!-- Success state (shown after JS submit) -->
+        <div class="kontakt-success" id="kontaktSuccess" aria-live="polite">
+          <p class="kontakt-success__label">— Primljeno</p>
+          <h2 class="kontakt-success__title">Vaš upit je stigao.</h2>
+          <p class="kontakt-success__text">
+            Pregledamo sajt i javljamo se u roku od <strong>1–2 radna dana</strong> sa potvrdom termina i sledećim korakom<span class="kontakt-success__email" id="kontaktSuccessEmail"></span>.
+          </p>
+          <div class="kontakt-success__next">
+            <p class="kontakt-success__next-label">U međuvremenu</p>
+            <div class="kontakt-success__links">
+              <a href="usluge.html" data-cursor="explore">Pogledajte usluge →</a>
+              <a href="radovi.html" data-cursor="explore">Pogledajte radove →</a>
+              <a href="../index.html" data-cursor="explore">Nazad na početnu →</a>
+            </div>
+          </div>
+        </div>
+
+        <form
+          class="kontakt-form"
+          id="kontaktForm"
+          action="https://formspree.io/f/meevlpzw"
+          method="POST"
+          novalidate
+        >
+          <!-- Honeypot — hidden from users, filled only by bots -->
+          <input type="text" class="kontakt-honey" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" />
+          <input type="hidden" name="subject" value="Studio One — Audit upit" />
+          <input type="hidden" name="form_locale" value="sr" />
+          <input type="hidden" name="form_page" value="/pages/audit.html" />
+
+          <!-- ─── Sekcija: Audit upit ─────────── -->
+          <p class="kontakt-formhead">
+            <span class="kontakt-formhead__n">01</span>
+            Pošaljite sajt na audit
+          </p>
+
+          <!-- Ime + Email -->
+          <div class="kontakt-form__row">
+            <div class="kontakt-field">
+              <label class="kontakt-field__label" for="ime">Ime i prezime</label>
+              <input
+                class="kontakt-input" id="ime" name="name" type="text"
+                placeholder="Vaše ime" autocomplete="name" required
+              />
+            </div>
+            <div class="kontakt-field">
+              <label class="kontakt-field__label" for="email">Email adresa</label>
+              <input
+                class="kontakt-input" id="email" name="email" type="email"
+                placeholder="hello@vašafirma.rs" autocomplete="email" required
+              />
+            </div>
+          </div>
+
+          <!-- Link sajta (puna širina) -->
+          <div class="kontakt-field">
+            <label class="kontakt-field__label" for="sajt">Link sajta koji šaljete na audit</label>
+            <input
+              class="kontakt-input" id="sajt" name="website" type="url"
+              placeholder="https://" required
+            />
+            <span class="kontakt-field__hint">
+              Pun URL sa "https://". Ako još nije live, link na staging je u redu.
+            </span>
+          </div>
+
+          <!-- Tip audit-a — pill selector -->
+          <div class="kontakt-field">
+            <span class="kontakt-field__label">Koja varijanta vas zanima</span>
+            <div class="kontakt-pills" role="group" aria-label="Tip audit-a">
+              <input class="kontakt-pill" type="radio" name="audit_type" id="at-free" value="Besplatan 10-min Loom snimak" checked />
+              <label for="at-free">Besplatan 10-min</label>
+
+              <input class="kontakt-pill" type="radio" name="audit_type" id="at-paid" value="Pun audit · 350 €" />
+              <label for="at-paid">Pun audit · 350 €</label>
+
+              <input class="kontakt-pill" type="radio" name="audit_type" id="at-unsure" value="Nisam siguran/sigurna" />
+              <label for="at-unsure">Nisam siguran/sigurna</label>
+            </div>
+          </div>
+
+          <!-- Glavna briga (textarea) -->
+          <div class="kontakt-field">
+            <label class="kontakt-field__label" for="briga">Šta vas konkretno muči</label>
+            <textarea
+              class="kontakt-input kontakt-textarea"
+              id="briga" name="message"
+              placeholder="Npr. mobilna verzija, brzina, slabe konverzije, booking flow, checkout, zastareli izgled..."
+              required
+            ></textarea>
+            <span class="kontakt-field__hint">
+              Jedna do dve rečenice su dovoljne — ostalo otkrivamo u audit-u.
+            </span>
+          </div>
+
+          <!-- ─── Submit ─────────────────────── -->
+          <div class="kontakt-submit">
+            <button type="submit" class="btn-primary" data-cursor="send">
+              <span class="btn-label">Pošalji sajt na audit</span>
+              <span class="btn-arrow" aria-hidden="true">→</span>
+            </button>
+            <div class="kontakt-submit__meta">
+              <p class="kontakt-submit__note">
+                Po prijemu vam javljamo da li je realno započeti odmah ili predlažemo termin u sledećih 7–10 dana.
+              </p>
+              <p class="kontakt-submit__privacy">
+                <span class="kontakt-submit__privacy-dot" aria-hidden="true"></span>
+                Podaci ostaju između nas — bez newslettera i bez deljenja.
+              </p>
+            </div>
+          </div>
+
+        </form>
+      </div>
+
+      <!-- ── Info blok ─────────────────────── -->
+      <div class="kontakt-info reveal reveal-d2">
+        <h2 class="kontakt-info__title">Kako izgleda<br>sledeći korak</h2>
+        <div class="kontakt-steps">
+          <div class="kontakt-step">
+            <div class="kontakt-step__n">01</div>
+            <div class="kontakt-step__body">
+              <div class="kontakt-step__title">Primamo vaš upit</div>
+              <p class="kontakt-step__text">Otvaramo sajt, pregledamo osnovne stvari, procenjujemo realan obim audit-a.</p>
+            </div>
+          </div>
+          <div class="kontakt-step">
+            <div class="kontakt-step__n">02</div>
+            <div class="kontakt-step__body">
+              <div class="kontakt-step__title">Potvrđujemo termin</div>
+              <p class="kontakt-step__text">U roku od 1–2 radna dana javljamo da li krećemo odmah, ili dogovaramo termin u sledećih 7–10 dana.</p>
+            </div>
+          </div>
+          <div class="kontakt-step">
+            <div class="kontakt-step__n">03</div>
+            <div class="kontakt-step__body">
+              <div class="kontakt-step__title">Isporuka audita</div>
+              <p class="kontakt-step__text">Pisani dokument sa prioritetnom listom popravki, plus 30-min walkthrough call — sve u 5 radnih dana od potvrđenog termina.</p>
+            </div>
+          </div>
+        </div>
+        <div class="kontakt-info__note">
+          Što jasnije opišete šta vas najviše muči, lakše vam vraćamo audit koji se može odmah koristiti.
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       REASSURANCE
+  ══════════════════════════════════════════════ -->
+  <div class="kontakt-reassurance reveal">
+    <div class="kontakt-reassurance__inner">
+      <p class="kontakt-reassurance__text">
+        Ne pišemo generičke audit izveštaje. Svaki dokument je vezan za konkretan sajt i konkretne odluke koje treba doneti — ono što se radi sutra, ne za pola godine.
+      </p>
+      <div class="kontakt-reassurance__meta">
+        Isporuka u roku od<br>5 radnih dana
+      </div>
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════════════════
+       ALT KONTAKT
+  ══════════════════════════════════════════════ -->
+  <div class="kontakt-alt">
+    <div class="kontakt-alt__inner">
+      <div>
+        <p class="kontakt-alt__label">Ili nam pišite direktno</p>
+        <a href="mailto:hello@studio-one.rs?subject=Studio%20One%20%E2%80%94%20Audit%20upit" class="kontakt-alt__email" data-cursor="send">
+          hello@studio-one.rs
+        </a>
+      </div>
+      <div>
+        <p class="kontakt-alt__label">Radno vreme</p>
+        <p class="kontakt-alt__value">Pon – Pet · 09:00 – 18:00</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════════════════
+       CLOSING BLOCK
+  ══════════════════════════════════════════════ -->
+  <section class="kontakt-close">
+    <div class="kontakt-close__inner reveal">
+      <p class="kontakt-close__label">— Pre nego što krenete u veću investiciju</p>
+      <h2 class="kontakt-close__title">
+        Audit je najjeftiniji način<br><em>da se izbegne skupa greška.</em>
+      </h2>
+      <p class="kontakt-close__text">
+        Pre redizajna, pre promene platforme, pre većeg ulaganja u marketing — pošaljite sajt na audit. Pisana osnova vredi više od mišljenja.
+      </p>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ────────────────────────────── -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <div class="footer__brand-name"><span class="footer__brand-dot"></span>Studio One</div>
+          <p class="footer__brand-desc">
+            Studio za izradu, redizajn i razvoj sajtova za brendove koji žele ozbiljan online utisak i jasnu digitalnu osnovu.
+          </p>
+        </div>
+        <div>
+          <div class="footer__col-title">Izrada sajtova</div>
+          <ul class="footer__links">
+            <li><a href="usluge.html">Izrada sajtova</a></li>
+            <li><a href="usluge.html">Redizajn sajta</a></li>
+            <li><a href="usluge.html">Održavanje i razvoj</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer__col-title">Studio</div>
+          <ul class="footer__links">
+            <li><a href="radovi.html">Radovi</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="kontakt.html">Kontakt</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span class="footer__bottom-copy">© Studio One 2026</span>
+        <span class="footer__bottom-center">Međunarodno</span>
+        <div class="footer__lang">
+          <span class="footer__lang-item is-active" aria-current="true">SR</span>
+          <span class="footer__lang-sep">·</span>
+          <a href="../en/index.html" class="footer__lang-item">EN</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="../js/cursor.js" defer></script>
+  <script src="../js/nav.js"    defer></script>
+  <script src="../js/reveal.js" defer></script>
+  <script src="../js/main.js"   defer></script>
+  <script src="../js/form.js"   defer></script>
+
+</body>
+</html>

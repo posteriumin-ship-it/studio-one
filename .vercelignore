@@ -1,0 +1,11 @@
+.env
+.env.*
+.env.local
+.DS_Store
+.claude
+*.md
+CLAUDE.md
+*.docx
+_notion-csv
+build-v2.js
+package*.json

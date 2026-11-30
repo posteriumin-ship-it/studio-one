@@ -31,6 +31,75 @@ function initRadovi() {
 
   var PROJECTS = [
     {
+      name: 'Carsystem',
+      domain: 'carsystemirm.com',
+      url: 'https://carsystemirm.com/',
+      type: 'Sajt, katalog i B2B portal',
+      type_en: 'Website, catalog and B2B portal',
+      description: 'Sajt i B2B sistem za distributera auto lakova i opreme: katalog proizvoda po brendovima, mapa prodajnih mesta i portal na kom partneri vide svoje cene i šalju porudžbine.',
+      description_en: 'Website and B2B system for a distributor of automotive paints and equipment: a product catalog by brand, a map of sales points and a portal where partners see their prices and place orders.',
+      industry: 'Distribucija auto lakova i opreme',
+      industry_en: 'Automotive paint and equipment distribution',
+      focus: 'Fokus je bio na katalogu sa više brendova, pronalaženju najbliže prodavnice i portalu koji kancelariji i komercijalistima skida ručni posao.',
+      focus_en: 'The focus was a multi-brand catalog, finding the nearest store, and a portal that takes manual work off the office and sales reps.',
+      services: ['Katalog proizvoda', 'Mapa prodavnica', 'B2B portal', 'Cene po kupcu', 'Analitika prodaje'],
+      services_en: ['Product catalog', 'Store locator', 'B2B portal', 'Per-customer pricing', 'Sales analytics'],
+      preview: {
+        type: 'image',
+        src: 'carsystem.webp',
+        ratio: '1600 / 920',
+        accent: '#D7112B',
+        glow: 'rgba(215, 17, 43, 0.16)',
+        wash: 'rgba(215, 17, 43, 0.06)',
+        line: 'rgba(215, 17, 43, 0.18)',
+        chip: 'rgba(215, 17, 43, 0.08)',
+        frame: '#FBECEE',
+        chrome: '#FFF7F8',
+        ink: '#2A0D12',
+        pill: 'rgba(255, 255, 255, 0.82)',
+        state: 'rgba(10, 10, 10, 0.05)',
+        travel: 0.16,
+        mobileTravel: 0.03
+      }
+    },
+    {
+      // B2B portal za distributere — javni demo sa izmišljenom firmom (Nova Distribucija).
+      name: 'Studio One sistem',
+      domain: 'demo.studio-one.rs',
+      url: 'https://demo.studio-one.rs/demo',
+      type: 'B2B portal za distributere',
+      type_en: 'B2B portal for distributors',
+      description: 'Sajt, katalog i B2B portal za veleprodaju: kupci vide svoje cene i lager i šalju porudžbine, a vlasnik i komercijalisti prate promet, dugovanja i zahteve na jednom mestu.',
+      description_en: 'Website, catalog and B2B portal for wholesale: customers see their own prices and stock and send orders, while the owner and sales reps follow revenue, debts and requests in one place.',
+      industry: 'Veleprodaja / distribucija',
+      industry_en: 'Wholesale / distribution',
+      focus: 'Demo je izmišljena firma sa 15 kupaca i tri meseca prometa. Uđite kao kupac, vlasnik, komercijalista ili kancelarija, bez lozinke.',
+      focus_en: 'The demo is a fictional company with 15 customers and three months of sales. Enter as a customer, owner, sales rep or office, no password needed.',
+      services: ['Cene po kupcu', 'Porudžbine', 'Dugovanja i limiti', 'Analitika prometa', 'Veza sa ERP-om'],
+      services_en: ['Per-customer pricing', 'Ordering', 'Debts and limits', 'Sales analytics', 'ERP link'],
+      cta: 'Isprobajte demo',
+      cta_en: 'Try the demo',
+      state: 'Demo',
+      state_en: 'Demo',
+      preview: {
+        type: 'image',
+        src: 'studio-one-sistem.webp',
+        ratio: '1600 / 920',
+        accent: '#2F7DF6',
+        glow: 'rgba(47, 125, 246, 0.16)',
+        wash: 'rgba(47, 125, 246, 0.06)',
+        line: 'rgba(47, 125, 246, 0.18)',
+        chip: 'rgba(47, 125, 246, 0.08)',
+        frame: '#ECF2FE',
+        chrome: '#F6F9FF',
+        ink: '#0F1B33',
+        pill: 'rgba(255, 255, 255, 0.82)',
+        state: 'rgba(10, 10, 10, 0.05)',
+        travel: 0.16,
+        mobileTravel: 0.03
+      }
+    },
+    {
       name: 'Posterium',
       domain: 'posteriumin.com',
       url: 'https://posteriumin.com/en',
@@ -60,6 +129,38 @@ function initRadovi() {
         state: 'rgba(10, 10, 10, 0.05)',
         travel: 0.18,
         mobileTravel: 0.04
+      }
+    },
+    {
+      name: 'Vila Marra',
+      domain: 'vilamarra.com',
+      url: 'https://vilamarra.com/',
+      type: 'Sajt za privatnu vilu',
+      type_en: 'Private villa website',
+      description: 'Sajt za privatnu vilu sa bazenom pored vode, građen da prenese mir i prirodu i da gosta odvede do upita za željeni termin.',
+      description_en: 'A website for a private villa with a pool by the water, built to convey calm and nature and lead guests to an inquiry for their dates.',
+      industry: 'Turizam / smeštaj',
+      industry_en: 'Tourism / accommodation',
+      focus: 'Fokus je bio na atmosferi kroz fotografiju i tipografiju, jasnom upitu za rezervaciju i admin panelu u kom vlasnik vodi upite i termine.',
+      focus_en: 'The focus was atmosphere through photography and typography, a clear booking inquiry, and an admin panel where the owner manages inquiries and dates.',
+      services: ['Vizuelni identitet sajta', 'Upit za rezervaciju', 'Admin panel', 'Mobilni prikaz'],
+      services_en: ['Website visual identity', 'Booking inquiry', 'Admin panel', 'Mobile layout'],
+      preview: {
+        type: 'image',
+        src: 'vila-marra.webp',
+        ratio: '1600 / 920',
+        accent: '#8A6A4F',
+        glow: 'rgba(138, 106, 79, 0.16)',
+        wash: 'rgba(138, 106, 79, 0.06)',
+        line: 'rgba(138, 106, 79, 0.18)',
+        chip: 'rgba(138, 106, 79, 0.08)',
+        frame: '#F3EDE6',
+        chrome: '#FBF8F4',
+        ink: '#2B2119',
+        pill: 'rgba(255, 255, 255, 0.82)',
+        state: 'rgba(10, 10, 10, 0.05)',
+        travel: 0.16,
+        mobileTravel: 0.03
       }
     },
     {
@@ -231,7 +332,7 @@ function initRadovi() {
             '</ul>' +
           '</div>' +
           '<div class="work-card__actions">' +
-            '<a href="' + project.url + '" class="work-card__cta" target="_blank" rel="noopener" data-cursor="view">' + UI.cta + '</a>' +
+            '<a href="' + project.url + '" class="work-card__cta" target="_blank" rel="noopener" data-cursor="view">' + ((isEN ? project.cta_en : project.cta) || UI.cta) + '</a>' +
             '<span class="work-card__domain">' + project.domain + '</span>' +
           '</div>' +
         '</div>' +
@@ -241,7 +342,7 @@ function initRadovi() {
               '<div class="work-card__browser-bar">' +
                 '<div class="work-card__browser-dots"><span></span><span></span><span></span></div>' +
                 '<span class="work-card__browser-address">' + project.domain + '</span>' +
-                '<span class="work-card__browser-state">' + UI.live + '</span>' +
+                '<span class="work-card__browser-state">' + ((isEN ? project.state_en : project.state) || UI.live) + '</span>' +
               '</div>' +
               '<div class="work-card__viewport">' +
                 '<div class="work-card__scroll">' +

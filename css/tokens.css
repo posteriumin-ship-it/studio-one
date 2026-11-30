@@ -38,7 +38,7 @@
   --gutter: clamp(20px, 5vw, 80px);
 
   /* Section vertical rhythm */
-  --sv: clamp(100px, 12vw, 180px);
+  --sv: clamp(84px, 9vw, 144px);
 
   /* Type scale */
   --t-xs:   11px;

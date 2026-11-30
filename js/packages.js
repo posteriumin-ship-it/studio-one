@@ -22,13 +22,14 @@
 var PKG_DATA = {
   web: [
     {
-      num: '01', name: 'Start Web',
-      tagline: 'Uravnotežen izbor za jasan, profesionalan sajt.',
-      bestFor: 'većinu firmi kojima treba jasan i profesionalan sajt',
-      pricePrefix: 'od', priceValue: '900 €', priceNote: 'Startni okvir po projektu',
-      featured: true,
+      num: '01', name: 'One Page / Starter',
+      slug: 'starter',
+      tagline: 'Za jasan prvi web nastup bez nepotrebnog širenja scope-a.',
+      bestFor: 'landing stranicu ili manji sajt sa jasnom porukom i CTA logikom',
+      pricePrefix: 'od', priceValue: '490 €', priceNote: 'Startni okvir po projektu',
+      featured: false,
       features: [
-        'Landing stranica ili manji sajt',
+        'One page ili manji starter sajt',
         'Osnovna struktura i CTA logika',
         'Osnovne copy smernice',
         'Kontakt forma i integracije',
@@ -37,11 +38,12 @@ var PKG_DATA = {
       ]
     },
     {
-      num: '02', name: 'Growth Web',
-      tagline: 'Za širi obim, dublju strukturu i ozbiljniji nastup.',
-      bestFor: 'firme sa većim obimom, više sadržaja i složenijim tokovima',
-      pricePrefix: 'od', priceValue: '1.900 €', priceNote: 'Startni okvir po projektu',
-      featured: false,
+      num: '02', name: 'Business Website',
+      slug: 'business',
+      tagline: 'Glavni izbor za ozbiljan poslovni sajt i jasniji prodajni tok.',
+      bestFor: 'firme kojima treba profesionalan višestranični sajt sa jačom strukturom',
+      pricePrefix: 'od', priceValue: '890 €', priceNote: 'Startni okvir po projektu',
+      featured: true,
       features: [
         'Višestranični poslovni sajt',
         'Napredniji copy i funnel logika',
@@ -52,33 +54,35 @@ var PKG_DATA = {
       ]
     },
     {
-      num: '03', name: 'Signature Web',
-      tagline: 'Za brendove kojima treba pun kvalitet.',
-      bestFor: 'brendove koji grade ozbiljan digitalni utisak',
-      pricePrefix: 'od', priceValue: '3.900 €', priceNote: 'Startni okvir po projektu',
+      num: '03', name: 'Growth Website',
+      slug: 'growth',
+      tagline: 'Za širi obim, dublju strukturu i ozbiljniji nastup.',
+      bestFor: 'firme sa više sadržaja, integracija i složenijim korisničkim tokovima',
+      pricePrefix: 'od', priceValue: '1.490 €', priceNote: 'Startni okvir po projektu',
+      featured: false,
+      features: [
+        'Dublja struktura sajta',
+        'Detaljniji UX i funnel logika',
+        'Naprednije integracije',
+        'Više tipova stranica i sadržaja',
+        'Jača SEO osnova',
+        'Jasniji prodajni ili upitni tok'
+      ]
+    },
+    {
+      num: '04', name: 'Signature / Custom',
+      slug: 'signature',
+      tagline: 'Za premium scope, kompleksniju strukturu i model saradnje po meri.',
+      bestFor: 'brendove kojima treba ozbiljniji premium nastup ili custom funkcionalni opseg',
+      pricePrefix: 'od', priceValue: '2.490 €', priceNote: 'Startni okvir po projektu',
       featured: false,
       features: [
         'Analiza biznisa i konkurencije',
         'Premium dizajn i detaljna logika',
-        'Naprednije integracije i struktura',
+        'Custom struktura i integracije',
         'Prilagođenost modelu poslovanja',
-        'Jača SEO osnova',
-        'Prioritetna podrška'
-      ]
-    },
-    {
-      num: '04', name: 'Po meri',
-      tagline: 'Kada vam treba model saradnje po meri.',
-      bestFor: 'poseban opseg ili kombinacija usluga',
-      priceValue: 'Na upit', priceNote: 'Individualna ponuda',
-      featured: false, custom: true,
-      features: [
-        'Samo određeni delovi usluge',
-        'Kombinacija više servisa',
-        'Posebna dinamika rada',
-        'Ponuda prema cilju i budžetu',
-        'Fleksibilan opseg',
-        'Direktna komunikacija'
+        'Prioritetna podrška',
+        'Ponuda prema cilju i obimu'
       ]
     }
   ],
@@ -212,13 +216,14 @@ var PKG_DATA = {
 var PKG_DATA_EN = {
   web: [
     {
-      num: '01', name: 'Start Web',
-      tagline: 'The balanced choice for a clear, professional site.',
-      bestFor: 'most businesses that want a clear, professional site',
-      pricePrefix: 'from', priceValue: '€900', priceNote: 'Starting point per project',
-      featured: true,
+      num: '01', name: 'One Page / Starter',
+      slug: 'starter',
+      tagline: 'For a clear first web presence without unnecessary scope expansion.',
+      bestFor: 'a landing page or smaller website with a clear message and CTA logic',
+      pricePrefix: 'from', priceValue: '€490', priceNote: 'Starting point per project',
+      featured: false,
       features: [
-        'Landing page or small website',
+        'One page or smaller starter website',
         'Basic structure and CTA logic',
         'Basic copy guidance',
         'Contact form and integrations',
@@ -227,11 +232,12 @@ var PKG_DATA_EN = {
       ]
     },
     {
-      num: '02', name: 'Growth Web',
-      tagline: 'For greater scope, deeper structure and a more serious presence.',
-      bestFor: 'businesses with larger scope, more content and more complex flows',
-      pricePrefix: 'from', priceValue: '€1,900', priceNote: 'Starting point per project',
-      featured: false,
+      num: '02', name: 'Business Website',
+      slug: 'business',
+      tagline: 'The main choice for a serious business site and a clearer inquiry flow.',
+      bestFor: 'businesses that need a professional multi-page website with stronger structure',
+      pricePrefix: 'from', priceValue: '€890', priceNote: 'Starting point per project',
+      featured: true,
       features: [
         'Multi-page business website',
         'Advanced copy and funnel logic',
@@ -242,33 +248,35 @@ var PKG_DATA_EN = {
       ]
     },
     {
-      num: '03', name: 'Signature Web',
-      tagline: 'For brands that demand full quality.',
-      bestFor: 'brands building a serious digital impression',
-      pricePrefix: 'from', priceValue: '€3,900', priceNote: 'Starting point per project',
+      num: '03', name: 'Growth Website',
+      slug: 'growth',
+      tagline: 'For greater scope, deeper structure and a more serious presence.',
+      bestFor: 'businesses with more content, integrations and more complex user flows',
+      pricePrefix: 'from', priceValue: '€1,490', priceNote: 'Starting point per project',
+      featured: false,
+      features: [
+        'Deeper website structure',
+        'More detailed UX and funnel logic',
+        'Advanced integrations',
+        'More page and content types',
+        'Stronger SEO foundation',
+        'Clearer sales or inquiry flow'
+      ]
+    },
+    {
+      num: '04', name: 'Signature / Custom',
+      slug: 'signature',
+      tagline: 'For premium scope, more complex structure and a tailored collaboration model.',
+      bestFor: 'brands that need a stronger premium presence or custom functional scope',
+      pricePrefix: 'from', priceValue: '€2,490', priceNote: 'Starting point per project',
       featured: false,
       features: [
         'Business and competitor analysis',
         'Premium design and detailed logic',
-        'Advanced integrations and structure',
+        'Custom structure and integrations',
         'Adapted to your business model',
-        'Stronger SEO foundation',
-        'Priority support'
-      ]
-    },
-    {
-      num: '04', name: 'Custom',
-      tagline: 'When you need a tailored collaboration model.',
-      bestFor: 'special scope or combination of services',
-      priceValue: 'On request', priceNote: 'Individual offer',
-      featured: false, custom: true,
-      features: [
-        'Only specific parts of the service',
-        'Combination of multiple services',
-        'Special working dynamic',
-        'Offer based on goal and budget',
-        'Flexible scope',
-        'Direct communication'
+        'Priority support',
+        'Offer based on goal and scope'
       ]
     }
   ],
@@ -418,6 +426,19 @@ function escHtml(str) {
     .replace(/>/g, '&gt;');
 }
 
+function getPkgSlug(cat, pkg) {
+  if (pkg.slug) return pkg.slug;
+  return cat + '-' + String(pkg.name || '')
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-+|-+$/g, '');
+}
+
+function buildPkgCtaHref(baseHref, cat, pkg) {
+  var sep = baseHref.indexOf('?') === -1 ? '?' : '&';
+  return baseHref + sep + 'paket=' + encodeURIComponent(getPkgSlug(cat, pkg));
+}
+
 /* ── Selector (left rail) ─────────────────── */
 function renderPkgSel(cat, activeIdx, data, ui) {
   var sel = document.getElementById('pkgSel');
@@ -466,7 +487,7 @@ function renderPkgSel(cat, activeIdx, data, ui) {
 }
 
 /* ── Detail (right panel) ─────────────────── */
-/* ui = { badge, bestForLabel, featuresLabel, cta, ctaHref } */
+/* ui = { badge, bestForLabel, featuresLabel, cta, ctaBaseHref } */
 function renderPkgDetail(cat, idx, data, ui) {
   var detail = document.getElementById('pkgDetail');
   if (!detail) return;
@@ -494,6 +515,8 @@ function renderPkgDetail(cat, idx, data, ui) {
   if (pkg.featured) detailClasses.push('pkg-d--featured');
   if (pkg.custom)   detailClasses.push('pkg-d--custom');
 
+  var ctaHref = buildPkgCtaHref(ui.ctaBaseHref, cat, pkg);
+
   detail.innerHTML =
     '<div class="' + detailClasses.join(' ') + '">' +
       '<div class="pkg-d__top">' +
@@ -516,7 +539,7 @@ function renderPkgDetail(cat, idx, data, ui) {
         '<ul class="pkg-d__features">' + featuresHtml + '</ul>' +
       '</div>' +
       '<div class="pkg-d__foot">' +
-        '<a href="' + ui.ctaHref + '" class="' + ctaClass + '" data-cursor="book">' + escHtml(ui.cta) + ' <span class="pkg-d__cta-arrow" aria-hidden="true">→</span></a>' +
+        '<a href="' + escHtml(ctaHref) + '" class="' + ctaClass + '" data-cursor="book">' + escHtml(ui.cta) + ' <span class="pkg-d__cta-arrow" aria-hidden="true">→</span></a>' +
       '</div>' +
     '</div>';
 }
@@ -535,14 +558,14 @@ function initPackages() {
         bestForLabel:  'Best for',
         featuresLabel: 'What you get',
         cta:           'Book a call',
-        ctaHref:       'pages/contact.html'
+        ctaBaseHref:   'pages/contact.html'
       }
     : {
         badge:         'Najpopularnije',
         bestForLabel:  'Idealno za',
         featuresLabel: 'Šta dobijate',
         cta:           'Zakaži razgovor',
-        ctaHref:       'pages/kontakt.html'
+        ctaBaseHref:   'pages/kontakt.html'
       };
 
   var currentCat = 'web';

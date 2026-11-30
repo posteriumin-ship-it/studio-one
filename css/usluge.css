@@ -521,16 +521,38 @@
 .pkg-teaser__grid {
   display: grid; grid-template-columns: repeat(4,1fr);
   gap: 0; border: 1px solid rgba(246,243,238,.1);
-  margin-bottom: 48px;
+  margin-bottom: 24px;
 }
 .pkg-teaser__item {
   padding: clamp(24px,3vw,40px);
   border-right: 1px solid rgba(246,243,238,.1);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
 }
 .pkg-teaser__item:last-child { border-right: none; }
+.pkg-teaser__item-top {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 12px;
+}
 .pkg-teaser__item-n {
   font-family: var(--font-mono); font-size: var(--t-xs);
-  letter-spacing: .16em; opacity: .3; margin-bottom: 12px;
+  letter-spacing: .16em; opacity: .3;
+}
+.pkg-teaser__item-badge {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--accent);
+  border: 1px solid rgba(207,255,86,.36);
+  border-radius: 999px;
+  padding: 5px 8px 4px;
+  white-space: nowrap;
 }
 .pkg-teaser__item-name {
   font-family: var(--font-serif); font-weight: 300;
@@ -551,6 +573,32 @@
   letter-spacing: .16em;
   text-transform: uppercase;
   opacity: .7;
+}
+.pkg-teaser__item-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 16px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: #F6F3EE;
+  text-decoration: none;
+  opacity: .72;
+  transition: gap 350ms var(--ease), opacity 350ms var(--ease);
+}
+.pkg-teaser__item-cta:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 5px;
+  border-radius: 6px;
+}
+.pkg-teaser__note {
+  max-width: 760px;
+  margin: 0 0 28px;
+  font-size: 13px;
+  line-height: 1.6;
+  color: rgba(246,243,238,.58);
 }
 .pkg-teaser__cta {
   display: inline-flex; align-items: center; gap: 12px;
@@ -645,5 +693,6 @@
   .svc-nav__item:hover { opacity: .7; }
   .svc-text__cta:hover { opacity: 1; gap: 18px; }
   .addl-svc__card:hover { background: rgba(10,10,10,.03); }
+  .pkg-teaser__item-cta:hover { gap: 12px; opacity: 1; }
   .pkg-teaser__cta:hover { gap: 20px; }
 }

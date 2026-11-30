@@ -3,11 +3,15 @@
    ============================================================ */
 
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-html  { scroll-behavior: smooth; }
+html  {
+  scroll-behavior: smooth;
+  scroll-padding-top: 84px;
+}
 body  {
   background: var(--bone);
   color: var(--ink);
   font-family: var(--font-sans);
+  line-height: 1.5;
   -webkit-font-smoothing: antialiased;
   font-feature-settings: "ss01", "cv11";
   overflow-x: hidden;
@@ -98,11 +102,18 @@ button { background: none; border: none; font: inherit; color: inherit; cursor: 
 /* ── SECTION WRAPPER ──────────────────────── */
 .section { padding: var(--sv) var(--gutter); }
 .section__inner { max-width: var(--max); margin: 0 auto; }
+
+.section[id],
+.wwd[id],
+.svc-section[id],
+.cta-band[id] {
+  scroll-margin-top: 84px;
+}
 .section__label {
   font-family: var(--font-mono);
   font-size: var(--t-xs); letter-spacing: .22em; text-transform: uppercase;
   opacity: .5;
-  margin-bottom: clamp(40px, 5vw, 72px);
+  margin-bottom: clamp(26px, 4vw, 52px);
   display: flex; align-items: center; gap: 14px;
 }
 .section__label::before {
@@ -113,6 +124,7 @@ button { background: none; border: none; font: inherit; color: inherit; cursor: 
 .btn-primary {
   display: inline-flex; align-items: center; gap: 10px;
   font-family: var(--font-sans); font-size: 14px; letter-spacing: .04em;
+  line-height: 1.2;
   background: var(--ink); color: var(--bone);
   padding: 13px 26px; border-radius: 999px; border: 1px solid var(--ink);
   transition: background 250ms var(--ease), color 250ms var(--ease);
@@ -122,6 +134,7 @@ button { background: none; border: none; font: inherit; color: inherit; cursor: 
 .btn-ghost {
   display: inline-flex; align-items: center; gap: 8px;
   font-family: var(--font-sans); font-size: 14px; letter-spacing: .04em;
+  line-height: 1.2;
   position: relative; opacity: .65;
 }
 .btn-ghost::after {
@@ -134,18 +147,36 @@ button { background: none; border: none; font: inherit; color: inherit; cursor: 
 .btn-accent {
   display: inline-flex; align-items: center; gap: 10px;
   font-family: var(--font-sans); font-size: 14px; letter-spacing: .04em;
+  line-height: 1.2;
   background: var(--accent); color: var(--ink);
   padding: 14px 32px; border-radius: 999px; border: 1px solid var(--accent);
   transition: background 250ms var(--ease), color 250ms var(--ease);
 }
 
+.btn-primary-light {
+  display: inline-flex; align-items: center; gap: 10px;
+  font-family: var(--font-sans); font-size: 14px; letter-spacing: .04em;
+  line-height: 1.2;
+  background: var(--bone); color: var(--ink);
+  padding: 14px 32px; border-radius: 999px; border: 1px solid var(--bone);
+  transition: background 250ms var(--ease), color 250ms var(--ease), border-color 250ms var(--ease);
+}
+
 .btn-outline-light {
   display: inline-flex; align-items: center; gap: 10px;
   font-family: var(--font-sans); font-size: 14px; letter-spacing: .04em;
+  line-height: 1.2;
   color: var(--bone);
   padding: 14px 32px; border-radius: 999px;
   border: 1px solid rgba(246,243,238,.28);
   transition: border-color 300ms var(--ease);
+}
+
+.btn-primary,
+.btn-accent,
+.btn-primary-light,
+.btn-outline-light {
+  min-height: 44px;
 }
 
 /* ── MARQUEE ──────────────────────────────── */
@@ -205,5 +236,36 @@ button { background: none; border: none; font: inherit; color: inherit; cursor: 
   .btn-ghost:hover { opacity: 1; }
   .btn-ghost:hover::after { transform: scaleX(1); }
   .btn-accent:hover { background: transparent; color: var(--accent); }
+  .btn-primary-light:hover { background: transparent; color: var(--bone); border-color: rgba(246,243,238,.72); }
   .btn-outline-light:hover { border-color: rgba(246,243,238,.7); }
+}
+
+/* ── Shared focus states ─────────────────── */
+.btn-primary:focus-visible,
+.btn-ghost:focus-visible,
+.btn-accent:focus-visible,
+.btn-primary-light:focus-visible,
+.btn-outline-light:focus-visible,
+.proof-card__link:focus-visible,
+.proof__cta:focus-visible,
+.svc-card__link:focus-visible,
+.svc-text__cta:focus-visible,
+.pkg-d__cta:focus-visible,
+.pkg-help:focus-visible,
+.pkg-teaser__cta:focus-visible,
+.work-card__cta:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 5px;
+  border-radius: 6px;
+}
+
+@media (max-width: 767px) {
+  html { scroll-padding-top: 64px; }
+
+  .section[id],
+  .wwd[id],
+  .svc-section[id],
+  .cta-band[id] {
+    scroll-margin-top: 64px;
+  }
 }

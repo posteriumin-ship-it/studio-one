@@ -666,5 +666,7 @@ video.work-card__media {
 
 .work-card__preview:focus-visible,
 .work-card__cta:focus-visible {
-  outline: none;
+  outline: 2px solid color-mix(in srgb, var(--project-accent) 60%, var(--ink));
+  outline-offset: 6px;
+  border-radius: 8px;
 }
