@@ -1,33 +1,47 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://studio-one.rs/index.html</loc>
+    <loc>https://www.studio-one.rs/index.html</loc>
+    <lastmod>2026-12-01</lastmod>
   </url>
   <url>
-    <loc>https://studio-one.rs/pages/usluge.html</loc>
+    <loc>https://www.studio-one.rs/pages/usluge.html</loc>
+    <lastmod>2026-12-01</lastmod>
   </url>
   <url>
-    <loc>https://studio-one.rs/pages/radovi.html</loc>
+    <loc>https://www.studio-one.rs/pages/radovi.html</loc>
+    <lastmod>2026-12-01</lastmod>
   </url>
   <url>
-    <loc>https://studio-one.rs/pages/faq.html</loc>
+    <loc>https://www.studio-one.rs/pages/audit.html</loc>
+    <lastmod>2026-12-01</lastmod>
   </url>
   <url>
-    <loc>https://studio-one.rs/pages/kontakt.html</loc>
+    <loc>https://www.studio-one.rs/pages/faq.html</loc>
+    <lastmod>2026-12-01</lastmod>
   </url>
   <url>
-    <loc>https://studio-one.rs/en/index.html</loc>
+    <loc>https://www.studio-one.rs/pages/kontakt.html</loc>
+    <lastmod>2026-12-01</lastmod>
   </url>
   <url>
-    <loc>https://studio-one.rs/en/pages/services.html</loc>
+    <loc>https://www.studio-one.rs/en/index.html</loc>
+    <lastmod>2026-12-01</lastmod>
   </url>
   <url>
-    <loc>https://studio-one.rs/en/pages/work.html</loc>
+    <loc>https://www.studio-one.rs/en/pages/services.html</loc>
+    <lastmod>2026-12-01</lastmod>
   </url>
   <url>
-    <loc>https://studio-one.rs/en/pages/faq.html</loc>
+    <loc>https://www.studio-one.rs/en/pages/work.html</loc>
+    <lastmod>2026-12-01</lastmod>
   </url>
   <url>
-    <loc>https://studio-one.rs/en/pages/contact.html</loc>
+    <loc>https://www.studio-one.rs/en/pages/faq.html</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://www.studio-one.rs/en/pages/contact.html</loc>
+    <lastmod>2026-12-01</lastmod>
   </url>
 </urlset>

@@ -49,3 +49,12 @@
    (ranije je menjana samo pozadina, pa su tabovi nestajali). */
 .svc-nav.is-dark { color: var(--bone); }
 .svc-nav.is-dark .svc-nav__item { color: var(--bone); }
+
+/* Prilagođeni kursor: sistemska „ruka" se ne prikazuje preko njega.
+   Samo na uređajima sa mišem; u poljima za unos ostaje tekstualni kursor. */
+@media (hover: hover) and (pointer: fine) {
+  a, button, summary, label, select, [role="button"], [data-cursor],
+  input[type="submit"], input[type="button"], input[type="checkbox"], input[type="radio"] {
+    cursor: none !important;
+  }
+}
