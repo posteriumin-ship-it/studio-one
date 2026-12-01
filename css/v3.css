@@ -2,7 +2,7 @@
    V3 — globalni sloj redizajna (učitava se POSLEDNJI na svim stranama)
    - zelena (limeta) samo kao površina sa crnim tekstom
    - zelena kao tekst = maslina (#3E5A12), čitljiva na papiru
-   - bez prilagođenog kursora, krupniji i tamniji sitni natpisi
+   - krupniji i tamniji sitni natpisi
    ============================================================ */
 :root {
   --olive: #3E5A12;
@@ -15,11 +15,6 @@
   --haze: #67635A;
   --radius: 16px;
 }
-
-/* Obični kursor: prilagođeni krug je skrivao pokazivač i zbunjivao. */
-body, button, a { cursor: auto; }
-a, button, [role="button"], summary, label[for] { cursor: pointer; }
-.c-ring, .c-dot { display: none !important; }
 
 /* Mreža linija u pozadini heroja („milimetarski papir") — uklonjena. */
 .hero__bg { background-image: none !important; }

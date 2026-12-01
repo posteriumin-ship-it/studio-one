@@ -62,7 +62,7 @@ function initReveal() {
   }, { threshold: 0.5 });
 
   /* ── 8. Animated counters ─────────────────── */
-  var counters = document.querySelectorAll('.stat-n[data-count]');
+  var counters = document.querySelectorAll('.stat-n[data-count], .stat-count[data-count]');
   if (counters.length) {
     var counterIO = new IntersectionObserver(function(entries) {
       entries.forEach(function(e) {
