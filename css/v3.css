@@ -49,3 +49,8 @@ a, button, [role="button"], summary, label[for] { cursor: pointer; }
 .svc-section--primary::before { background: var(--ink) !important; }
 .svc-nav__item { opacity: .55; font-size: 13px; }
 .svc-nav__item.is-active { opacity: 1; }
+
+/* Usluge: kada traka sa tabovima pređe na tamno, i slova postaju svetla
+   (ranije je menjana samo pozadina, pa su tabovi nestajali). */
+.svc-nav.is-dark { color: var(--bone); }
+.svc-nav.is-dark .svc-nav__item { color: var(--bone); }
