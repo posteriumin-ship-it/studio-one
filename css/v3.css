@@ -1,0 +1,51 @@
+/* ============================================================
+   V3 — globalni sloj redizajna (učitava se POSLEDNJI na svim stranama)
+   - zelena (limeta) samo kao površina sa crnim tekstom
+   - zelena kao tekst = maslina (#3E5A12), čitljiva na papiru
+   - bez prilagođenog kursora, krupniji i tamniji sitni natpisi
+   ============================================================ */
+:root {
+  --olive: #3E5A12;
+  --paper: #F4F1EB;
+  --paper-2: #EDE9E1;
+  --line: #DDD7CC;
+  --text-2: #3B3934;
+  --text-3: #5A564D;
+  /* --haze je korišćen za sitan tekst; tamniji ton prolazi kontrast */
+  --haze: #67635A;
+  --radius: 16px;
+}
+
+/* Obični kursor: prilagođeni krug je skrivao pokazivač i zbunjivao. */
+body, button, a { cursor: auto; }
+a, button, [role="button"], summary, label[for] { cursor: pointer; }
+.c-ring, .c-dot { display: none !important; }
+
+/* Mreža linija u pozadini heroja („milimetarski papir") — uklonjena. */
+.hero__bg { background-image: none !important; }
+
+/* Limeta kao tekst/tanka linija na svetloj pozadini → maslina. */
+.svc-primary-badge {
+  color: var(--olive);
+  border-color: rgba(62, 90, 18, 0.45);
+  font-family: var(--font-sans);
+  font-size: 12px;
+  letter-spacing: 0.02em;
+  text-transform: none;
+  font-weight: 600;
+  padding: 4px 10px;
+  opacity: 1;
+}
+.kontakt-info__note { border-left-color: var(--olive); opacity: 1; }
+.btn-accent { color: var(--ink); }
+
+/* Ogromni bledi brojevi u pozadini sekcija („01", „02"…) — uklonjeni. */
+.svc-section__bg-n { display: none !important; }
+
+/* Monospace natpisi → isti sans kao tekst, malo krupniji i tamniji. */
+:root { --font-mono: 'Inter Tight', system-ui, sans-serif; }
+
+/* Usluge: limeta traka iznad primarne sekcije → tamna, tabovi čitljiviji. */
+.svc-section--primary::before { background: var(--ink) !important; }
+.svc-nav__item { opacity: .55; font-size: 13px; }
+.svc-nav__item.is-active { opacity: 1; }
