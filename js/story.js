@@ -34,3 +34,36 @@
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
   else init();
 })();
+
+/* ── Snimak portala: pušta se samo kad je na ekranu, natpis prati trenutak ── */
+(function () {
+  function init() {
+    var v = document.querySelector('.h3-vid video');
+    if (!v) return;
+    var cap = document.querySelector('.h3-vid__cap');
+    var caps = [];
+    try { caps = JSON.parse(v.dataset.caps || '[]'); } catch (e) {}
+    var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var last = -1;
+    v.addEventListener('timeupdate', function () {
+      var i = 0;
+      for (var k = 0; k < caps.length; k++) if (v.currentTime >= caps[k][0]) i = k;
+      if (i === last || !cap) return;
+      last = i;
+      cap.classList.remove('is-in');
+      void cap.offsetWidth;
+      cap.innerHTML = '<b>' + caps[i][1] + '</b>' + caps[i][2];
+      cap.classList.add('is-in');
+    });
+    if (reduce) { v.controls = true; return; }
+    if (!('IntersectionObserver' in window)) { v.preload = 'auto'; v.play().catch(function () {}); return; }
+    new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) { if (v.preload !== 'auto') v.preload = 'auto'; v.play().catch(function () {}); }
+        else v.pause();
+      });
+    }, { threshold: 0.25 }).observe(v);
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
+  else init();
+})();
