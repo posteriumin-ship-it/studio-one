@@ -261,197 +261,112 @@ function initRadovi() {
     }
   ];
 
+  // Kategorije za filter: sajt, shop, b2b
+  var CATS = {
+    'Carsystem': ['sajt', 'b2b'],
+    'Studio One sistem': ['b2b'],
+    'Posterium': ['shop'],
+    'Vila Marra': ['sajt'],
+    'Interplast S': ['sajt'],
+    'DR-METALPLUS': ['sajt'],
+    'EDC Satovi': ['shop']
+  };
+
+  var T = isEN ? {
+    focus: 'What mattered',
+    open: 'Open ',
+    hint: 'Hover to scroll the site',
+    roles: [['Customer', 'catalog with your prices'], ['Owner', 'sales and debts'], ['Sales rep', 'my customers'], ['Office', 'requests and payments']],
+    enter: 'Enter as ',
+    empty: 'No projects in this group yet.',
+    ctaMeta: 'Your project', ctaTitle: 'The next project on this list could be yours.', ctaText: 'On a short call we see what you need, and you get a price range and timeline.', ctaBtn: 'Book a call →', ctaHref: 'contact.html'
+  } : {
+    focus: 'Na čemu je bio fokus',
+    open: 'Otvori ',
+    hint: 'Pređite mišem da skrolujete sajt',
+    roles: [['kupac', 'katalog sa Vašim cenama'], ['vlasnik', 'promet i dugovanja'], ['komercijalista', 'moji kupci'], ['kancelarija', 'zahtevi i plaćanja']],
+    enter: 'Uđi kao ',
+    empty: 'U ovoj grupi još nema projekata.',
+    ctaMeta: 'Vaš projekat', ctaTitle: 'Sledeći rad na ovoj listi može biti Vaš sajt.', ctaText: 'Na kratkom pozivu vidimo šta Vam treba i dobijate okvir cene i rok.', ctaBtn: 'Zakaži poziv →', ctaHref: 'kontakt.html'
+  };
+
   function getLocalized(project, key) {
     var enKey = key + '_en';
     return isEN && project[enKey] ? project[enKey] : project[key];
   }
 
-  function mediaMarkup(project, index) {
-    var preview = project.preview || {};
-    var src = assetBase + preview.src;
-    var alt = project.name + ' — ' + (isEN ? 'website preview' : 'prikaz sajta');
-    var loading = index === 0 ? 'eager' : 'lazy';
-    var fetchPriority = index === 0 ? 'high' : 'auto';
-
-    if (preview.type === 'video') {
-      var poster = preview.poster ? ' poster="' + assetBase + preview.poster + '"' : '';
-      return (
-        '<video class="work-card__media" autoplay muted loop playsinline' + poster + '>' +
-          '<source src="' + src + '" type="video/mp4">' +
-        '</video>'
-      );
-    }
-
-    return (
-      '<img class="work-card__media" src="' + src + '" alt="' + alt + '" loading="' + loading + '" decoding="async" fetchpriority="' + fetchPriority + '">' 
-    );
-  }
-
   function renderProject(project, index) {
     var preview = project.preview || {};
     var services = getLocalized(project, 'services') || [];
-    var reverseClass = index % 2 === 1 ? ' work-card--reverse' : '';
-    var previewNote = UI.previewLabel;
-    var style = [
-      '--project-accent:' + (preview.accent || '#0A0A0A'),
-      '--project-glow:' + (preview.glow || 'rgba(10, 10, 10, 0.12)'),
-      '--project-wash:' + (preview.wash || 'rgba(10, 10, 10, 0.04)'),
-      '--project-line:' + (preview.line || 'rgba(10, 10, 10, 0.1)'),
-      '--project-chip:' + (preview.chip || 'rgba(255, 255, 255, 0.72)'),
-      '--project-frame:' + (preview.frame || '#F4F1EC'),
-      '--project-chrome:' + (preview.chrome || '#FFFFFF'),
-      '--project-ink:' + (preview.ink || '#0A0A0A'),
-      '--project-pill:' + (preview.pill || 'rgba(255, 255, 255, 0.76)'),
-      '--project-state:' + (preview.state || 'rgba(10, 10, 10, 0.05)'),
-      '--project-ratio:' + (preview.ratio || '16 / 9.2')
-    ].join(';');
+    var isDemo = project.name === 'Studio One sistem';
+    var wide = index < 2;
+    var cls = 'w3-card reveal' + (wide ? ' w3-card--wide' : ' reveal-d' + ((index % 2) + 1)) + (isDemo ? ' w3-card--dark' : '');
+    var state = (isEN ? project.state_en : project.state) || UI.live;
+    var cta = (isEN ? project.cta_en : project.cta) || (T.open + project.domain);
+    var loading = index < 2 ? 'eager' : 'lazy';
+
+    var roles = '';
+    if (isDemo) {
+      roles = '<div class="w3-roles">' + T.roles.map(function(r) {
+        return '<a href="' + project.url + '" target="_blank" rel="noopener">' + T.enter + r[0] + ' →</a>';
+      }).join('') + '</div>';
+    }
 
     return (
-      '<article class="work-card' + reverseClass + '" style="' + style + '">' +
-        '<div class="work-card__content">' +
-          '<div class="work-card__topline">' +
-            '<span class="work-card__index">' + String(index + 1).padStart(2, '0') + '</span>' +
-            '<span class="work-card__type">' + getLocalized(project, 'type') + '</span>' +
-          '</div>' +
-          '<h3 class="work-card__title">' + project.name + '</h3>' +
-          '<p class="work-card__description">' + getLocalized(project, 'description') + '</p>' +
-          '<div class="work-card__detail">' +
-            '<span class="work-card__detail-label">' + UI.industry + '</span>' +
-            '<p class="work-card__detail-value">' + getLocalized(project, 'industry') + '</p>' +
-          '</div>' +
-          '<div class="work-card__detail">' +
-            '<span class="work-card__detail-label">' + UI.focus + '</span>' +
-            '<p class="work-card__detail-value">' + getLocalized(project, 'focus') + '</p>' +
-          '</div>' +
-          '<div class="work-card__detail work-card__detail--services">' +
-            '<span class="work-card__detail-label">' + UI.services + '</span>' +
-            '<ul class="work-card__tags">' +
-              services.map(function(service) {
-                return '<li class="work-card__tag">' + service + '</li>';
-              }).join('') +
-            '</ul>' +
-          '</div>' +
-          '<div class="work-card__actions">' +
-            '<a href="' + project.url + '" class="work-card__cta" target="_blank" rel="noopener" data-cursor="view">' + ((isEN ? project.cta_en : project.cta) || UI.cta) + '</a>' +
-            '<span class="work-card__domain">' + project.domain + '</span>' +
+      '<article class="' + cls + '" data-cat="' + (CATS[project.name] || []).join(' ') + '">' +
+        '<a class="w3-shot" href="' + project.url + '" target="_blank" rel="noopener" aria-label="' + UI.openProject + project.name + '" data-cursor="view">' +
+          '<span class="w3-bar" aria-hidden="true"><i></i><i></i><i></i><span>' + project.domain + '</span><em>' + state + '</em></span>' +
+          '<span class="w3-view">' +
+            '<img src="' + assetBase + preview.src + '" alt="' + project.name + ' — ' + UI.previewLabel.toLowerCase() + '" width="1200" loading="' + loading + '" decoding="async">' +
+            '<span class="w3-view__hint" aria-hidden="true">' + T.hint + '</span>' +
+          '</span>' +
+        '</a>' +
+        '<div class="w3-body">' +
+          '<p class="w3-meta">' + getLocalized(project, 'type') + ' · ' + getLocalized(project, 'industry') + '</p>' +
+          '<h3 class="w3-name">' + project.name + '</h3>' +
+          '<p class="w3-text">' + getLocalized(project, 'description') + '</p>' +
+          (wide ? '<p class="w3-focus"><b>' + T.focus + '</b>' + getLocalized(project, 'focus') + '</p>' : '') +
+          '<ul class="h3-tags">' + services.map(function(s) { return '<li>' + s + '</li>'; }).join('') + '</ul>' +
+          roles +
+          '<div class="w3-actions">' +
+            (isDemo
+              ? '<a href="' + project.url + '" class="h3-btn h3-btn--lime" target="_blank" rel="noopener">' + cta + ' →</a>'
+              : '<a href="' + project.url + '" class="h3-link" target="_blank" rel="noopener" data-cursor="view">' + cta + ' →</a>') +
           '</div>' +
         '</div>' +
-        '<a class="work-card__preview" href="' + project.url + '" target="_blank" rel="noopener" aria-label="' + UI.openProject + project.name + '" data-preview-travel="' + (preview.travel || 0.16) + '" data-preview-mobile="' + (preview.mobileTravel || 0.03) + '">' +
-          '<div class="work-card__preview-shell">' +
-            '<div class="work-card__window">' +
-              '<div class="work-card__browser-bar">' +
-                '<div class="work-card__browser-dots"><span></span><span></span><span></span></div>' +
-                '<span class="work-card__browser-address">' + project.domain + '</span>' +
-                '<span class="work-card__browser-state">' + ((isEN ? project.state_en : project.state) || UI.live) + '</span>' +
-              '</div>' +
-              '<div class="work-card__viewport">' +
-                '<div class="work-card__scroll">' +
-                  mediaMarkup(project, index) +
-                '</div>' +
-                '<span class="work-card__scroll-rail" aria-hidden="true"><span class="work-card__scroll-thumb"></span></span>' +
-                '<span class="work-card__preview-note">' + previewNote + '</span>' +
-              '</div>' +
-            '</div>' +
-          '</div>' +
-        '</a>' +
       '</article>'
     );
   }
 
-  function renderShowcase() {
-    showcase.innerHTML = PROJECTS.map(renderProject).join('');
-  }
+  showcase.innerHTML = PROJECTS.map(renderProject).join('') +
+    '<article class="h3-card h3-card--cta w3-cta reveal reveal-d2">' +
+      '<div style="display:flex;flex-direction:column;gap:14px">' +
+        '<p class="h3-card__meta">' + T.ctaMeta + '</p>' +
+        '<h3>' + T.ctaTitle + '</h3>' +
+        '<p>' + T.ctaText + '</p>' +
+      '</div>' +
+      '<a href="' + T.ctaHref + '" class="h3-btn h3-btn--lime" data-cursor="book">' + T.ctaBtn + '</a>' +
+    '</article>' +
+    '<p class="w3-empty" hidden>' + T.empty + '</p>';
 
-  function initRevealObserver() {
-    var cards = Array.prototype.slice.call(showcase.querySelectorAll('.work-card'));
-    if (!cards.length) return;
-
-    if (!('IntersectionObserver' in window)) {
+  // Filter po vrsti posla
+  var chips = Array.prototype.slice.call(document.querySelectorAll('[data-filter]'));
+  var cards = Array.prototype.slice.call(showcase.querySelectorAll('.w3-card'));
+  var empty = showcase.querySelector('.w3-empty');
+  chips.forEach(function(chip) {
+    var f = chip.getAttribute('data-filter');
+    var n = f === 'all' ? cards.length : cards.filter(function(c) { return c.dataset.cat.split(' ').indexOf(f) > -1; }).length;
+    var small = chip.querySelector('small');
+    if (small) small.textContent = n;
+    chip.addEventListener('click', function() {
+      chips.forEach(function(c) { c.setAttribute('aria-pressed', String(c === chip)); });
+      var shown = 0;
       cards.forEach(function(card) {
-        card.classList.add('is-visible');
+        var ok = f === 'all' || card.dataset.cat.split(' ').indexOf(f) > -1;
+        card.hidden = !ok;
+        if (ok) { shown++; card.classList.add('is-in'); }
       });
-      return;
-    }
-
-    var observer = new IntersectionObserver(function(entries) {
-      entries.forEach(function(entry) {
-        if (!entry.isIntersecting) return;
-        entry.target.classList.add('is-visible');
-        observer.unobserve(entry.target);
-      });
-    }, { threshold: 0.08 });
-
-    cards.forEach(function(card) {
-      observer.observe(card);
+      if (empty) empty.hidden = shown > 0;
     });
-  }
-
-  function initPreviewMetrics() {
-    var previews = Array.prototype.slice.call(showcase.querySelectorAll('.work-card__preview'));
-    if (!previews.length) return;
-
-    function clamp(value, min, max) {
-      return Math.min(max, Math.max(min, value));
-    }
-
-    function syncPreview(preview) {
-      var viewport = preview.querySelector('.work-card__viewport');
-      var media = preview.querySelector('.work-card__media');
-      if (!viewport || !media || media.tagName !== 'IMG') return;
-      if (!media.naturalWidth || !media.naturalHeight) return;
-
-      var frameWidth = viewport.clientWidth;
-      var frameHeight = viewport.clientHeight;
-      if (!frameWidth || !frameHeight) return;
-
-      var renderedHeight = frameWidth * (media.naturalHeight / media.naturalWidth);
-      var maxScroll = Math.min(0, frameHeight - renderedHeight);
-      var travel = clamp(parseFloat(preview.dataset.previewTravel || '0.16'), 0, 1);
-      var mobileTravel = clamp(parseFloat(preview.dataset.previewMobile || '0.03'), 0, travel);
-      var scrollProgress = maxScroll < -8 ? travel : 0;
-      var mobileProgress = maxScroll < -8 ? mobileTravel : 0;
-      var thumbRatio = clamp(frameHeight / renderedHeight, 0.14, 0.76);
-      var thumbTravel = (1 - thumbRatio) * scrollProgress;
-      var duration = clamp(1200 + Math.abs(maxScroll) * 0.18, 1200, 2200);
-
-      preview.style.setProperty('--preview-end', (maxScroll * scrollProgress).toFixed(2) + 'px');
-      preview.style.setProperty('--preview-mobile', (maxScroll * mobileProgress).toFixed(2) + 'px');
-      preview.style.setProperty('--scroll-thumb-size', (thumbRatio * 100).toFixed(2) + '%');
-      preview.style.setProperty('--scroll-thumb-shift', (thumbTravel * 100).toFixed(2) + '%');
-      preview.style.setProperty('--preview-duration', duration.toFixed(0) + 'ms');
-      preview.classList.toggle('is-scrollable', maxScroll < -8);
-    }
-
-    previews.forEach(function(preview) {
-      var media = preview.querySelector('.work-card__media');
-      if (!media) return;
-
-      if (media.complete) syncPreview(preview);
-      media.addEventListener('load', function() {
-        syncPreview(preview);
-      });
-    });
-
-    if ('ResizeObserver' in window) {
-      var resizeObserver = new ResizeObserver(function(entries) {
-        entries.forEach(function(entry) {
-          var preview = entry.target.closest('.work-card__preview');
-          if (preview) syncPreview(preview);
-        });
-      });
-
-      previews.forEach(function(preview) {
-        var viewport = preview.querySelector('.work-card__viewport');
-        if (viewport) resizeObserver.observe(viewport);
-      });
-    } else {
-      window.addEventListener('resize', function() {
-        previews.forEach(syncPreview);
-      });
-    }
-  }
-
-  renderShowcase();
-  initRevealObserver();
-  initPreviewMetrics();
+  });
 }
