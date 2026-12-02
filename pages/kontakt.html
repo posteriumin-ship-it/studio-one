@@ -37,8 +37,10 @@
   <link rel="stylesheet" href="../css/kontakt.css">
   <link rel="stylesheet" href="../css/responsive.css">
   <link rel="stylesheet" href="../css/v3.css">
+  <link rel="stylesheet" href="../css/home-v3.css">
+  <link rel="stylesheet" href="../css/pages-v3.css">
 </head>
-<body class="page-kontakt lang-sr" data-dark-hero>
+<body class="page-kontakt lang-sr">
 
   <!-- ── CURSOR ─────────────────────────────── -->
   <div class="c-ring" id="cRing"></div>
@@ -95,45 +97,18 @@
     <a href="kontakt.html" class="nav__mobile-cta">Zakaži poziv →</a>
   </nav>
 
-  <!-- ══════════════════════════════════════════
-       HERO — dark
-  ══════════════════════════════════════════════ -->
-  <section class="kontakt-hero">
-    <div class="kontakt-hero__inner">
-
-      <!-- Levo: headline -->
-      <div>
-        <p class="kontakt-hero__label reveal">— Upit i saradnja</p>
-        <h1 class="kontakt-hero__title reveal-clip">
-          <span>Recite nam šta</span>
-          <span>vam je potrebno.</span>
-        </h1>
-        <p class="kontakt-hero__sub reveal-blur">
-          Ako tražite sajt ili redizajn koji treba da ostavi ozbiljan utisak i ima jasan cilj,
-          pošaljite nam nekoliko osnovnih informacija o projektu. Prvi razgovor služi
-          da procenimo fit, realan obim i najbolji sledeći korak.
-        </p>
+  <!-- ── HERO ──────────────────────────────── -->
+  <main>
+  <section class="p3-hero k3-hero">
+    <div class="h3-wrap">
+      <p class="h3-kicker">Kontakt</p>
+      <h1>Recite nam šta Vam treba, <em>a mi kako i za koliko.</em></h1>
+      <p class="p3-hero__sub">Pošaljite nekoliko osnovnih informacija o projektu. Javljamo se u roku od 1–2 radna dana sa okvirom cene, roka i sledećim korakom.</p>
+      <div class="p3-hero__stats">
+        <div><strong>1–2 dana</strong><span>do odgovora na upit</span></div>
+        <div><strong>od 490 €</strong><span>jasna početna cena</span></div>
+        <div><strong>bez obaveze</strong><span>prvi razgovor je besplatan</span></div>
       </div>
-
-      <!-- Desno: "Na prvi pogled" trust list -->
-      <div class="kontakt-hero__right reveal reveal-d2">
-        <p class="kontakt-trust__label">Na prvi pogled</p>
-        <ul class="kontakt-trust">
-          <li>
-            <span class="kontakt-trust__n">01</span>
-            <span class="kontakt-trust__t">Odgovor u roku od 1–2 radna dana</span>
-          </li>
-          <li>
-            <span class="kontakt-trust__n">02</span>
-            <span class="kontakt-trust__t">Konkretan sledeći korak, ne auto-reply</span>
-          </li>
-          <li>
-            <span class="kontakt-trust__n">03</span>
-            <span class="kontakt-trust__t">Upit ostaje između nas — ne delimo ništa</span>
-          </li>
-        </ul>
-      </div>
-
     </div>
   </section>
 
@@ -144,7 +119,7 @@
     <div class="kontakt-main__inner">
 
       <!-- ── Forma ─────────────────────────── -->
-      <div class="reveal">
+      <div class="k3-formcard reveal">
         <!-- Success state (shown after JS submit) -->
         <div class="kontakt-success" id="kontaktSuccess" aria-live="polite">
           <p class="kontakt-success__label">— Primljeno</p>
@@ -230,6 +205,10 @@
             <div class="kontakt-pills" role="group" aria-label="Vrsta projekta">
               <input class="kontakt-pill" type="radio" name="service" id="tip-novi" value="Novi sajt" checked />
               <label for="tip-novi">Novi sajt</label>
+              <input class="kontakt-pill" type="radio" name="service" id="tip-shop" value="Online prodavnica" />
+              <label for="tip-shop">Online prodavnica</label>
+              <input class="kontakt-pill" type="radio" name="service" id="tip-b2b" value="B2B portal" />
+              <label for="tip-b2b">B2B portal</label>
 
               <input class="kontakt-pill" type="radio" name="service" id="tip-redizajn" value="Redizajn sajta" />
               <label for="tip-redizajn">Redizajn</label>
@@ -325,85 +304,27 @@
       </div>
 
       <!-- ── Info blok ─────────────────────── -->
-      <div class="kontakt-info reveal reveal-d2">
-        <h2 class="kontakt-info__title">Kako izgleda<br>sledeći korak</h2>
-        <div class="kontakt-steps">
-          <div class="kontakt-step">
-            <div class="kontakt-step__n">01</div>
-            <div class="kontakt-step__body">
-              <div class="kontakt-step__title">Pregledamo vaš upit</div>
-              <p class="kontakt-step__text">Pažljivo čitamo svaki upit — ne preskačemo ni jedan detalj.</p>
-            </div>
-          </div>
-          <div class="kontakt-step">
-            <div class="kontakt-step__n">02</div>
-            <div class="kontakt-step__body">
-              <div class="kontakt-step__title">Procenjujemo da li postoji fit</div>
-              <p class="kontakt-step__text">Gledamo da li je projekat nešto u kome možemo napraviti stvarnu razliku.</p>
-            </div>
-          </div>
-          <div class="kontakt-step">
-            <div class="kontakt-step__n">03</div>
-            <div class="kontakt-step__body">
-              <div class="kontakt-step__title">Javljamo se sa sledećim korakom</div>
-              <p class="kontakt-step__text">Ako postoji dobar fit, dobijate konkretan odgovor — ne generički auto-reply.</p>
-            </div>
-          </div>
+      <aside class="k3-aside reveal reveal-d2">
+        <div class="k3-box">
+          <h2>Šta se dešava posle upita</h2>
+          <ol class="k3-steps">
+            <li><strong>Čitamo upit</strong><span>Svaki upit čita osoba, ne automat, i gleda šta Vam zaista treba.</span></li>
+            <li><strong>Javljamo se</strong><span>U roku od 1–2 radna dana, sa pitanjima ako nešto fali ili predlogom za kratak poziv.</span></li>
+            <li><strong>Dobijate okvir</strong><span>Posle razgovora šaljemo obim, cenu i rok. Ako nismo pravi izbor, kažemo to odmah.</span></li>
+          </ol>
         </div>
-        <div class="kontakt-info__note">
-          Što jasnije opišete cilj projekta, lakše i brže možemo da damo precizan odgovor.
+        <div class="k3-box k3-box--dark">
+          <p class="h3-kicker">B2B portal</p>
+          <h3>Želite prvo da vidite kako radi?</h3>
+          <p>Demo je otvoren: uđite kao kupac, vlasnik ili komercijalista, bez lozinke.</p>
+          <a href="https://demo.studio-one.rs/demo" class="h3-btn h3-btn--lime">Isprobaj demo →</a>
         </div>
-      </div>
+        <p class="k3-small">Radno vreme: ponedeljak – petak, 09–18h</p>
+      </aside>
 
     </div>
   </section>
-
-  <!-- ══════════════════════════════════════════
-       REASSURANCE
-  ══════════════════════════════════════════════ -->
-  <div class="kontakt-reassurance reveal">
-    <div class="kontakt-reassurance__inner">
-      <p class="kontakt-reassurance__text">
-        "Ne šaljemo generičke odgovore. Ako procenimo da postoji dobar fit, javljamo se sa jasnim pravcem i sledećim korakom."
-      </p>
-      <div class="kontakt-reassurance__meta">
-        Odgovor u roku od<br>1–2 radna dana
-      </div>
-    </div>
-  </div>
-
-  <!-- ══════════════════════════════════════════
-       ALT KONTAKT
-  ══════════════════════════════════════════════ -->
-  <div class="kontakt-alt">
-    <div class="kontakt-alt__inner">
-      <div>
-        <p class="kontakt-alt__label">Ili nam pišite direktno</p>
-        <a href="mailto:hello@studio-one.rs" class="kontakt-alt__email" data-cursor="send">
-          hello@studio-one.rs
-        </a>
-      </div>
-      <div>
-        <p class="kontakt-alt__label">Radno vreme</p>
-        <p class="kontakt-alt__value">Pon – Pet · 09:00 – 18:00</p>
-      </div>
-    </div>
-  </div>
-
-  <!-- ══════════════════════════════════════════
-       CLOSING BLOCK
-  ══════════════════════════════════════════════ -->
-  <section class="kontakt-close">
-    <div class="kontakt-close__inner reveal">
-      <p class="kontakt-close__label">— Zašto sada?</p>
-      <h2 class="kontakt-close__title">
-        Dobar projekat počinje<br><em>jasnim razgovorom.</em>
-      </h2>
-      <p class="kontakt-close__text">
-        Ako osećate da je vreme da vaš sajt konačno izgleda i funkcioniše na nivou vašeg brenda — pošaljite nam upit. Sve ostalo se dogovori.
-      </p>
-    </div>
-  </section>
+  </main>
 
   <!-- ── FOOTER ────────────────────────────── -->
   <footer class="footer">

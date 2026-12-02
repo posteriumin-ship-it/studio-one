@@ -37,8 +37,10 @@
   <link rel="stylesheet" href="../../css/kontakt.css">
   <link rel="stylesheet" href="../../css/responsive.css">
   <link rel="stylesheet" href="../../css/v3.css">
+  <link rel="stylesheet" href="../../css/home-v3.css">
+  <link rel="stylesheet" href="../../css/pages-v3.css">
 </head>
-<body class="page-kontakt lang-en" data-dark-hero>
+<body class="page-kontakt lang-en">
 
   <!-- ── CURSOR ─────────────────────────────── -->
   <div class="c-ring" id="cRing"></div>
@@ -93,45 +95,18 @@
     <a href="contact.html" class="nav__mobile-cta">Book a call →</a>
   </nav>
 
-  <!-- ══════════════════════════════════════════
-       HERO — dark
-  ══════════════════════════════════════════════ -->
-  <section class="kontakt-hero">
-    <div class="kontakt-hero__inner">
-
-      <!-- Left: headline -->
-      <div>
-        <p class="kontakt-hero__label reveal">— Inquiry &amp; collaboration</p>
-        <h1 class="kontakt-hero__title reveal-clip">
-          <span>Tell us what</span>
-          <span>you need.</span>
-        </h1>
-        <p class="kontakt-hero__sub reveal-blur">
-          If you're looking for a website or redesign that needs to leave a serious impression
-          and has a clear purpose, send us a few basic details about the project. The first
-          conversation is there to assess fit, realistic scope, and the best next step.
-        </p>
+  <!-- ── HERO ──────────────────────────────── -->
+  <main>
+  <section class="p3-hero k3-hero">
+    <div class="h3-wrap">
+      <p class="h3-kicker">Contact</p>
+      <h1>Tell us what you need, <em>and we’ll tell you how and for how much.</em></h1>
+      <p class="p3-hero__sub">Send a few basic details about the project. We reply within 1–2 working days with a price range, a timeline and the next step.</p>
+      <div class="p3-hero__stats">
+        <div><strong>1–2 days</strong><span>to reply to your enquiry</span></div>
+        <div><strong>from €490</strong><span>a clear starting price</span></div>
+        <div><strong>no commitment</strong><span>the first call is free</span></div>
       </div>
-
-      <!-- Right: "At a glance" trust list -->
-      <div class="kontakt-hero__right reveal reveal-d2">
-        <p class="kontakt-trust__label">At a glance</p>
-        <ul class="kontakt-trust">
-          <li>
-            <span class="kontakt-trust__n">01</span>
-            <span class="kontakt-trust__t">Reply within 1–2 business days</span>
-          </li>
-          <li>
-            <span class="kontakt-trust__n">02</span>
-            <span class="kontakt-trust__t">A concrete next step, not an auto-reply</span>
-          </li>
-          <li>
-            <span class="kontakt-trust__n">03</span>
-            <span class="kontakt-trust__t">Your inquiry stays between us — never shared</span>
-          </li>
-        </ul>
-      </div>
-
     </div>
   </section>
 
@@ -142,7 +117,7 @@
     <div class="kontakt-main__inner">
 
       <!-- ── Form ─────────────────────────── -->
-      <div class="reveal">
+      <div class="k3-formcard reveal">
         <!-- Success state (shown after JS submit) -->
         <div class="kontakt-success" id="kontaktSuccess" aria-live="polite">
           <p class="kontakt-success__label">— Received</p>
@@ -228,6 +203,10 @@
             <div class="kontakt-pills" role="group" aria-label="Project type">
               <input class="kontakt-pill" type="radio" name="service" id="tip-novi" value="New website" checked />
               <label for="tip-novi">New website</label>
+              <input class="kontakt-pill" type="radio" name="service" id="tip-shop" value="Online store" />
+              <label for="tip-shop">Online store</label>
+              <input class="kontakt-pill" type="radio" name="service" id="tip-b2b" value="B2B portal" />
+              <label for="tip-b2b">B2B portal</label>
 
               <input class="kontakt-pill" type="radio" name="service" id="tip-redizajn" value="Website redesign" />
               <label for="tip-redizajn">Redesign</label>
@@ -323,85 +302,27 @@
       </div>
 
       <!-- ── Info block ─────────────────────── -->
-      <div class="kontakt-info reveal reveal-d2">
-        <h2 class="kontakt-info__title">What happens<br>next</h2>
-        <div class="kontakt-steps">
-          <div class="kontakt-step">
-            <div class="kontakt-step__n">01</div>
-            <div class="kontakt-step__body">
-              <div class="kontakt-step__title">We review your inquiry</div>
-              <p class="kontakt-step__text">We read every inquiry carefully — no detail gets skipped.</p>
-            </div>
-          </div>
-          <div class="kontakt-step">
-            <div class="kontakt-step__n">02</div>
-            <div class="kontakt-step__body">
-              <div class="kontakt-step__title">We assess whether there's a fit</div>
-              <p class="kontakt-step__text">We look at whether this is a project where we can make a real difference.</p>
-            </div>
-          </div>
-          <div class="kontakt-step">
-            <div class="kontakt-step__n">03</div>
-            <div class="kontakt-step__body">
-              <div class="kontakt-step__title">We come back with a next step</div>
-              <p class="kontakt-step__text">If there's a good fit, you get a concrete response — not a generic auto-reply.</p>
-            </div>
-          </div>
+      <aside class="k3-aside reveal reveal-d2">
+        <div class="k3-box">
+          <h2>What happens after you enquire</h2>
+          <ol class="k3-steps">
+            <li><strong>We read it</strong><span>Every enquiry is read by a person, not a bot, looking at what you actually need.</span></li>
+            <li><strong>We get back to you</strong><span>Within 1–2 working days, with questions if something is missing or a suggested short call.</span></li>
+            <li><strong>You get a range</strong><span>After the call we send scope, price and timeline. If we’re not the right fit, we say so straight away.</span></li>
+          </ol>
         </div>
-        <div class="kontakt-info__note">
-          The more clearly you describe the project goal, the faster and more precisely we can respond.
+        <div class="k3-box k3-box--dark">
+          <p class="h3-kicker">B2B portal</p>
+          <h3>Want to see how it works first?</h3>
+          <p>The demo is open: enter as a customer, owner or sales rep, no password.</p>
+          <a href="https://demo.studio-one.rs/demo" class="h3-btn h3-btn--lime">Try the demo →</a>
         </div>
-      </div>
+        <p class="k3-small">Working hours: Monday – Friday, 09–18h</p>
+      </aside>
 
     </div>
   </section>
-
-  <!-- ══════════════════════════════════════════
-       REASSURANCE
-  ══════════════════════════════════════════════ -->
-  <div class="kontakt-reassurance reveal">
-    <div class="kontakt-reassurance__inner">
-      <p class="kontakt-reassurance__text">
-        "We don't send generic replies. If we feel there's a genuine fit, we come back with a clear direction and a concrete next step."
-      </p>
-      <div class="kontakt-reassurance__meta">
-        Response within<br>1–2 business days
-      </div>
-    </div>
-  </div>
-
-  <!-- ══════════════════════════════════════════
-       ALT CONTACT
-  ══════════════════════════════════════════════ -->
-  <div class="kontakt-alt">
-    <div class="kontakt-alt__inner">
-      <div>
-        <p class="kontakt-alt__label">Or write to us directly</p>
-        <a href="mailto:hello@studio-one.rs" class="kontakt-alt__email" data-cursor="send">
-          hello@studio-one.rs
-        </a>
-      </div>
-      <div>
-        <p class="kontakt-alt__label">Working hours</p>
-        <p class="kontakt-alt__value">Mon – Fri · 09:00 – 18:00 CET</p>
-      </div>
-    </div>
-  </div>
-
-  <!-- ══════════════════════════════════════════
-       CLOSING BLOCK
-  ══════════════════════════════════════════════ -->
-  <section class="kontakt-close">
-    <div class="kontakt-close__inner reveal">
-      <p class="kontakt-close__label">— Why now?</p>
-      <h2 class="kontakt-close__title">
-        A good project starts with<br><em>a clear conversation.</em>
-      </h2>
-      <p class="kontakt-close__text">
-        If you feel it's time for your website to finally look and work at the level of your brand — send us an inquiry. Everything else follows.
-      </p>
-    </div>
-  </section>
+  </main>
 
   <!-- ── FOOTER ────────────────────────────── -->
   <footer class="footer">
