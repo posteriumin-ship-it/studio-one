@@ -254,7 +254,7 @@
 .h3-story__step p { margin: 0; font-size: 17px; line-height: 1.6; color: var(--text-2); max-width: 28em; }
 .h3-story__mob { display: none; }
 
-.h3-story__stage { position: sticky; top: calc(50vh / var(--z, 1) - min(26vw / var(--z, 1), 300px)); }
+.h3-story__stage { position: sticky; top: var(--stage-top, calc(50vh / var(--z, 1) - min(26vw / var(--z, 1), 300px))); max-width: min(1180px, calc((100vh / var(--z, 1) - 380px) * 1.6)); justify-self: end; width: 100%; }
 .h3-story__frame { position: relative; border-radius: 16px; overflow: hidden; background: #fff; box-shadow: 0 40px 80px -40px rgba(17,17,16,.45), 0 0 0 1px var(--line); }
 .h3-story__frame .h3-browser__bar span { transition: opacity 300ms var(--ease); }
 .h3-story__view { position: relative; aspect-ratio: 1200 / 750; }
@@ -313,3 +313,13 @@
 .h3-card__img, .h3-feature__img { display: block; overflow: hidden; }
 .h3-feature__img { height: 100%; }
 .h3-vid__link { display: block; color: inherit; text-decoration: none; }
+
+/* ── široki ekrani (sajt preko cele širine): krupniji naslovi, slika u heroju staje u visinu ekrana ── */
+@media (min-width: 1440px) {
+  .h3-hero__title { font-size: clamp(64px, 5vw, 112px); }
+  .h3-title { font-size: clamp(44px, 3.6vw, 80px); }
+  .p3-hero h1 { font-size: clamp(56px, 4.8vw, 104px); }
+  .h3-hero__sub, .p3-hero__sub { font-size: clamp(19px, 1.15vw, 22px); }
+  .h3-lead { font-size: clamp(17px, 1.05vw, 20px); }
+  .h3-hero__visual { width: 100%; max-width: calc((100vh / var(--z, 1) - 240px) * 1.5); justify-self: end; }
+}

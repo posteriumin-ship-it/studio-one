@@ -23,6 +23,20 @@
     }
     activate(0);
 
+    /* Ekran priče stoji tačno na sredini visine, kolika god da je slika i uvećanje */
+    var stage = root.querySelector('.h3-story__stage');
+    function center() {
+      if (!stage || getComputedStyle(stage).display === 'none') return;
+      var z = stage.offsetHeight ? stage.getBoundingClientRect().height / stage.offsetHeight : 1;
+      var navH = 72;
+      var vh = window.innerHeight / z;
+      var top = Math.max(navH, (vh - stage.offsetHeight) / 2 + navH / 2);
+      stage.style.setProperty('--stage-top', Math.round(top) + 'px');
+    }
+    center();
+    window.addEventListener('resize', center);
+    window.addEventListener('load', center);
+
     if (!('IntersectionObserver' in window)) return;
     var io = new IntersectionObserver(function (entries) {
       entries.forEach(function (e) {

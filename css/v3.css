@@ -59,10 +59,17 @@
   }
 }
 
-/* Meni poravnat sa sadržajem (1280 px) i na širokim ekranima,
-   umesto da logo i dugme beže u uglove. */
-@media (min-width: 1100px) {
+/* Do 1440 px sadržaj je u okviru od 1280 px i meni je poravnat sa njim. */
+@media (min-width: 1100px) and (max-width: 1439px) {
   .nav { padding-inline: max(var(--gutter), calc((100% - 1280px) / 2 + 32px)); }
+}
+/* Od 1440 px naviše sajt ide preko cele širine ekrana, sa istim
+   bočnim razmakom za meni, sadržaj i podnožje. */
+@media (min-width: 1440px) {
+  :root { --max: none; --side: clamp(48px, 4.2vw, 96px); --gutter: var(--side); }
+  .nav { padding-inline: var(--side); }
+  html .h3-wrap, html .page-kontakt .kontakt-main__inner { max-width: none; padding-inline: var(--side); }
+  .footer { padding-inline: var(--side) !important; }
 }
 
 /* Veliki i ultraširoki ekrani (2560, 3440…): ceo sajt se srazmerno uveća,
