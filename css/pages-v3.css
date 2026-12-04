@@ -271,3 +271,21 @@
   .k3-box { padding: 24px; }
   .page-kontakt .kontakt-submit .btn-primary { width: 100%; justify-content: center; }
 }
+
+/* ── Strane za pojedinačne usluge (SEO) ────────────────────── */
+.p3-hero .h3-kicker a { color: inherit; }
+.p3-hero .p3-actions { margin-top: 8px; }
+.p3-extra__grid span a, .p3-facts dd a, .h3-faq__list p a { color: inherit; font-weight: 600; }
+.p3-extra + .p3-support { border-top: 1px solid var(--line); }
+.p3-related { padding-block: 48px; border-top: 1px solid var(--line); }
+.p3-related .h3-kicker { margin: 0 0 8px; }
+.p3-table { overflow-x: auto; margin-top: 8px; }
+.p3-table table { width: 100%; min-width: 640px; border-collapse: collapse; text-align: left; font-size: 16px; }
+.p3-table th, .p3-table td { padding: 20px 20px 20px 0; border-bottom: 1px solid var(--line); vertical-align: baseline; }
+.p3-table thead th { font-size: 14px; font-weight: 600; color: var(--olive); padding-block: 10px; }
+.p3-table tbody th { font-weight: 600; }
+.p3-table td { color: var(--text-2); }
+.p3-table b { font-family: var(--font-serif); font-weight: 400; font-size: 26px; color: var(--ink); white-space: nowrap; }
+/* Četiri stavke: jedan red na računaru, dva para na tabletu. */
+@media (min-width: 640px) { .p3-extra__grid:has(> li:nth-child(4):last-child) { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 1100px) { .p3-extra__grid:has(> li:nth-child(4):last-child) { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
