@@ -62,6 +62,47 @@
 .b3-box .h3-btn { margin-top: 6px; }
 .b3-box .h3-btn:hover { color: var(--ink); }
 
+/* pretraga koja se kopira klikom */
+.b3-copy {
+  position: relative; display: inline-flex; align-items: center; gap: 8px; margin: 0; padding: 0;
+  border: 0; background: none; font: inherit; color: inherit; cursor: pointer; vertical-align: baseline;
+}
+.b3-copy code { transition: box-shadow 200ms var(--ease), background-color 200ms var(--ease); }
+.b3-copy::after {
+  content: "Kopiraj"; font: 600 12px/1 var(--font-sans); color: var(--olive);
+  opacity: 0; transform: translateX(-4px); transition: opacity 200ms var(--ease), transform 200ms var(--ease);
+}
+.b3-copy:hover code, .b3-copy:focus-visible code { box-shadow: inset 0 0 0 1.5px var(--olive); }
+.b3-copy:hover::after, .b3-copy:focus-visible::after { opacity: 1; transform: none; }
+.b3-copy:focus-visible { outline: none; }
+.b3-copy.is-copied code { background: var(--accent); box-shadow: inset 0 0 0 1.5px var(--accent); }
+.b3-copy.is-copied::after { content: "Kopirano ✓"; opacity: 1; transform: none; }
+@media (hover: none) { .b3-copy::after { opacity: 1; transform: none; } }
+
+/* članak + desna kolona */
+.b3-layout { display: grid; grid-template-columns: minmax(0, 720px) minmax(0, 1fr); gap: clamp(48px, 6vw, 112px); align-items: start; }
+.b3-side { display: none; position: sticky; top: 112px; justify-self: end; width: 100%; max-width: 340px; }
+.b3-side__inner { display: flex; flex-direction: column; gap: 20px; }
+.b3-toc--side { background: transparent; box-shadow: none; padding: 0 0 0 20px; border-left: 1px solid var(--line); border-radius: 0; }
+.b3-toc--side ol { padding-left: 0; list-style: none; font-size: 15px; }
+.b3-toc--side li + li { margin-top: 10px; }
+.b3-toc--side a { color: var(--text-3); font-weight: 500; transition: color 200ms var(--ease); }
+.b3-toc--side a:hover, .b3-toc--side a.is-active { color: var(--ink); text-decoration: none; }
+.b3-toc--side a.is-active { font-weight: 600; }
+.b3-side__cta { padding: 24px; border-radius: 18px; background: var(--ink); color: #D9D4C9; display: flex; flex-direction: column; gap: 12px; align-items: flex-start; }
+.b3-side__cta p { margin: 0; font-size: 15px; line-height: 1.55; }
+.b3-side__cta .b3-side__title { font-family: var(--font-serif); font-size: 24px; line-height: 1.15; color: var(--paper); letter-spacing: -0.01em; }
+.b3-side__cta .h3-btn { min-height: 46px; padding: 0 20px; font-size: 15px; margin-top: 4px; }
+.b3-side__cta .h3-btn:hover { color: var(--ink); }
+
+@media (min-width: 1080px) {
+  .b3-side { display: block; }
+  .b3-toc--inline { display: none; }
+}
+@media (max-width: 1079px) {
+  .b3-layout { grid-template-columns: minmax(0, 1fr); }
+}
+
 @media (max-width: 760px) {
   .b3-grid { grid-template-columns: minmax(0, 1fr); }
   .b3-body { font-size: 17px; }
