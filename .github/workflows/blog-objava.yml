@@ -1,0 +1,37 @@
+# Svakog jutra objavljuje članke bloga čiji je datum stigao (tools/blog/clanci/*.json).
+# Push na main zatim pokreće objavu na Vercelu.
+name: Blog: dnevna objava
+
+on:
+  schedule:
+    - cron: "30 5 * * *"   # 06:30 zimi / 07:30 leti po beogradskom vremenu
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: blog-objava
+  cancel-in-progress: false
+
+jobs:
+  objava:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Napravi strane bloga za današnji datum
+        run: python3 tools/blog/build.py
+      - name: Sačuvaj i pošalji ako ima promena
+        run: |
+          if [ -z "$(git status --porcelain blog sitemap.xml)" ]; then
+            echo "Danas nema novog članka."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add blog sitemap.xml
+          git commit -m "Blog: dnevna objava $(TZ=Europe/Belgrade date +%F)"
+          git push

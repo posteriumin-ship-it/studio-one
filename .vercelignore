@@ -10,3 +10,4 @@ _notion-csv
 build-v2.js
 package*.json
 tools
+.github

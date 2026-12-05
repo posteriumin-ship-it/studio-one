@@ -1,8 +1,12 @@
 """Pravi strane bloga iz tools/blog/clanci/*.json.
 
 Pokretanje iz korena sajta:  python3 tools/blog/build.py
+Objavljuju se samo članci čiji je "date" danas ili ranije (po beogradskom vremenu).
+Za proveru drugog dana:      BLOG_DANAS=2026-12-20 python3 tools/blog/build.py
+Članci za kasnije se ne prave, a linkovi ka njima ostaju običan tekst dok ne izađu.
 """
-import json, os, re, sys, glob
+import json, os, re, sys, glob, shutil, datetime
+from zoneinfo import ZoneInfo
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 SITE = "https://www.studio-one.rs"
@@ -298,7 +302,7 @@ def lista(arts):
         {"@type": "Blog", "name": "Studio One blog", "url": url, "inLanguage": "sr", "publisher": ORG,
          "blogPost": [{"@type": "BlogPosting", "headline": a["title"], "url": f"{url}{a['slug']}/",
                        "datePublished": a["date"]} for a in arts]}]}
-    grupe = [(k, ime, [a for a in arts if a["kicker"] == ime]) for k, ime in KATEGORIJE]
+    grupe = [(k, ime, sorted([a for a in arts if a["kicker"] == ime], key=lambda a: a["date"], reverse=True)) for k, ime in KATEGORIJE]
     grupe = [g for g in grupe if g[2]]
     chips = "".join(f'<a class="p3-chip" href="#{k}">{ime} <small>{len(lst)}</small></a>' for k, ime, lst in grupe)
     sekcije = ""
@@ -356,11 +360,37 @@ def mapa_sajta(arts):
     open(p, "w", encoding="utf-8").write(s.replace(anchor, blok + anchor, 1))
 
 
+def danas():
+    return os.environ.get("BLOG_DANAS") or datetime.datetime.now(ZoneInfo("Europe/Belgrade")).date().isoformat()
+
+
+def samo_objavljeni(arts, dan):
+    pub = [a for a in arts if a["date"] <= dan]
+    pub_slugs = {a["slug"] for a in pub}
+
+    def link(m):
+        return m.group(0) if m.group(1) in pub_slugs else m.group(2)
+
+    for a in pub:
+        a["body"] = re.sub(r'<a href="\.\./([^"/]+)/">(.*?)</a>', link, a["body"])
+        if a["related"] not in pub_slugs:
+            iste = [b["slug"] for b in pub if b["slug"] != a["slug"] and b["kicker"] == a["kicker"]]
+            ostali = [b["slug"] for b in pub if b["slug"] != a["slug"]]
+            a["related"] = (iste or ostali)[0]
+    return pub
+
+
 if __name__ == "__main__":
-    arts = ucitaj()
+    dan = danas()
+    sve = ucitaj()
+    arts = samo_objavljeni(sve, dan)
     by_slug = {a["slug"]: a for a in arts}
     for a in arts:
         write(f"blog/{a['slug']}/index.html", clanak(a, by_slug))
+    for d in glob.glob(os.path.join(ROOT, "blog", "*", "")):
+        if os.path.basename(d.rstrip("/")) not in by_slug:
+            shutil.rmtree(d)
     write("blog/index.html", lista(arts))
     mapa_sajta(arts)
-    print(f"{len(arts)} članaka, lista i mapa sajta napravljeni")
+    sledeci = sorted(a["date"] for a in sve if a["date"] > dan)
+    print(f"{dan}: objavljeno {len(arts)} od {len(sve)} članaka; sledeći {sledeci[0] if sledeci else 'nema'}")
