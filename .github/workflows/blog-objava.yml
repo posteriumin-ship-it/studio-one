@@ -1,6 +1,6 @@
 # Svakog jutra objavljuje članke bloga čiji je datum stigao (tools/blog/clanci/*.json).
 # Push na main zatim pokreće objavu na Vercelu.
-name: Blog: dnevna objava
+name: "Blog - dnevna objava"
 
 on:
   schedule:
