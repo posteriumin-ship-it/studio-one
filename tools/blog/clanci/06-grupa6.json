@@ -1,0 +1,187 @@
+[
+  {
+    "slug": "ai-za-administrativne-poslove",
+    "kicker": "Veštačka inteligencija",
+    "title": "AI za dosadne poslove: gde stvarno štedi vreme u maloj firmi",
+    "h1": "AI za dosadne poslove: gde <em>stvarno štedi vreme</em> u maloj firmi",
+    "seo_title": "AI za administrativne poslove u maloj firmi | Studio One",
+    "desc": "AI za administrativne poslove štedi vreme kod prepisivanja, sažimanja i prvih nacrta. Pogledajte gde pomaže, gde greši i kako da ga firma koristi bezbedno.",
+    "card": "Mala firma ne treba skup četbot. Treba joj alat koji brzo prepiše katalog, sažme ugovor i napiše prvi nacrt mejla. Evo gde AI pomaže, a gde pravi štetu.",
+    "read": "5 min čitanja",
+    "toc": [
+      [
+        "gde-stedi",
+        "Gde AI stvarno štedi vreme"
+      ],
+      [
+        "gde-gresi",
+        "Gde AI greši i zašto"
+      ],
+      [
+        "brojevi",
+        "Brojevi, cene i šifre uvek proverava čovek"
+      ],
+      [
+        "podaci",
+        "Šta nikad ne ubacujete u AI alat"
+      ],
+      [
+        "kako-poceti",
+        "Kako da počnete bez velikog ulaganja"
+      ]
+    ],
+    "body": "<p class=\"b3-lead\">AI za administrativne poslove najviše pomaže tamo gde je posao dosadan, a provera brza. Prepisivanje, sažimanje i prvi nacrti su dobra mesta. Odluke, brojevi i sve što ide kupcu bez provere nisu.</p>\n<p>Vlasnici malih firmi su siti ponuda za „AI rešenja”. Svaki program sada ima dugme sa veštačkom inteligencijom, a mnoga od tih dugmadi ne rade ništa korisno. Jedan vlasnik prodavnice je napisao da mu ne treba skup četbot, nego alat koji pouzdano prepiše katalog dobavljača i ne izmisli nijednu cenu.</p>\n<p>To je dobar test za svaku primenu. Ako rezultat možete da proverite za minut, AI Vam verovatno štedi vreme. Ako provera traje koliko i sam posao, ne štedi ništa.</p>\n{toc}\n<h2 id=\"gde-stedi\">Gde AI stvarno štedi vreme</h2>\n<p>Alati kao što su ChatGPT, Claude ili Gemini dobro rade sa tekstom. Najbolji su kad im date gotov materijal i tražite da ga preurede, a ne da izmisle nešto novo.</p>\n<ul>\n<li><strong>Prepisivanje i preuređivanje.</strong> Spisak proizvoda iz PDF kataloga u tabelu, adrese iz mejlova u jedan spisak, beleške sa sastanka u čiste tačke.</li>\n<li><strong>Sažimanje.</strong> Dugačak ugovor, uslovi dobavljača ili tender: AI može da izdvoji rokove, obaveze i stvari koje treba pitati.</li>\n<li><strong>Prvi nacrt.</strong> Odgovor kupcu koji se žali, opis proizvoda, oglas za posao, uputstvo za novog zaposlenog. Vi ispravljate, ali ne počinjete od prazne strane.</li>\n<li><strong>Prevod.</strong> Mejl partneru iz inostranstva ili prevod opisa proizvoda. Za ugovore i zvanične dokumente i dalje treba čovek.</li>\n<li><strong>Formule i tabele.</strong> Ako ne znate kako se u Excel-u pravi neka formula, AI će Vam je objasniti na običnom jeziku.</li>\n</ul>\n<p>Zajedničko za sve ovo je da Vi imate izvor. AI samo menja oblik onoga što već postoji, a Vi lako uporedite rezultat sa originalom.</p>\n<h2 id=\"gde-gresi\">Gde AI greši i zašto</h2>\n<p>Jezički modeli (programi koji pišu tekst kao čovek) ne znaju činjenice onako kako ih zna knjigovođa. Oni pišu ono što zvuči verovatno. Zato ponekad samouvereno izmisle broj, datum, zakon ili ime koje ne postoji.</p>\n<p>Ovo se najčešće dešava kad tražite podatke koje alat nema. Pitanje „koliki je rok za ovu prijavu” je rizično. Pitanje „izdvoji sve rokove iz ovog dokumenta” je mnogo sigurnije, jer odgovor možete da proverite u dokumentu.</p>\n<p>Još jedna zamka su dugačke liste. Kad AI prepisuje katalog od stotinu stavki, može da preskoči red ili da spoji dva proizvoda. Rezultat izgleda uredno, pa grešku niko ne traži.</p>\n<h2 id=\"brojevi\">Brojevi, cene i šifre uvek proverava čovek</h2>\n<p>Postavite jedno pravilo u firmi: svaki broj koji prođe kroz AI proverava čovek pre nego što ode kupcu, u knjigovodstvo ili na sajt. To važi za cene, količine, šifre artikala, brojeve računa i datume.</p>\n<p>Praktičan način je da tražite od alata da uz svaki red navede odakle ga je uzeo. Onda proverite nekoliko redova nasumično. Ako nađete i jednu grešku, proverite sve.</p>\n<p class=\"b3-note\"><strong>Pažljivo sa uplatama.</strong> AI nikad ne sme da bude izvor broja računa ili iznosa za uplatu. Prevaranti već koriste veštačku inteligenciju da pišu uverljive lažne fakture i mejlove. Kako se oni prepoznaju, piše u članku <a href=\"../phishing-mejlovi-ai/\">o lažnim mejlovima napisanim veštačkom inteligencijom</a>.</p>\n<h2 id=\"podaci\">Šta nikad ne ubacujete u AI alat</h2>\n<p>Besplatne verzije AI alata mogu da čuvaju ono što im pošaljete i da to koriste za dalji razvoj. Uslovi se razlikuju od alata do alata i menjaju se. Zato je najsigurnije da pretpostavite da sve što ubacite više nije samo Vaše.</p>\n<ul>\n<li>Lozinke, pristupni podaci i ključevi za programe.</li>\n<li>Lični podaci kupaca i zaposlenih: matični brojevi, adrese, zdravstveni podaci.</li>\n<li>Poverljivi ugovori, cenovnici za partnere i finansijski izveštaji koji nisu javni.</li>\n</ul>\n<p>Ako morate da radite sa takvim dokumentom, prvo uklonite imena i brojeve. Za stalni rad sa poverljivim podacima proverite da li alat ima poslovnu verziju koja jasno navodi da se Vaši podaci ne koriste za obuku. Isto važi i za nalog: uključite <a href=\"../prijava-u-dva-koraka/\">prijavu u dva koraka</a>, jer AI nalog sa istorijom razgovora može da otkrije mnogo o firmi.</p>\n<h2 id=\"kako-poceti\">Kako da počnete bez velikog ulaganja</h2>\n<p>Ne treba Vam projekat ni konsultant. Treba Vam jedan dosadan posao koji se ponavlja svake nedelje i jedna osoba koja će ga probati.</p>\n<ol>\n<li>Izaberite posao gde imate izvor i gde je rezultat lako proveriti, na primer sređivanje beležaka sa sastanka.</li>\n<li>Probajte ga dve nedelje sa besplatnom ili osnovnom verzijom alata.</li>\n<li>Zapišite koliko vremena je trajao posao pre, a koliko sada, zajedno sa proverom.</li>\n<li>Zapišite svaku grešku koju je AI napravio.</li>\n<li>Tek onda odlučite da li vredi plaćati veći paket ili uvoditi alat drugim zaposlenima.</li>\n</ol>\n<p>Budite sumnjičavi prema svakome ko nudi „AI rešenje” pre nego što pita šta Vaša firma radi svaki dan. Dobra primena počinje od konkretnog posla, ne od alata. Ista logika važi i za sajt: kako programeri koriste AI da brže i bezbednije rade, pisali smo u članku <a href=\"../programeri-vestacka-inteligencija/\">o veštačkoj inteligenciji u izradi sajtova</a>.</p>",
+    "box_title": "Ne znate gde bi AI pomogao Vašoj firmi?",
+    "box_text": "Opišite nam posao koji Vam oduzima najviše vremena. Besplatno Vam kažemo da li AI tu može da pomogne i na šta da pazite.",
+    "related": "programeri-vestacka-inteligencija",
+    "date": "2027-03-01"
+  },
+  {
+    "slug": "lazne-seo-ponude",
+    "kicker": "Google i SEO",
+    "title": "„Primetili smo da Vaš sajt…”: kako da prepoznate bezvredne SEO ponude",
+    "h1": "„Primetili smo da Vaš sajt…”: kako da prepoznate <em>bezvredne SEO ponude</em>",
+    "seo_title": "Lažne SEO ponude: kako da ih prepoznate | Studio One",
+    "desc": "Lažne SEO ponude stižu svaki dan i liče jedna na drugu. Naučite znake po kojima se prepoznaju i proverite sami da li Vaš sajt zaista ima problem na Google-u.",
+    "card": "„Niko ne vidi Vaš sajt”, „garantujemo prvo mesto”, „besplatna analiza”. Evo kako da prepoznate šablonsku SEO ponudu i šta da proverite pre nego što odgovorite.",
+    "read": "5 min čitanja",
+    "toc": [
+      [
+        "kako-izgleda",
+        "Kako izgleda tipična ponuda"
+      ],
+      [
+        "znaci",
+        "Sedam znakova bezvredne ponude"
+      ],
+      [
+        "steta",
+        "Zašto loš SEO može da šteti"
+      ],
+      [
+        "provera",
+        "Kako sami da proverite stanje sajta"
+      ],
+      [
+        "dobra-ponuda",
+        "Kako izgleda ozbiljna ponuda"
+      ]
+    ],
+    "body": "<p class=\"b3-lead\">Lažne SEO ponude se prepoznaju po tome što ne govore ništa konkretno o Vašem sajtu. Pošiljalac nije pogledao Vaš sajt, nego je isti mejl poslao hiljadama firmi. Takvu ponudu najbolje je obrisati bez odgovora.</p>\n<p>SEO (optimizacija za pretraživače) je posao kojim se sajt dovodi bliže vrhu Google rezultata. To je pravi posao i može mnogo da pomogne. Ali oko njega postoji i ogromna industrija šablonskih mejlova koji žive od straha vlasnika.</p>\n<p>Na forumima vlasnici malih firmi pišu da dobijaju takve poruke svaki dan. Jedan je te pošiljaoce nazvao lešinarima. Drugi se smeju rečenici „niko ne vidi Vaš sajt”, koju dobijaju čak i firme koje su prve na Google-u za svoje ime.</p>\n{toc}\n<h2 id=\"kako-izgleda\">Kako izgleda tipična ponuda</h2>\n<p>Mejl obično počinje sa „Primetili smo da Vaš sajt…” ili „Radili smo analizu Vašeg sajta…”. Zatim sledi lista problema koji zvuče ozbiljno: „spori sajt”, „loši linkovi”, „ne pojavljujete se na Google-u”. Na kraju je poziv na „besplatnu analizu” ili kratak razgovor.</p>\n<p>Problem nije u tome što sajt nema mane. Skoro svaki sajt ima nešto da se popravi. Problem je što pošiljalac to ne zna, nego pogađa, a mejl je napisan tako da se uplašite.</p>\n<h2 id=\"znaci\">Sedam znakova bezvredne ponude</h2>\n<ol>\n<li><strong>Nema konkretne stranice ni podatka.</strong> Ozbiljan stručnjak napiše koja tačno stranica ima problem i kako je to proverio.</li>\n<li><strong>Garantuju prvo mesto na Google-u.</strong> Niko ne kontroliše Google rezultate, pa niko ozbiljan ne garantuje poziciju. Google to i sam navodi u svojim savetima za izbor SEO stručnjaka.</li>\n<li><strong>Mejl stiže sa besplatne adrese.</strong> Firma koja nudi rad na sajtu, a piše sa Gmail ili sličnog naloga bez sopstvenog domena, retko je ono za šta se predstavlja.</li>\n<li><strong>Pozdrav je opšti.</strong> „Poštovani vlasniče sajta” ili samo naziv domena umesto imena firme.</li>\n<li><strong>Ne kažu ko su.</strong> Nema adrese, matičnog broja, sajta sa radovima ni imena odgovorne osobe.</li>\n<li><strong>Nude „hiljade linkova” ili brze rezultate.</strong> Masovno kupljeni linkovi su jedna od stvari koje Google kažnjava.</li>\n<li><strong>Prave pritisak.</strong> „Ponuda važi do petka”, „konkurencija Vas prestiže”, „Google će Vas ukloniti”.</li>\n</ol>\n<p>Ako ponuda ima dva ili više ovih znakova, ne gubite vreme na „besplatnu analizu”. Ona je obično samo automatski izveštaj iz nekog alata, posle koga sledi prodaja paketa.</p>\n<h2 id=\"steta\">Zašto loš SEO može da šteti</h2>\n<p>Najgore što može da Vam se desi nije da platite uslugu koja ne radi ništa. Gore je kad usluga radi nešto loše. Jeftin SEO često znači da neko kupuje linkove sa sumnjivih sajtova ili ubacuje gomilu tekstova bez smisla na Vaš sajt.</p>\n<p>Takvi linkovi dolaze sa istih mreža sajtova na kojima rade kazino i spam stranice. U našem pregledu 80 sajtova firmi iz Srbije i regiona našli smo kazino i slot spam na 35 sajtova. Kako takav spam izgleda u Google rezultatima, objasnili smo u članku <a href=\"../kazino-linkovi-na-sajtu/\">o kazino linkovima na sajtu</a>.</p>\n<p class=\"b3-note\"><strong>Ne dajte pristup sajtu nekome koga ne znate.</strong> Neke ponude traže administratorski nalog „da bi se uradila analiza”. Analiza spolja ne traži nikakav pristup. Ako ste nekome već dali nalog, proverite <a href=\"../ko-ima-pristup-sajtu/\">ko sve ima pristup Vašem sajtu</a>.</p>\n<h2 id=\"provera\">Kako sami da proverite stanje sajta</h2>\n<p>Pre nego što poverujete bilo kome, pogledajte šta kaže sam Google. Za to postoji Google Search Console, besplatan alat u kome vidite za koje pretrage se Vaš sajt pojavljuje, koliko ljudi klikne i da li Google vidi neki problem.</p>\n<ul>\n<li>U izveštaju o učinku vidite pretrage, prikaze i klikove za poslednjih nekoliko meseci.</li>\n<li>U izveštaju o indeksiranju vidite koje stranice Google zna i da li neke ima previše.</li>\n<li>U delu o bezbednosti vidite da li je Google našao hakovanje ili spam.</li>\n</ul>\n<p>Kako da čitate ova tri izveštaja bez tehničkog znanja, piše u vodiču <a href=\"../google-search-console-vodic/\">Google Search Console za vlasnike firmi</a>. Probajte i jednostavnu pretragu: ukucajte ime svoje firme i glavnu uslugu sa gradom, na primer <code>vodoinstalater Novi Sad</code>, pa pogledajte gde ste.</p>\n<h2 id=\"dobra-ponuda\">Kako izgleda ozbiljna ponuda</h2>\n<p>Ozbiljan stručnjak prvo pita, pa tek onda nudi. Želi da zna šta prodajete, ko su Vam kupci i odakle oni sada dolaze. Ne obećava mesto na Google-u, nego objašnjava šta će uraditi i kako ćete meriti rezultat.</p>\n<ul>\n<li>Jasno piše koje stranice menja i zašto.</li>\n<li>Rezultat meri upitima i prodajom, ne samo posetama.</li>\n<li>Ne traži da potpišete dugačak ugovor pre nego što vidite prve rezultate.</li>\n<li>Ostavlja Vama vlasništvo nad sajtom, Search Console nalogom i svim pristupima.</li>\n</ul>\n<p>Šablonske mejlove možete da filtrirate u pošti po rečima kao što su „SEO”, „rankings” ili „first page”, i da ih šaljete u poseban folder. Pogledajte ih jednom mesečno ako želite, ali ne odgovarajte iz straha.</p>",
+    "box_title": "Dobili ste SEO ponudu i niste sigurni?",
+    "box_text": "Pošaljite nam adresu sajta. Besplatno proveravamo da li problemi iz ponude zaista postoje i da li Vaš sajt ima nešto ozbiljnije, poput skrivenog spama.",
+    "related": "google-search-console-vodic",
+    "date": "2027-02-03"
+  },
+  {
+    "slug": "php-verzija-sajta",
+    "kicker": "Zaštita sajta",
+    "title": "Vaš sajt radi na softveru kome ističe podrška: šta je PHP i šta da pitate hosting",
+    "h1": "Vaš sajt radi na softveru kome ističe podrška: šta je <em>PHP</em> i šta da pitate hosting",
+    "seo_title": "PHP verzija sajta: šta je i zašto je bitna | Studio One",
+    "desc": "PHP verzija sajta određuje da li Vaš WordPress dobija bezbednosne ispravke. Saznajte kako da je proverite, šta da pitate hosting i kako da pređete bez kvara.",
+    "card": "Vaš WordPress može biti ažuriran, a sajt i dalje da radi na staroj verziji PHP-a kojoj je istekla podrška. Evo kako to da proverite i šta da pitate hosting.",
+    "read": "5 min čitanja",
+    "toc": [
+      [
+        "sta-je-php",
+        "Šta je PHP i zašto Vas se tiče"
+      ],
+      [
+        "istek-podrske",
+        "Šta znači da je podrška istekla"
+      ],
+      [
+        "kako-proveriti",
+        "Kako da proverite PHP verziju"
+      ],
+      [
+        "pitanja-hosting",
+        "Šta da pitate hosting"
+      ],
+      [
+        "prelazak",
+        "Kako da pređete na noviju verziju bez kvara"
+      ]
+    ],
+    "body": "<p class=\"b3-lead\">PHP verzija sajta može biti stara iako su WordPress i svi dodaci ažurirani. Ako je toj verziji istekla podrška, za nju više ne izlaze bezbednosne ispravke. Rupa koja se otkrije sutra na takvom sajtu ostaje otvorena.</p>\n<p>Većina vlasnika nikad nije čula za PHP, i to je u redu. Ali to je deo sajta koji niko ne vidi, pa ga niko ni ne menja. Godinama radi tiho, dok neko ne primeti da je zastareo.</p>\n<p>Programeri na forumima često pišu da je ovo više problem hostinga nego WordPress-a. Hosting odlučuje koja verzija je podrazumevana, a mnogi sajtovi ostaju na verziji koja je izabrana kad su napravljeni.</p>\n{toc}\n<h2 id=\"sta-je-php\">Šta je PHP i zašto Vas se tiče</h2>\n<p>PHP je programski jezik na kome radi WordPress. Kad neko otvori Vaš sajt, server pokreće PHP, koji iz baze uzima tekstove i od njih slaže stranicu. Bez PHP-a WordPress ne radi.</p>\n<p>PHP nije deo WordPress-a, nego je instaliran na serveru Vašeg hostinga. Zato ga ažuriranja u WordPress-u ne menjaju. Sajt može da ima najnoviji WordPress, a da ispod njega radi verzija PHP-a stara nekoliko godina.</p>\n<h2 id=\"istek-podrske\">Šta znači da je podrška istekla</h2>\n<p>Svaka verzija PHP-a ima ograničen period podrške. Neko vreme dobija i nove funkcije i ispravke, pa samo bezbednosne ispravke, a onda ništa. Posle toga ta verzija je „mrtva”: ako se u njoj nađe rupa, niko je više neće zatvoriti.</p>\n<p>Povremeno izlaze i hitna bezbednosna izdanja PHP-a, kad se otkrije ozbiljan problem. Sajtovi na podržanim verzijama dobiju ispravku čim je hosting instalira. Sajtovi na staroj verziji ostaju izloženi.</p>\n<p>Stara verzija ima i druge posledice. Novi dodaci i teme vremenom prestaju da je podržavaju. Tada ne možete da ažurirate dodatke, a to je druga velika rupa, o kojoj pišemo u članku <a href=\"../wordpress-dodaci-bezbednost/\">Stari dodaci (plugin-ovi): najveća rupa na WordPress sajtu</a>. Novije verzije PHP-a su često i brže, pa sajt može da se učitava sporije nego što bi morao.</p>\n<h2 id=\"kako-proveriti\">Kako da proverite PHP verziju</h2>\n<p>Postoje dva laka načina, i za oba Vam treba samo pristup koji verovatno već imate.</p>\n<ul>\n<li><strong>U WordPress-u.</strong> Ulogujte se kao administrator i otvorite Alati, pa Zdravlje sajta (na engleskom Tools, Site Health). U kartici Informacije, pod delom Server, piše verzija PHP-a. WordPress tu često i sam upozori ako je verzija zastarela.</li>\n<li><strong>Na hostingu.</strong> U kontrolnom panelu hostinga potražite opciju sa nazivom kao što je „PHP verzija”, „Select PHP Version” ili „MultiPHP Manager”. Tu se vidi verzija za svaki domen.</li>\n</ul>\n<p>Kad vidite broj, uporedite ga sa zvaničnom listom podržanih verzija na sajtu <code>php.net</code>, na stranici o podržanim verzijama. Ako Vaše verzije nema na listi podržanih, vreme je za prelazak.</p>\n<p class=\"b3-note\"><strong>Pazite na više sajtova na istom hostingu.</strong> Ako firma ima stari sajt, sajt za kampanju ili test verziju na istom nalogu, proverite i njih. Zaboravljeni sajt na staroj verziji može da bude ulaz i za ostale.</p>\n<h2 id=\"pitanja-hosting\">Šta da pitate hosting</h2>\n<p>Pošaljite hostingu kratak mejl sa ovim pitanjima. Dobar hosting će odgovoriti jasno i brzo.</p>\n<ol>\n<li>Koja verzija PHP-a trenutno radi na našem sajtu i da li je još podržana?</li>\n<li>Koje novije verzije nudite i da li mi mogu sami da ih izaberemo?</li>\n<li>Da li planirate da ukinete staru verziju i kada?</li>\n<li>Da li možete da napravite kopiju sajta za probu, na kojoj testiramo noviju verziju?</li>\n<li>Kako se pravi backup i kako se vraća ako nešto pođe naopako?</li>\n</ol>\n<p>Ako hosting ne nudi nijednu podržanu verziju, to je ozbiljan znak. Takav server verovatno zaostaje i u drugim stvarima, pa je vreme da razmislite o promeni.</p>\n<h2 id=\"prelazak\">Kako da pređete na noviju verziju bez kvara</h2>\n<p>Prelazak obično traje nekoliko minuta. Rizik je što stari ili ručno pravljeni dodaci ponekad ne rade na novijoj verziji. Sajt tada može da prikaže praznu belu stranu ili poruku o grešci.</p>\n<ol>\n<li>Napravite backup celog sajta, i fajlova i baze. Kako se proverava da backup zaista radi, piše u članku <a href=\"../backup-sajta/\">Backup sajta</a>.</li>\n<li>Ažurirajte WordPress, teme i dodatke dok ste još na staroj verziji.</li>\n<li>Ako je moguće, probajte noviju verziju prvo na kopiji sajta.</li>\n<li>Promenite verziju na hostingu i odmah proverite početnu stranu, formu za kontakt, korpu i prijavu.</li>\n<li>Ako nešto ne radi, vratite staru verziju i nađite koji dodatak pravi problem.</li>\n</ol>\n<p>Ne idite odmah na najnoviju verziju ako sajt dugo nije održavan. Ponekad je sigurnije preći korak po korak. Ovo je posao koji treba da bude deo redovnog <a href=\"../odrzavanje-wordpress-sajta/\">održavanja WordPress sajta</a>, a ne nešto što se radi kad sajt već padne.</p>",
+    "box_title": "Ne znate na kojoj verziji radi Vaš sajt?",
+    "box_text": "Pošaljite nam adresu sajta. Besplatno proveravamo PHP verziju, ažurnost dodataka i da li na sajtu ima tragova hakovanja.",
+    "related": "odrzavanje-wordpress-sajta",
+    "date": "2027-02-24"
+  },
+  {
+    "slug": "pad-poseta-ai-odgovori",
+    "kicker": "Google i SEO",
+    "title": "Sve manje poseta sa Google-a? Kako AI odgovori menjaju put kupca do Vas",
+    "h1": "Sve manje poseta sa Google-a? Kako <em>AI odgovori</em> menjaju put kupca do Vas",
+    "seo_title": "Pad poseta sa Google-a i AI odgovori | Studio One",
+    "desc": "Pad poseta sa Google-a ne znači uvek da ste nešto pogrešili. AI odgovori menjaju način pretrage. Saznajte kako da proverite uzrok i šta da radite dalje.",
+    "card": "Google sve češće odgovara na pitanje pre nego što kupac otvori Vaš sajt. Evo kako da razlikujete tu promenu od pravog problema i gde da tražite kupce.",
+    "read": "5 min čitanja",
+    "toc": [
+      [
+        "sta-se-menja",
+        "Šta se menja u Google pretrazi"
+      ],
+      [
+        "pravi-uzrok",
+        "Prvo isključite druge uzroke"
+      ],
+      [
+        "search-console",
+        "Kako da pročitate brojke u Search Console"
+      ],
+      [
+        "koji-sadrzaj",
+        "Koji sadržaj još donosi kupce"
+      ],
+      [
+        "sta-raditi",
+        "Šta da radite sledećih meseci"
+      ]
+    ],
+    "body": "<p class=\"b3-lead\">Pad poseta sa Google-a danas često ne znači da je Vaš sajt lošiji. Google sve češće sam odgovara na pitanje, pomoću veštačke inteligencije, pa čovek dobije odgovor bez klika. Ali pad može da ima i ozbiljniji uzrok, i njega treba isključiti prvi.</p>\n<p>Na forumima o SEO-u (optimizaciji za pretraživače) sve je više tema o sajtovima koji „polako umiru”. Jedan autor bloga je napisao da je za kratko vreme pao sa nekoliko hiljada prikaza na nekoliko stotina. U komentarima su mu savetovali da se ne oslanja samo na Google.</p>\n<p>Taj savet je dobar, ali nije dovoljan. Mala firma treba da zna koliko je pad zaista velik, odakle dolazi i da li utiče na upite, a ne samo na posete.</p>\n{toc}\n<h2 id=\"sta-se-menja\">Šta se menja u Google pretrazi</h2>\n<p>Na vrhu mnogih pretraga Google sada prikazuje odgovor koji je napisala veštačka inteligencija. Taj odgovor sažima nekoliko sajtova i ponekad navodi izvore. Mnogim ljudima je to dovoljno, pa ne klikću dalje.</p>\n<p>Najviše su pogođena opšta pitanja, na primer „kako očistiti fleku od kafe” ili „šta je PDV obveznik”. Blogovi koji su živeli od takvih pitanja često gube najviše poseta.</p>\n<p>Pretrage sa jasnom namerom da se nešto kupi ili pozove su manje pogođene. Kad neko traži <code>servis klima Čačak</code>, i dalje želi broj telefona i ocene, a ne esej. Tu su važniji Vaš Google profil firme i sajt sa jasnim kontaktom.</p>\n<h2 id=\"pravi-uzrok\">Prvo isključite druge uzroke</h2>\n<p>Lako je za sve okriviti AI. Ali posete padaju i zbog stvari koje možete da popravite, i neke od njih su opasne.</p>\n<ul>\n<li><strong>Hakovanje i spam.</strong> Napadači ubacuju hiljade spam stranica, a Google tada može da obori ceo sajt. Na jednom sajtu iz našeg pregleda bilo je više od 37.000 spam stranica u mapi sajta, a vlasnik nije znao.</li>\n<li><strong>Tehnički kvar.</strong> Novi dodatak, promena teme ili selidba sajta mogu slučajno da sakriju stranice od Google-a.</li>\n<li><strong>Promena adresa.</strong> Ako ste menjali adrese stranica bez preusmeravanja, stari linkovi vode na grešku.</li>\n<li><strong>Sezona.</strong> Neke usluge se traže samo u određenim mesecima. Uporedite isti period prošle godine.</li>\n</ul>\n<p>Brzu proveru da li je sajt hakovan možete da uradite sami, uz članak <a href=\"../hakovan-sajt-provera/\">5 provera za 5 minuta</a>. Ako u Google rezultatima za svoj domen vidite kazino, slot ili sadržaj za odrasle, to je hitnije od bilo kakve SEO strategije.</p>\n<h2 id=\"search-console\">Kako da pročitate brojke u Search Console</h2>\n<p>Google Search Console je besplatan Google-ov alat koji pokazuje kako se Vaš sajt vidi u pretrazi. U izveštaju o učinku gledajte dve brojke zajedno: prikaze i klikove.</p>\n<ul>\n<li><strong>Prikazi stabilni, klikovi padaju.</strong> Ljudi Vas i dalje vide u rezultatima, ali ne klikću. To se često uklapa sa AI odgovorima.</li>\n<li><strong>Padaju i prikazi i klikovi.</strong> Google Vas prikazuje ređe. Tu tražite tehnički problem, spam ili jaču konkurenciju.</li>\n<li><strong>Pad samo na nekim stranicama.</strong> Pogledajte koje su. Ako su to opšti članci, a stranice usluga stoje, problem je manji nego što izgleda.</li>\n</ul>\n<p>Kako da nađete ove izveštaje i šta još da gledate, objasnili smo u vodiču <a href=\"../google-search-console-vodic/\">Google Search Console za vlasnike firmi</a>.</p>\n<p class=\"b3-note\"><strong>Merite upite, ne samo posete.</strong> Ako posete padnu, a broj poziva, mejlova i porudžbina ostane isti, izgubili ste uglavnom ljude koji ionako ne bi kupili.</p>\n<h2 id=\"koji-sadrzaj\">Koji sadržaj još donosi kupce</h2>\n<p>AI odgovor može da prepriča opšte znanje. Teže mu je da zameni ono što zna samo Vaša firma.</p>\n<ul>\n<li>Stranice usluga sa jasnom cenom ili načinom formiranja cene, rokovima i područjem na kome radite.</li>\n<li>Primeri urađenih poslova, sa fotografijama i konkretnim problemom koji ste rešili.</li>\n<li>Odgovori na pitanja koja kupci zaista postavljaju Vašim zaposlenima.</li>\n<li>Lično iskustvo i stav, koje ne možete naći na drugim sajtovima.</li>\n</ul>\n<p>Takav sadržaj ima veće šanse i da ga AI alati navedu kao izvor. Kako da Vas AI asistenti preporuče, pišemo u članku <a href=\"../firma-u-chatgpt-preporukama/\">o preporukama u ChatGPT-u</a>.</p>\n<h2 id=\"sta-raditi\">Šta da radite sledećih meseci</h2>\n<ol>\n<li>Proverite da sajt nije hakovan i da Google vidi sve važne stranice.</li>\n<li>U Search Console uporedite prikaze i klikove za poslednja tri meseca i isti period prošle godine.</li>\n<li>Utvrdite da li su pale posete stranicama usluga ili samo opštim člancima.</li>\n<li>Sredite Google profil firme: radno vreme, telefon, fotografije i odgovore na recenzije.</li>\n<li>Gradite kanale koji ne zavise od jednog pretraživača: listu mejlova kupaca, društvene mreže, preporuke.</li>\n</ol>\n<p>Pad poseta je znak da proverite stvari, a ne razlog za paniku. Najgora reakcija je da platite prvu agenciju koja obeća „povratak na vrh”, pre nego što znate šta se zaista desilo.</p>",
+    "box_title": "Posete padaju, a ne znate zašto?",
+    "box_text": "Pošaljite nam adresu sajta. Besplatno proveravamo da li je uzrok hakovanje, tehnički problem ili promena u Google pretrazi.",
+    "related": "google-search-console-vodic",
+    "date": "2027-02-17"
+  },
+  {
+    "slug": "firma-u-chatgpt-preporukama",
+    "kicker": "Veštačka inteligencija",
+    "title": "Kako da Vas ChatGPT i drugi AI asistenti preporuče kupcima",
+    "h1": "Kako da Vas <em>ChatGPT i drugi AI asistenti</em> preporuče kupcima",
+    "seo_title": "Kako da firma bude u ChatGPT preporukama | Studio One",
+    "desc": "Da bi Vas ChatGPT i drugi AI asistenti preporučili kupcima, podaci o firmi moraju biti jasni i isti svuda. Pogledajte šta možete sami da uredite ove nedelje.",
+    "card": "Kupci sve češće pitaju ChatGPT koga da pozovu. AI asistenti preporučuju firme o kojima nalaze jasne i dosledne podatke. Evo šta to znači za Vaš sajt i profil.",
+    "read": "5 min čitanja",
+    "toc": [
+      [
+        "kako-biraju",
+        "Kako AI asistenti biraju koga da preporuče"
+      ],
+      [
+        "provera",
+        "Proverite šta AI sada kaže o Vama"
+      ],
+      [
+        "sajt",
+        "Šta da sredite na sajtu"
+      ],
+      [
+        "van-sajta",
+        "Podaci o firmi van Vašeg sajta"
+      ],
+      [
+        "geo-ponude",
+        "Oprez sa skupim „GEO” ugovorima"
+      ]
+    ],
+    "body": "<p class=\"b3-lead\">Da bi Vas ChatGPT i drugi AI asistenti preporučili, moraju na internetu da nađu jasne, tačne i dosledne podatke o Vašoj firmi. Ne postoji dugme kojim se kupuje preporuka. Postoje stvari koje ih čine verovatnijim, i većinu možete da uradite sami.</p>\n<p>Ljudi sve češće ne kucaju samo u Google, nego pitaju AI asistenta: „Koji računovođa u Kragujevcu radi sa malim firmama?” Asistent ne daje deset linkova, nego dva ili tri imena. Ako niste među njima, kupac Vas možda nikad ne vidi.</p>\n<p>Oko ove promene već se pojavila nova vrsta prodaje. Na forumima programeri pišu o klijentima koji plaćaju skupe mesečne ugovore za „GEO” (optimizaciju za AI pretraživače), a da ne znaju šta tačno dobijaju. Zato prvo pogledajte šta možete bez toga.</p>\n{toc}\n<h2 id=\"kako-biraju\">Kako AI asistenti biraju koga da preporuče</h2>\n<p>AI asistenti odgovore slažu iz dva izvora. Jedan je ono što su naučili tokom obuke, iz ogromne količine tekstova sa interneta. Drugi je pretraga uživo: mnogi asistenti pre odgovora pretraže internet i pročitaju nekoliko stranica.</p>\n<p>Iz toga sledi nekoliko pravila koja često važe:</p>\n<ul>\n<li>Firma o kojoj ima malo podataka teško će biti preporučena.</li>\n<li>Ako sajt, Google profil i imenici daju različite adrese i telefone, AI može da se zbuni ili da preskoči firmu.</li>\n<li>Jasan opis „šta radimo, za koga i gde” lakše se prepriča nego reklamni slogan.</li>\n<li>Ocene i pominjanja na drugim sajtovima pokazuju da firma zaista postoji i radi.</li>\n</ul>\n<p>Ovo nije mnogo drugačije od dobrog lokalnog SEO-a (optimizacije za pretraživače). Razlika je u tome što AI ne prikazuje listu, nego bira. Zato je greška skuplja.</p>\n<h2 id=\"provera\">Proverite šta AI sada kaže o Vama</h2>\n<p>Pre bilo kakvih promena, pitajte nekoliko AI asistenata ono što bi pitao Vaš kupac. Na primer: <code>Preporuči mi firmu za izradu nameštaja po meri u Nišu</code>. Zatim pitajte i direktno: <code>Šta znaš o firmi [naziv firme]?</code></p>\n<p>Zapišite šta ste dobili. Da li Vas pominje? Da li su adresa, telefon i usluge tačni? Koje konkurente navodi i koje izvore pominje? Ponovite isto za mesec ili dva, jer se odgovori menjaju.</p>\n<p class=\"b3-note\"><strong>Netačni podaci su znak za uzbunu.</strong> Ako AI navodi stari telefon ili uslugu koju ne radite, negde na internetu stoje zastareli podaci o Vama. Nađite ih i ispravite, jer ih vide i ljudi.</p>\n<h2 id=\"sajt\">Šta da sredite na sajtu</h2>\n<p>Vaš sajt je jedino mesto gde Vi kontrolišete svaku reč. Napišite ga tako da i čovek i program brzo razumeju šta nudite.</p>\n<ul>\n<li>Za svaku glavnu uslugu imajte posebnu stranicu, sa jasnim nazivom i gradom ili područjem.</li>\n<li>Na stranici o firmi napišite pun naziv, adresu, telefon, godine rada i čime se tačno bavite.</li>\n<li>Dodajte odgovore na pitanja koja kupci zaista postavljaju.</li>\n<li>Ne krijte važan tekst u slikama, jer ga programi teško čitaju.</li>\n</ul>\n<p>Proverite i da li ste možda zabranili AI botovima da čitaju sajt. AI kompanije svojim programima (botovima) obilaze sajtove, a ograničenja se postavljaju u fajlu <code>robots.txt</code>. Kako da odlučite šta smeju da vide, piše u članku <a href=\"../ai-botovi-citaju-sajt/\">AI botovi čitaju Vaš sajt</a>.</p>\n<p>I na kraju, sajt mora da bude čist. Ako je hakovan i Google ga označi kao opasan, teško da će ga iko preporučiti. Brzu proveru imate u članku <a href=\"../hakovan-sajt-provera/\">5 provera za 5 minuta</a>.</p>\n<h2 id=\"van-sajta\">Podaci o firmi van Vašeg sajta</h2>\n<p>AI asistent veruje više kad isti podatak vidi na više mesta. Zato su važni i profili koje možda godinama niste otvorili.</p>\n<ol>\n<li>Google profil firme: tačno radno vreme, telefon, kategorija, fotografije i odgovori na recenzije.</li>\n<li>Poslovni imenici i katalozi u kojima se pojavljujete: proverite da su podaci isti kao na sajtu.</li>\n<li>Društvene mreže: isti naziv, adresa i link na sajt.</li>\n<li>Pominjanja u lokalnim medijima, udruženjima i kod partnera.</li>\n</ol>\n<p>Neki AI servisi počinju da nude da firme same unesu ili preuzmu podatke o sebi. To je novo i zasad često nije dostupno u našem regionu. Pratite to, ali ne čekajte: dosledni podaci na postojećim mestima rade već sada.</p>\n<h2 id=\"geo-ponude\">Oprez sa skupim „GEO” ugovorima</h2>\n<p>Svaki novi kanal donese i ponude koje obećavaju previše. Budite oprezni kad neko garantuje da će Vas ChatGPT preporučiti. Niko ne kontroliše odgovore AI asistenata, kao što niko ne kontroliše Google rezultate.</p>\n<p>Ozbiljan stručnjak će Vam reći šta menja na sajtu i van njega i kako će meriti rezultat. Ako ponuda ne navodi ništa konkretno, važe isti znaci kao kod <a href=\"../lazne-seo-ponude/\">bezvrednih SEO ponuda</a>. Počnite od provere i sređivanja podataka, a tek onda odlučite da li Vam treba pomoć.</p>",
+    "box_title": "Šta ChatGPT kaže o Vašoj firmi?",
+    "box_text": "Pošaljite nam adresu sajta i naziv firme. Besplatno proveravamo kako Vas vide AI asistenti i koji podaci o Vama su netačni ili zastareli.",
+    "related": "pad-poseta-ai-odgovori",
+    "date": "2027-02-08"
+  }
+]

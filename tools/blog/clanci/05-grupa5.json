@@ -1,0 +1,191 @@
+[
+  {
+    "slug": "mejl-ne-radi-plan-b",
+    "kicker": "Poslovanje online",
+    "title": "Kada mejl firme ne radi ceo dan: plan B i lažni mejlovi koji tada stižu",
+    "h1": "Kada mejl firme ne radi ceo dan: <em>plan B</em> i lažni mejlovi koji tada stižu",
+    "seo_title": "Mejl firme ne radi: plan B i lažni mejlovi | Studio One",
+    "desc": "Mejl firme ne radi ceo dan, a prevaranti baš tada šalju lažne poruke. Kako da napravite plan B za komunikaciju i prepoznate lažne mejlove o pošti.",
+    "card": "Kad mejl firme stane, posao ne sme da stane sa njim. Kako da unapred napravite plan B i zašto baš tog dana stižu najopasniji lažni mejlovi.",
+    "read": "5 min čitanja",
+    "toc": [
+      [
+        "sta-se-desava",
+        "Šta se desi kad mejl stane"
+      ],
+      [
+        "lazni-mejlovi",
+        "Lažni mejlovi koji stižu tokom prekida"
+      ],
+      [
+        "plan-b",
+        "Plan B na jednoj strani"
+      ],
+      [
+        "tog-dana",
+        "Šta da radite tog dana"
+      ],
+      [
+        "posle-prekida",
+        "Posle prekida: šta da proverite"
+      ]
+    ],
+    "body": "<p class=\"b3-lead\">Mejl firme ne radi ceo dan i ništa ne možete da uradite da ga popravite. Ali možete da odlučite unapred kako ćete raditi bez njega. Firme koje to nemaju gube dan, a neke i lozinke, jer prevaranti baš tada šalju najubedljivije lažne mejlove.</p>\n<p>Veliki servisi za poslovnu poštu povremeno imaju prekide koji traju satima. Kad se to desi, problem nije samo Vaš. Hiljade firmi istovremeno ne mogu da šalju ni primaju poštu, a podrška je zatrpana.</p>\n<p>Zato plan B ne treba da zavisi od toga da li će neko podići slušalicu kod provajdera. Treba da ga imate na papiru pre nego što zatreba.</p>\n{toc}\n<h2 id=\"sta-se-desava\">Šta se desi kad mejl stane</h2>\n<p>Ponude ne stižu do kupaca. Fakture ostaju u izlaznoj pošti. Dobavljači ne mogu da potvrde isporuku. Zaposleni ne znaju da li je problem kod njih, pa restartuju računare i menjaju podešavanja.</p>\n<p>Najveća šteta često nije sam prekid, nego haos oko njega. Niko ne zna ko je zadužen da proveri šta se dešava. Kupci ne znaju da treba da zovu telefonom. Na kraju dana niko ne zna koje poruke su stigle, a koje nisu.</p>\n<p>Jedan administrator je posle velikog prekida napisao da je ceo dan proveo odgovarajući kolegama da „nije do njihovog računara”. To je posao koji plan B rešava za dva minuta.</p>\n<h2 id=\"lazni-mejlovi\">Lažni mejlovi koji stižu tokom prekida</h2>\n<p>Prevaranti prate vesti. Čim se pročuje da neki servis ne radi, šalju mejlove koji izgledaju kao zvanično obaveštenje. Tekst je obično ovakav: „Zbog prekida Vaša pošta će biti obrisana za 24 sata. Potvrdite nalog ovde.”</p>\n<p>Link vodi na stranicu koja izgleda kao prava prijava za Vašu poštu. Ko tu upiše lozinku, predao ju je napadaču. Tog dana su ljudi uznemireni i žure, pa takvoj poruci veruju lakše nego inače.</p>\n<ul>\n<li>Pravi provajder ne briše Vašu poštu zato što je imao prekid.</li>\n<li>Pravo obaveštenje Vas ne tera da se prijavite preko linka iz mejla.</li>\n<li>Rok od nekoliko sati i pretnja gubitkom podataka su znak prevare, ne hitnosti.</li>\n</ul>\n<p>Kako izgledaju lažni mejlovi koje sada pišu programi veštačke inteligencije, bez slovnih grešaka i na dobrom srpskom, objasnili smo u članku <a href=\"../phishing-mejlovi-ai/\">Lažni mejlovi napisani veštačkom inteligencijom</a>.</p>\n<p class=\"b3-note\"><strong>Jedno pravilo za ceo tim:</strong> tokom prekida niko se ne prijavljuje na poštu preko linka iz poruke. Pošta se otvara samo preko adrese koju ste sami ukucali ili preko sačuvanog obeleživača.</p>\n<h2 id=\"plan-b\">Plan B na jednoj strani</h2>\n<p>Plan B ne mora da bude debeo dokument. Dovoljna je jedna strana koju svi zaposleni imaju odštampanu ili sačuvanu van mejla. Evo šta treba da piše na njoj.</p>\n<ol>\n<li><strong>Ko proverava šta se dešava.</strong> Jedna osoba, sa zamenom. Ona gleda stranicu sa statusom servisa (stranicu na kojoj provajder objavljuje prekide) i javlja ostalima.</li>\n<li><strong>Gde se tim dogovara.</strong> Na primer grupa u aplikaciji za poruke ili telefonski lanac. Važno je da kanal ne zavisi od mejla koji je pao.</li>\n<li><strong>Spisak važnih kontakata van mejla.</strong> Telefoni ključnih kupaca, dobavljača, knjigovođe i banke. Ako su sačuvani samo u pošti, tog dana ih nemate.</li>\n<li><strong>Kako obaveštavate kupce.</strong> Kratka poruka na sajtu i društvenim mrežama: „Mejl nam trenutno ne radi, za hitne stvari zovite na broj…”.</li>\n<li><strong>Šta se ne radi.</strong> Ne otvaraju se novi privatni nalozi za poslovnu prepisku i ne šalju se poverljivi dokumenti preko ličnih adresa.</li>\n</ol>\n<p>Poslednja tačka je važna. Kad mejl ne radi, ljudi u dobroj nameri pošalju ugovor sa ličnog naloga. Posle se ti dokumenti nalaze na mestima koja firma ne kontroliše.</p>\n<h2 id=\"tog-dana\">Šta da radite tog dana</h2>\n<p>Prvo proverite da li je problem kod svih ili samo kod Vas. Ako stranica sa statusom provajdera prijavljuje prekid, ne menjajte podešavanja na računarima i ne resetujte lozinke bez potrebe.</p>\n<p>Ako stranica sa statusom ne prijavljuje ništa, a samo Vaša firma nema poštu, situacija je drugačija. Tada je moguće da je problem u Vašem domenu, hostingu ili da je nalog preuzet. Znake hakovanog naloga opisali smo u članku <a href=\"../hakovan-poslovni-mejl/\">Hakovan poslovni mejl</a>.</p>\n<p>Tokom prekida zapisujte šta je hitno trebalo poslati i kome. Kad pošta proradi, ta lista Vam govori šta prvo treba proveriti.</p>\n<h2 id=\"posle-prekida\">Posle prekida: šta da proverite</h2>\n<p>Kad pošta proradi, nije gotovo. Neke poruke mogu da stignu sa zakašnjenjem, a neke možda neće stići nikad. Zamolite važne kupce i dobavljače da ponove poruke iz tog dana ako niste dobili odgovor.</p>\n<p>Proverite i da li je neko od zaposlenih kliknuo na lažni mejl tokom prekida. Ako jeste i upisao lozinku, lozinku odmah treba promeniti i proveriti da li je napadač u međuvremenu napravio pravila za prosleđivanje pošte.</p>\n<p>Najbolja zaštita za taj slučaj je prijava u dva koraka. Napadač tada ima lozinku, ali bez koda sa telefona ne može da uđe. Ako je još niste uključili, krenite od članka <a href=\"../prijava-u-dva-koraka/\">Prijava u dva koraka</a>.</p>\n<p>Na kraju, odvojite pola sata i dopunite plan B onim što je tog dana falilo. Sledeći prekid će doći. Pitanje je samo da li ćete ga dočekati sa spiskom ili sa haosom.</p>",
+    "box_title": "Ne znate ko kod Vas brine o mejlu i domenu?",
+    "box_text": "Pošaljite nam adresu sajta. Besplatno proveravamo podešavanja domena i pošte i javljamo Vam šta je slabo mesto pre nego što zatreba plan B.",
+    "related": "hakovan-poslovni-mejl",
+    "date": "2027-02-01"
+  },
+  {
+    "slug": "ai-botovi-citaju-sajt",
+    "kicker": "Veštačka inteligencija",
+    "title": "AI botovi čitaju Vaš sajt: šta to znači i kako da odlučite šta smeju da vide",
+    "h1": "<em>AI botovi</em> čitaju Vaš sajt: šta to znači i kako da odlučite šta smeju da vide",
+    "seo_title": "AI botovi na sajtu: šta smeju da vide i kako | Studio One",
+    "desc": "AI botovi već čitaju Vaš sajt. Šta to znači za firmu, šta možete da ograničite u fajlu robots.txt i kako da zaštitite plaćeni sadržaj i članske zone.",
+    "card": "Kompanije koje prave veštačku inteligenciju svojim botovima obilaze sajtove. Kako da odlučite šta je javno, a šta mora da ostane iza prijave.",
+    "read": "5 min čitanja",
+    "toc": [
+      [
+        "sta-rade-botovi",
+        "Šta AI botovi rade na Vašem sajtu"
+      ],
+      [
+        "dobro-i-lose",
+        "Da li je to dobro ili loše za firmu"
+      ],
+      [
+        "robots-txt",
+        "Šta možete da ograničite u robots.txt"
+      ],
+      [
+        "placeni-sadrzaj",
+        "Plaćeni sadržaj i članske zone"
+      ],
+      [
+        "odluka",
+        "Kako da donesete odluku"
+      ]
+    ],
+    "body": "<p class=\"b3-lead\">AI botovi već čitaju Vaš sajt, verovatno svakog dana. Kompanije koje prave veštačku inteligenciju svojim programima (botovima) obilaze sajtove i preuzimaju tekst. Vi ne možete da zaustavite internet, ali možete da odlučite šta je javno, a šta nije.</p>\n<p>Za većinu firmi to nije razlog za paniku. Ali jeste razlog da neko jednom sedne i pogleda šta se na sajtu zaista nalazi i ko sve može da ga vidi.</p>\n<p>Na jednom forumu za male firme vlasnici su se nedavno pitali da li bot velike tehnološke kompanije može da se upiše na njihov plaćeni kurs i pokupi sadržaj. Pitanje je opravdano. Odgovor zavisi od toga kako je sajt napravljen.</p>\n{toc}\n<h2 id=\"sta-rade-botovi\">Šta AI botovi rade na Vašem sajtu</h2>\n<p>Bot je program koji automatski otvara stranice i čita ih. Google to radi godinama da bi Vaš sajt pokazao u pretrazi. AI kompanije sada rade slično, ali iz više razloga.</p>\n<ul>\n<li>Da bi naučile svoje modele na tekstovima sa interneta.</li>\n<li>Da bi odgovorile na konkretno pitanje korisnika, sa podacima sa Vašeg sajta.</li>\n<li>Da bi napravile pregled linka kad neko podeli Vašu stranicu u poruci ili na mreži.</li>\n</ul>\n<p>Svi oni vide isto ono što vidi bilo koji posetilac bez prijave. To je ključna stvar: bot nije haker. On čita ono što ste već objavili.</p>\n<h2 id=\"dobro-i-lose\">Da li je to dobro ili loše za firmu</h2>\n<p>Za uslužnu firmu, restoran ili servis to je često dobro. Ako AI asistent zna čime se bavite, gde ste i kako da Vas kupac kontaktira, može da Vas preporuči. O tome pišemo u članku <a href=\"../firma-u-chatgpt-preporukama/\">Kako da Vas ChatGPT i drugi AI asistenti preporuče kupcima</a>.</p>\n<p>Za firme koje prodaju sam sadržaj stvar je drugačija. Kursevi, stručni tekstovi, baze podataka i cenovnici za partnere su vredni upravo zato što nisu svima dostupni. Ako su javni, AI asistent može da prepriča njihovu suštinu nekome ko Vam nikad neće platiti.</p>\n<p>Postoji i treća grupa: podaci koji nikad nisu ni trebali da budu javni. Stari PDF sa cenovnikom za veleprodaju, spisak zaposlenih, dokumenti zaboravljeni u nekom folderu na serveru. Botovi ih nalaze isto kao i Google.</p>\n<h2 id=\"robots-txt\">Šta možete da ograničite u robots.txt</h2>\n<p>Fajl <code>robots.txt</code> je kratka lista pravila za botove koja stoji na adresi <code>vasafirma.rs/robots.txt</code>. U njemu možete da napišete koji botovi smeju da obilaze sajt i koje delove treba da preskoče.</p>\n<p>Ugledni botovi to poštuju, uključujući botove velikih AI kompanija. Ali robots.txt je molba, a ne brava. Bot koji ne želi da ga poštuje može da ga ignoriše, a nepoznati programi za kopiranje sajtova to često i rade.</p>\n<p class=\"b3-note\"><strong>Pazite da ne blokirate previše.</strong> Ako zabranite sve botove, možete da izgubite i prikaz u Google pretrazi i lepe preglede linkova na društvenim mrežama. Pravila treba pisati za konkretne botove i konkretne delove sajta.</p>\n<p>Zato je dobro da robots.txt menja neko ko zna šta radi, i da posle izmene proveri Google Search Console. Kako se taj alat koristi, objasnili smo u <a href=\"../google-search-console-vodic/\">vodiču za Google Search Console</a>.</p>\n<h2 id=\"placeni-sadrzaj\">Plaćeni sadržaj i članske zone</h2>\n<p>Ono što se prodaje mora da bude iza prijave, a ne samo „sakriveno”. Stranica bez linka u meniju nije zaštićena. Ako neko zna adresu, otvoriće je, bez obzira na to da li je čovek ili program.</p>\n<ul>\n<li>Lekcije, video i PDF fajlovi treba da se otvaraju samo prijavljenim korisnicima koji su platili.</li>\n<li>Besplatna registracija ne treba da daje pristup plaćenom sadržaju.</li>\n<li>Nove registracije možete da ograničite potvrdom mejla ili ručnim odobrenjem.</li>\n<li>Proverite da li se fajlovi iz članske zone mogu otvoriti direktnim linkom, bez prijave.</li>\n</ul>\n<p>Pristup je i ovde pitanje spiska. Ko sve ima nalog, ko ima administratorska prava i koji nalozi su sumnjivi. Kako da napravite taj spisak, piše u članku <a href=\"../ko-ima-pristup-sajtu/\">Ko sve ima pristup Vašem sajtu?</a>.</p>\n<h2 id=\"odluka\">Kako da donesete odluku</h2>\n<p>Ne morate da budete tehničar da biste odlučili. Morate da odgovorite na tri pitanja i da odgovore predate onome ko održava sajt.</p>\n<ol>\n<li>Šta na sajtu želimo da svi vide, uključujući AI asistente? Obično su to usluge, kontakt, lokacija i javni članci.</li>\n<li>Šta prodajemo ili dajemo samo partnerima? To ide iza prijave, a robots.txt je samo dodatni sloj.</li>\n<li>Šta uopšte ne bi trebalo da bude na serveru? To se briše, a ne skriva.</li>\n</ol>\n<p>Proverite to bar jednom godišnje i posle svakog većeg redizajna. Sajtovi rastu, dodaju se stranice i fajlovi, a niko ne vodi računa šta je od toga i dalje potrebno. Ono što je bilo interno pre tri godine danas je možda javno na nekoj adresi koju je svako mogao da pronađe.</p>\n<p>Kad to znate, tehnički deo je kratak. Teži deo je da neko jednom prođe kroz sajt i pronađe ono što je godinama zaboravljeno na njemu.</p>",
+    "box_title": "Ne znate šta je sve javno na Vašem sajtu?",
+    "box_text": "Pošaljite nam adresu sajta. Besplatno proveravamo šta botovi mogu da vide i da li se plaćeni ili interni sadržaj otvara bez prijave.",
+    "related": "ko-ima-pristup-sajtu",
+    "date": "2027-01-27"
+  },
+  {
+    "slug": "zaboravljeni-domen",
+    "kicker": "Zaštita sajta",
+    "title": "Zaboravljeni domen: kako jedan neobnovljen domen može da otkrije poštu firme",
+    "h1": "<em>Zaboravljeni domen</em>: kako jedan neobnovljen domen može da otkrije poštu firme",
+    "seo_title": "Zaboravljeni domen: rizik za poštu firme | Studio One",
+    "desc": "Zaboravljeni domen koji niste obnovili može da preuzme bilo ko. Tada može da prima Vašu poštu i resetuje lozinke. Kako da napravite spisak svih domena.",
+    "card": "Stari naziv firme, domen kampanje, .com pored .rs. Kad zaboravljeni domen istekne, novi vlasnik može da dobije Vašu poštu i lozinke za druge naloge.",
+    "read": "5 min čitanja",
+    "toc": [
+      [
+        "prica",
+        "Kako se to desilo jednoj IT firmi"
+      ],
+      [
+        "zasto-opasno",
+        "Zašto je istekao domen opasan"
+      ],
+      [
+        "gde-se-krije",
+        "Gde se zaboravljeni domeni kriju"
+      ],
+      [
+        "spisak",
+        "Napravite spisak svih domena"
+      ],
+      [
+        "obnova",
+        "Kako da obnova ne zavisi od pamćenja"
+      ]
+    ],
+    "body": "<p class=\"b3-lead\">Zaboravljeni domen je jedan od najjeftinijih načina da firma izgubi kontrolu nad poštom. Kad domen istekne, može da ga registruje bilo ko. Novi vlasnik tada prima sve što se pošalje na adrese sa tog domena.</p>\n<p>Većina firmi pazi na glavni domen, onaj na kom je sajt. Problem su sporedni domeni: stari naziv firme, domen neke kampanje, verzija sa .com pored .rs. Za njih često niko ne zna ko ih plaća i kad ističu.</p>\n<p>O tome zašto domen treba da bude na ime firme pisali smo u članku <a href=\"../domen-na-ime-firme/\">Domen i hosting na ime firme</a>. Ovde je reč o domenima koje ste zaboravili da imate.</p>\n{toc}\n<h2 id=\"prica\">Kako se to desilo jednoj IT firmi</h2>\n<p>Jedan sistemski administrator opisao je na forumu slučaj koji je mnoge uplašio. Firma za IT održavanje promenila je ime i prešla na novi domen. Stari domen su pustili da istekne.</p>\n<p>Ali stari domen je i dalje bio upisan u podešavanja domena desetina njihovih klijenata. Neko ga je registrovao i odmah počeo da prima automatske izveštaje o pošti tih firmi. Niko od klijenata nije znao da se to dešava.</p>\n<p>Niko tu nije hakovan u klasičnom smislu. Nije bilo slabe lozinke ni zaraženog dodatka. Samo jedan neplaćen račun za domen.</p>\n<h2 id=\"zasto-opasno\">Zašto je istekao domen opasan</h2>\n<p>Domen nije samo adresa sajta. Na njemu stoje i mejl adrese, a mejl adrese su ključ za druge naloge. Kad zaboravite lozinku za hosting, Google profil firme ili društvene mreže, link za novu lozinku stiže na mejl.</p>\n<p>Ako je neki od tih naloga i dalje vezan za adresu na starom domenu, novi vlasnik domena može da napravi tu adresu i zatraži novu lozinku. Tako preuzima nalog, a da nikad nije pogađao lozinku.</p>\n<ul>\n<li>Stari kupci i dobavljači i dalje šalju poruke na staru adresu, sa fakturama i ugovorima.</li>\n<li>Napadač može da šalje mejlove sa adrese koju Vaši partneri poznaju i kojoj veruju.</li>\n<li>Ako je stari domen upisan u podešavanja glavnog domena, može da utiče i na glavnu poštu.</li>\n</ul>\n<p class=\"b3-note\"><strong>Isticanje nije uvek odmah kraj.</strong> Kod mnogih domena postoji kratak period posle isteka kada stari vlasnik još može da ga obnovi. Koliko traje, proverite kod svog registra (firme preko koje plaćate domen). Ne računajte na taj period kao na plan.</p>\n<h2 id=\"gde-se-krije\">Gde se zaboravljeni domeni kriju</h2>\n<p>Zaboravljeni domen retko je potpuno zaboravljen. Obično je negde upisan, samo to niko ne gleda. Evo gde najčešće ostaje trag.</p>\n<ul>\n<li><strong>Stari naziv firme ili brenda</strong> posle promene imena ili spajanja.</li>\n<li><strong>Domeni kampanja i proizvoda</strong> koje je registrovala agencija za jednu akciju.</li>\n<li><strong>Druge ekstenzije</strong>, na primer .com, .net ili .co.rs, kupljene „da ih neko drugi ne uzme”.</li>\n<li><strong>DNS zapisi</strong> (podešavanja domena koja govore gde ide pošta i ko sme da je šalje), u kojima se pominju domeni bivših dobavljača.</li>\n<li><strong>Nalozi zaposlenih i servisa</strong> otvoreni na staru mejl adresu, koji nikad nisu prebačeni na novu.</li>\n</ul>\n<p>DNS zapise ne morate sami da tumačite. Ali neko ko održava Vaš sajt ili poštu treba jednom godišnje da ih pregleda i proveri da li se tamo pominje domen koji više ne kontrolišete.</p>\n<h2 id=\"spisak\">Napravite spisak svih domena</h2>\n<p>Spisak je dosadan posao od jednog sata, ali je to jedina prava zaštita. Za svaki domen zapišite ove podatke.</p>\n<ol>\n<li>Tačan naziv domena i kod kog registra je registrovan.</li>\n<li>Na čije ime je registrovan: na firmu, na zaposlenog ili na agenciju.</li>\n<li>Datum isteka i da li je uključena automatska obnova.</li>\n<li>Kojom karticom ili računom se plaća i kad ta kartica ističe.</li>\n<li>Da li se domen koristi za poštu, sajt ili preusmerenje, ili ni za šta.</li>\n</ol>\n<p>Domene koje ne koristite nemojte odmah puštati da isteknu. Ako je na njima nekad bila pošta, bezbednije je da ih plaćate još nekoliko godina. Domen je jeftin u poređenju sa preuzetim nalogom.</p>\n<p>Pre nego što domen zaista pustite, prebacite sve naloge koji su vezani za adrese na njemu. To su hosting, registar, Google profil firme, društvene mreže, banke i servisi za knjigovodstvo. Tek kad na staru adresu godinu dana ne stigne ništa važno, možete da razmislite o odustajanju od domena.</p>\n<h2 id=\"obnova\">Kako da obnova ne zavisi od pamćenja</h2>\n<p>Domeni najčešće ističu iz banalnih razloga. Kartica je istekla. Podsetnik je stigao na adresu bivšeg zaposlenog. Agencija je zatvorena, a domen je bio na njenom nalogu.</p>\n<p>Uključite automatsku obnovu gde god je moguće i stavite kontakt adresu kod registra koja nije na istom domenu. Ako domen ne radi, ne može da Vam stigne ni upozorenje da ističe. Proverite i ko sve ima pristup nalogu kod registra, uz članak <a href=\"../ko-ima-pristup-sajtu/\">Ko sve ima pristup Vašem sajtu?</a>.</p>\n<p>Budite oprezni i sa podsetnicima koji stižu. Prevaranti šalju lažne fakture za obnovu domena, sa odbrojavanjem i linkom za plaćanje. Kako da ih prepoznate, piše u članku <a href=\"../lazna-faktura-za-domen/\">Lažna faktura za obnovu domena</a>.</p>",
+    "box_title": "Ne znate koliko domena ima Vaša firma?",
+    "box_text": "Pošaljite nam glavni domen. Besplatno proveravamo podešavanja pošte i javljamo Vam da li se u njima pominju domeni koje možda više ne kontrolišete.",
+    "related": "domen-na-ime-firme",
+    "date": "2027-01-29"
+  },
+  {
+    "slug": "porudzbine-preko-sajta",
+    "kicker": "Poslovanje online",
+    "title": "Kupci naručuju preko Wolt-a, iako je na Vašem sajtu jeftinije: kako to promeniti",
+    "h1": "Kupci naručuju preko Wolt-a, iako je <em>na Vašem sajtu</em> jeftinije: kako to promeniti",
+    "seo_title": "Online porudžbine preko sajta umesto Wolt-a | Studio One",
+    "desc": "Online porudžbine preko sajta restorana su jeftinije, a kupci i dalje biraju Wolt. Zašto se to dešava i šta da promenite da bi naručivali direktno kod Vas.",
+    "card": "Niža cena na sajtu retko je dovoljna. Kupci ostaju u aplikaciji zbog navike i brzine. Kako da porudžbina preko Vašeg sajta postane jednako laka.",
+    "read": "5 min čitanja",
+    "toc": [
+      [
+        "zasto-aplikacija",
+        "Zašto kupci ostaju u aplikaciji"
+      ],
+      [
+        "cena-nije-dovoljna",
+        "Zašto niža cena nije dovoljna"
+      ],
+      [
+        "brza-porudzbina",
+        "Porudžbina na sajtu mora da bude brža"
+      ],
+      [
+        "razlog-za-prelazak",
+        "Dajte kupcu razlog da pređe"
+      ],
+      [
+        "merenje",
+        "Kako da znate da li radi"
+      ]
+    ],
+    "body": "<p class=\"b3-lead\">Online porudžbine preko Vašeg sajta neće rasti samo zato što su jeftinije. Kupci ostaju u aplikacijama za dostavu jer su tamo već sačuvani njihova adresa, kartica i prethodna porudžbina. Da biste ih preveli na sajt, naručivanje kod Vas mora da bude jednako lako.</p>\n<p>Ovo je česta muka restorana, kafića i prodavnica. Platforma za dostavu uzima deo svake porudžbine, a Vi kupcu nudite bolju cenu direktno. Logično bi bilo da pređe. U praksi, većina ne pređe.</p>\n<p>Jedan vlasnik restorana opisao je na forumu tačno tu situaciju. Imao je jeftinije naručivanje na svom sajtu i delio letke sa QR kodom u svakoj kesi. Skoro niko nije prešao. Ljudi u komentarima su se uglavnom složili oko jednog razloga: navika i brzina.</p>\n{toc}\n<h2 id=\"zasto-aplikacija\">Zašto kupci ostaju u aplikaciji</h2>\n<p>Kupac koji je gladan ne želi da otvara nalog, upisuje adresu i traži karticu. U aplikaciji to traje nekoliko sekundi. Na prosečnom sajtu restorana traje nekoliko minuta, ako sajt uopšte radi dobro na telefonu.</p>\n<ul>\n<li><strong>Podaci su već sačuvani</strong>: adresa, broj telefona, način plaćanja.</li>\n<li><strong>Ponavljanje porudžbine</strong> je jedan dodir. Ista pica, isti prilog, kao prošli put.</li>\n<li><strong>Praćenje dostave</strong> pokazuje gde je porudžbina, pa kupac ne mora da zove.</li>\n<li><strong>Poverenje</strong>: kupac zna da će mu neko odgovoriti ako nešto pođe naopako.</li>\n</ul>\n<p>Vaš sajt se ne takmiči sa drugim restoranom. Takmiči se sa navikom kupca.</p>\n<h2 id=\"cena-nije-dovoljna\">Zašto niža cena nije dovoljna</h2>\n<p>Razlika u ceni mora da bude veća od truda. Ako kupac uštedi malo, a mora da se registruje i upiše sve iznova, za njega to nije ušteda. To je posao.</p>\n<p>Uz to, mnogi kupci i ne znaju da kod Vas postoji direktno naručivanje. Letak u kesi vidi jednom, kad je već naručio. Sledeći put opet otvara aplikaciju, jer je ona na prvom ekranu telefona.</p>\n<p>Zato cena treba da bude samo jedan od razloga. Pravi razlog mora da bude lakoća naručivanja i nešto što kupac dobija samo kod Vas.</p>\n<p>Postoji i pitanje poverenja. Kupac zna kako aplikacija radi i šta da očekuje. Vaš sajt vidi prvi put. Ako izgleda zastarelo, ako nema jasnu potvrdu porudžbine ili ako ne piše kada stiže dostava, kupac se vraća onome što poznaje.</p>\n<h2 id=\"brza-porudzbina\">Porudžbina na sajtu mora da bude brža</h2>\n<p>Otvorite svoj sajt na telefonu i naručite nešto kao kupac. Merite koliko traje i koliko puta ste morali nešto da upišete. To je najkorisnija provera koju možete da uradite danas.</p>\n<ol>\n<li>Porudžbina bez obavezne registracije, samo sa imenom, adresom i telefonom.</li>\n<li>Sajt pamti podatke za sledeći put, ako kupac to želi.</li>\n<li>Dugme „Ponovi poslednju porudžbinu” za stalne kupce.</li>\n<li>Što manje koraka od jelovnika do potvrde.</li>\n<li>Jasno vreme dostave i potvrda porudžbine porukom ili pozivom.</li>\n<li>Plaćanje karticom preko proverenog servisa za naplatu, i plaćanje pri preuzimanju.</li>\n</ol>\n<p>Brzina samog sajta je takođe važna. Ako se jelovnik sa velikim fotografijama učitava sporo, kupac odustaje pre nego što izabere jelo. O tome više u članku <a href=\"../brzina-sajta-slike/\">Zašto se Vaš sajt sporo učitava?</a>.</p>\n<p class=\"b3-note\"><strong>Podatke kartica ne čuvajte sami.</strong> Plaćanje karticom treba da ide preko servisa za naplatu, a sajt mora da radi preko HTTPS-a. Šta katanac u pregledaču znači, a šta ne, objasnili smo u članku <a href=\"../https-katanac/\">HTTPS i katanac u pregledaču</a>.</p>\n<h2 id=\"razlog-za-prelazak\">Dajte kupcu razlog da pređe</h2>\n<p>Kad je naručivanje lako, tek tada ima smisla da ga reklamirate. Razlog za prelazak treba da bude jasan i da ga kupac vidi pre nego što otvori aplikaciju.</p>\n<ul>\n<li>Nešto čega nema u aplikaciji: poseban meni, prilog gratis ili program za stalne kupce.</li>\n<li>Link za naručivanje u Google profilu firme, na društvenim mrežama i na računu.</li>\n<li>Kratka poruka stalnim kupcima koji su ranije naručivali telefonom.</li>\n</ul>\n<p>Pre nego što ubacujete letke u porudžbine sa platforme, proverite šta Vam ugovor sa njom dozvoljava. A aplikaciju ne morate da napuštate. Ona Vam dovodi nove kupce. Cilj je da stalni kupci naručuju direktno.</p>\n<h2 id=\"merenje\">Kako da znate da li radi</h2>\n<p>Brojite porudžbine po kanalu, svake nedelje: telefon, sajt, aplikacija. Bez tog broja ne znate da li je promena na sajtu išta pomogla.</p>\n<p>Ako porudžbine preko sajta ne rastu ni posle mesec dana, ponovo naručite sami, sa telefona, kao kupac. Problem je skoro uvek negde na tom putu. Za brojanje poseta sa Google pretrage koristite <a href=\"../google-search-console-vodic/\">Google Search Console</a>, a za porudžbine sam sistem za naručivanje.</p>\n<p>Pitajte i stalne kupce, kratko i direktno: zašto i dalje naručuju preko aplikacije. Odgovori su često jednostavni i iznenađujući. Neko ne zna da sajt postoji, nekome ne radi plaćanje, a neko samo ne može da nađe dugme.</p>\n<p>Promene ne morate da uvodite sve odjednom. Krenite od najsporijeg koraka u porudžbini, popravite ga i merite. Mali, stalan rast direktnih porudžbina vredi više od jedne velike akcije koja se zaboravi za nedelju dana.</p>",
+    "box_title": "Kupci ne naručuju preko Vašeg sajta?",
+    "box_text": "Pošaljite nam adresu sajta. Besplatno prolazimo kroz porudžbinu sa telefona, kao kupac, i javljamo Vam gde ljudi najverovatnije odustaju.",
+    "related": "brzina-sajta-slike",
+    "date": "2027-02-22"
+  },
+  {
+    "slug": "lazne-lose-ocene-google",
+    "kicker": "Google i SEO",
+    "title": "Lažne loše ocene na Google-u: šta da radite, a šta nikako",
+    "h1": "<em>Lažne loše ocene</em> na Google-u: šta da radite, a šta nikako",
+    "seo_title": "Lažne loše ocene na Google-u: šta da radite | Studio One",
+    "desc": "Lažne loše ocene na Google-u mogu preko noći da obore prosek Vašeg profila. Šta da uradite prvog dana, kako da ih prijavite i koje greške pogoršavaju stvar.",
+    "card": "Preko noći ste dobili niz jedinica od ljudi koje nikad niste videli. Kako da ih dokumentujete i prijavite, i šta nikako ne smete da radite.",
+    "read": "5 min čitanja",
+    "toc": [
+      [
+        "kako-izgleda",
+        "Kako izgleda napad lažnim ocenama"
+      ],
+      [
+        "prvi-dan",
+        "Šta da uradite prvog dana"
+      ],
+      [
+        "prijava",
+        "Kako da prijavite lažne ocene"
+      ],
+      [
+        "odgovor",
+        "Kako da javno odgovorite"
+      ],
+      [
+        "sta-nikako",
+        "Šta nikako ne smete da radite"
+      ],
+      [
+        "dugorocno",
+        "Najbolja zaštita na duže staze"
+      ]
+    ],
+    "body": "<p class=\"b3-lead\">Lažne loše ocene na Google-u mogu za jednu noć da obore prosek koji ste gradili godinama. Ne možete ih obrisati sami. Ali možete da ih dokumentujete, prijavite i odgovorite tako da kupci vide ko je u pravu.</p>\n<p>Za lokalnu firmu, restoran ili servis, ocena na Google-u često je prvo što kupac vidi. Zato pad sa visoke ocene na osrednju odmah znači manje poziva. Pritisak da se „nešto uradi odmah” je ogroman, i baš tada se prave greške.</p>\n<p>Jedan vlasnik je opisao na forumu kako je njegova firma preko noći pala sa 4,7 na 3,8. Sve jedinice stigle su od ljudi koje niko nije poznavao. Prijave Google-u tri nedelje nisu dale nikakav rezultat.</p>\n{toc}\n<h2 id=\"kako-izgleda\">Kako izgleda napad lažnim ocenama</h2>\n<p>Lažne ocene obično imaju zajedničke znake. Nijedan od njih sam po sebi nije dokaz, ali zajedno daju jasnu sliku.</p>\n<ul>\n<li>Više loših ocena stiže u kratkom roku, posle dugog mirnog perioda.</li>\n<li>Nalozi su novi, bez slike, ili su ostavili samo jednu ili dve ocene ikada.</li>\n<li>Ocene su bez teksta ili sa opštim tekstom koji ne pominje ništa konkretno.</li>\n<li>Pominju uslugu koju ne nudite ili dan kada ste bili zatvoreni.</li>\n</ul>\n<p>Ponekad iza toga stoji konkurencija, ponekad nezadovoljan bivši zaposleni. A ponekad je to iznuda. Google u svojoj pomoći opisuje i prevare u kojima neko preplavi profil lošim ocenama, pa od vlasnika traži novac da prestane.</p>\n<h2 id=\"prvi-dan\">Šta da uradite prvog dana</h2>\n<p>Prvo sačuvajte dokaze. Napravite snimke ekrana svake sumnjive ocene, sa imenom naloga i datumom. Zapišite i prosečnu ocenu pre i posle napada.</p>\n<p>Ako ste dobili poruku u kojoj neko traži novac ili uslugu da bi ocene nestale, sačuvajte i nju. Ne odgovarajte na nju i ne pregovarajte. Takva poruka je najjači dokaz koji možete da priložite.</p>\n<p>Zatim proverite ko sve ima pristup Vašem profilu firme. Bivši zaposleni ili stara agencija sa pristupom mogu da prave dodatne probleme. Kako da napravite spisak pristupa, piše u članku <a href=\"../ko-ima-pristup-sajtu/\">Ko sve ima pristup Vašem sajtu?</a>, a isti princip važi i za Google profil.</p>\n<h2 id=\"prijava\">Kako da prijavite lažne ocene</h2>\n<p>Svaku sumnjivu ocenu prijavite posebno, iz svog profila firme, kao ocenu koja krši pravila. Birajte razlog koji najbolje odgovara, na primer lažni sadržaj ili sukob interesa.</p>\n<p>Google nudi i način da proverite status prijave i da podnesete žalbu ako je prvi odgovor bio negativan. Uz žalbu priložite ono što ste sačuvali: snimke, datume, poruke o iznudi.</p>\n<p class=\"b3-note\"><strong>Budite strpljivi i precizni.</strong> Prijave se rešavaju sporo i nema garancije da će ocene biti uklonjene. Jedna jasna prijava sa dokazima vredi više od deset ljutitih.</p>\n<h2 id=\"odgovor\">Kako da javno odgovorite</h2>\n<p>Dok čekate, odgovorite na svaku lažnu ocenu. Odgovor ne čita autor ocene. Čitaju ga budući kupci, i oni procenjuju Vas, ne njega.</p>\n<ul>\n<li>Kratko i mirno: „Ne nalazimo Vas u našoj evidenciji. Molimo Vas da nas pozovete da razjasnimo.”</li>\n<li>Bez optužbi, sarkazma i velikih slova.</li>\n<li>Bez ličnih podataka o bilo kom kupcu, čak i kad mislite da znate ko je.</li>\n</ul>\n<p>Na prave loše ocene odgovarajte drugačije: priznajte problem i recite šta ste promenili. Kupci lako razlikuju firmu koja se brani od firme koja popravlja stvari.</p>\n<h2 id=\"sta-nikako\">Šta nikako ne smete da radite</h2>\n<p>U panici vlasnici često urade nešto što problem pretvori u mnogo veći. Ovo su najčešće greške.</p>\n<ol>\n<li><strong>Kupovina lažnih pozitivnih ocena.</strong> Google ih briše, a profil može da bude kažnjen ili suspendovan.</li>\n<li><strong>Popust ili poklon za ocenu pet.</strong> Kupce možete da zamolite za ocenu, ali ne smete da je plaćate.</li>\n<li><strong>Brisanje profila i pravljenje novog.</strong> Gubite sve prave ocene, a novi profil može da bude označen kao sumnjiv.</li>\n<li><strong>Plaćanje onome ko preti.</strong> Ko je jednom naplatio, javiće se ponovo.</li>\n<li><strong>Agencije koje „garantovano brišu ocene”.</strong> Niko ne može to da garantuje, a neke od tih ponuda su same prevara.</li>\n</ol>\n<p>Ako profil ipak bude suspendovan, ne pravite novi. Šta tada da radite, objašnjavamo u članku <a href=\"../google-profil-suspendovan/\">Google Vam je suspendovao profil firme</a>.</p>\n<h2 id=\"dugorocno\">Najbolja zaštita na duže staze</h2>\n<p>Najbolja zaštita od lažnih ocena su prave ocene. Profil sa mnogo stvarnih, redovnih ocena mnogo teže pada zbog nekoliko lažnih jedinica.</p>\n<p>Napravite naviku: posle svake završene usluge zamolite kupca za ocenu i pošaljite mu direktan link. Ne birajte samo zadovoljne kupce, pitajte sve. Tako dobijate i pravu sliku o tome šta treba popraviti.</p>\n<p>Uključite i obaveštenja o novim ocenama, da ih vidite istog dana. I gledajte profil redovno, bar jednom nedeljno. Napad koji primetite prvog dana rešava se mnogo lakše od napada koji primetite posle mesec dana.</p>",
+    "box_title": "Vaš Google profil je napadnut lažnim ocenama?",
+    "box_text": "Pošaljite nam link do profila firme. Besplatno pregledamo sumnjive ocene i javljamo Vam šta da prijavite i kako da odgovorite.",
+    "related": "google-profil-suspendovan",
+    "date": "2027-01-25"
+  }
+]

@@ -193,6 +193,7 @@ KATEGORIJE = [  # redosled na listi bloga
     ("napad", "Kad se desi napad"),
     ("ai", "Veštačka inteligencija"),
     ("seo", "Google i SEO"),
+    ("poslovanje", "Poslovanje online"),
 ]
 POTREBNO = ["slug", "kicker", "title", "h1", "seo_title", "desc", "card", "read",
             "toc", "body", "box_title", "box_text", "related"]
