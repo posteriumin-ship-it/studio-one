@@ -109,3 +109,9 @@
   .b3-lead { font-size: 18px; }
   .b3-body code { white-space: normal; word-break: break-all; }
 }
+
+/* lista po kategorijama */
+.b3-list + .b3-list { border-top: 0; padding-top: 0; }
+.b3-list { scroll-margin-top: 72px; }
+.b3-list__title { margin: 0 0 28px; font-family: var(--font-serif); font-weight: 300; font-size: clamp(32px, 3.4vw, 48px); letter-spacing: -0.03em; line-height: 1.05; }
+.b3-grid { grid-template-columns: repeat(auto-fill, minmax(min(100%, 360px), 1fr)); }

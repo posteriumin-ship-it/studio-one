@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="sr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>HTTPS i katanac: šta znači, a šta ne garantuje | Studio One</title>
+  <meta name="description" content="HTTPS i katanac u pregledaču znače da je veza šifrovana, ali ne i da je sajt bezbedan. Šta HTTPS štiti, šta ne štiti i kako da proverite svoj sajt." />
+  <link rel="canonical" href="https://www.studio-one.rs/blog/https-katanac/" />
+  <meta property="og:title" content="HTTPS i katanac: šta znači, a šta ne garantuje | Studio One" />
+  <meta property="og:description" content="HTTPS i katanac u pregledaču znače da je veza šifrovana, ali ne i da je sajt bezbedan. Šta HTTPS štiti, šta ne štiti i kako da proverite svoj sajt." />
+  <meta property="og:url" content="https://www.studio-one.rs/blog/https-katanac/" />
+  <meta property="og:type" content="article" />
+  <meta property="og:image" content="https://www.studio-one.rs/assets/og/studio-one-sr.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Studio One — sajtovi, online prodavnice i B2B portali" />
+  <meta property="og:site_name" content="Studio One" />
+  <meta property="og:locale" content="sr_RS" />
+  <meta name="twitter:image" content="https://www.studio-one.rs/assets/og/studio-one-sr.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="HTTPS i katanac: šta znači, a šta ne garantuje | Studio One" />
+  <meta name="twitter:description" content="HTTPS i katanac u pregledaču znače da je veza šifrovana, ali ne i da je sajt bezbedan. Šta HTTPS štiti, šta ne štiti i kako da proverite svoj sajt." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,ital,wght@9..144,0,300;9..144,0,400;9..144,1,300;9..144,1,400&family=Inter+Tight:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+
+  <link rel="stylesheet" href="../../css/tokens.css">
+  <link rel="stylesheet" href="../../css/base.css">
+  <link rel="stylesheet" href="../../css/animations.css">
+  <link rel="stylesheet" href="../../css/nav.css">
+  <link rel="stylesheet" href="../../css/misc.css">
+  <link rel="stylesheet" href="../../css/responsive.css">
+  <link rel="stylesheet" href="../../css/v3.css">
+  <link rel="stylesheet" href="../../css/home-v3.css">
+  <link rel="stylesheet" href="../../css/pages-v3.css">
+  <link rel="stylesheet" href="../../css/blog.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Studio One", "item": "https://www.studio-one.rs/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.studio-one.rs/blog/"}, {"@type": "ListItem", "position": 3, "name": "HTTPS i katanac u pregledaču: šta znači, a šta ne garantuje", "item": "https://www.studio-one.rs/blog/https-katanac/"}]}, {"@type": "BlogPosting", "headline": "HTTPS i katanac u pregledaču: šta znači, a šta ne garantuje", "description": "HTTPS i katanac u pregledaču znače da je veza šifrovana, ali ne i da je sajt bezbedan. Šta HTTPS štiti, šta ne štiti i kako da proverite svoj sajt.", "datePublished": "2026-12-05", "dateModified": "2026-12-05", "inLanguage": "sr", "mainEntityOfPage": "https://www.studio-one.rs/blog/https-katanac/", "image": "https://www.studio-one.rs/assets/og/studio-one-sr.jpg", "author": {"@type": "Organization", "name": "Studio One", "url": "https://www.studio-one.rs/"}, "publisher": {"@type": "Organization", "name": "Studio One", "url": "https://www.studio-one.rs/"}}]}</script>
+</head>
+<body class="page-usluge page-blog lang-sr">
+
+  <!-- ── CURSOR ─────────────────────────────── -->
+  <div class="c-ring" id="cRing"></div>
+  <div class="c-dot"  id="cDot"></div>
+
+  <!-- ── NAVIGATION ────────────────────────── -->
+  <nav class="nav" id="nav" aria-label="Glavna navigacija">
+    <a href="/" class="nav__logo" aria-label="Studio One — naslovna">
+      <span class="nav__logo-dot" aria-hidden="true"></span>Studio One
+    </a>
+
+    <div class="nav__links">
+      <a href="../../pages/usluge.html">Usluge</a>
+      <a href="../../pages/audit.html">Audit</a>
+      <a href="../../pages/radovi.html">Radovi</a>
+      <a href="../../pages/faq.html">FAQ</a>
+      <a href="../" class="nav__link--active">Blog</a>
+      <a href="../../pages/kontakt.html">Kontakt</a>
+    </div>
+
+    <div class="nav__lang" aria-label="Jezik">
+      <span class="nav__lang-item is-active" aria-current="true">SR</span>
+      <span class="nav__lang-sep" aria-hidden="true">·</span>
+      <a href="../../en/" class="nav__lang-item" hreflang="en">EN</a>
+    </div>
+
+    <a href="../../pages/kontakt.html" class="nav__cta" data-cursor="book">Zakaži poziv</a>
+
+    <button
+      class="nav__burger"
+      id="navBurger"
+      type="button"
+      aria-label="Otvori meni"
+      aria-expanded="false"
+      aria-controls="navMobile">
+      <span aria-hidden="true"></span>
+      <span aria-hidden="true"></span>
+      <span aria-hidden="true"></span>
+    </button>
+  </nav>
+
+  <nav class="nav__mobile" id="navMobile" aria-label="Mobilni meni" aria-hidden="true">
+    <a href="../../pages/usluge.html">Usluge</a>
+    <a href="../../pages/audit.html">Audit</a>
+    <a href="../../pages/radovi.html">Radovi</a>
+    <a href="../../pages/faq.html">FAQ</a>
+    <a href="../">Blog</a>
+    <a href="../../pages/kontakt.html">Kontakt</a>
+
+    <div class="nav__mobile-lang" aria-label="Jezik">
+      <span class="nav__lang-item is-active" aria-current="true">SR</span>
+      <span class="nav__lang-sep" aria-hidden="true">·</span>
+      <a href="../../en/" class="nav__lang-item" hreflang="en">EN</a>
+    </div>
+
+    <a href="../../pages/kontakt.html" class="nav__mobile-cta">Zakaži poziv →</a>
+  </nav>
+
+  <main>
+  <section class="p3-hero">
+    <div class="h3-wrap">
+      <p class="h3-kicker"><a href="../">Blog</a> · Zaštita sajta</p>
+      <h1>HTTPS i katanac u pregledaču: <em>šta znači</em>, a šta ne garantuje</h1>
+      <p class="b3-meta"><span><time datetime="2026-12-05">5. decembar 2026.</time></span><span>5 min čitanja</span><span>Studio One</span></p>
+    </div>
+  </section>
+  <article class="b3-article">
+    <div class="h3-wrap b3-layout">
+      <div class="b3-body">
+<p class="b3-lead">HTTPS i katanac u pregledaču znače samo jedno: veza između posetioca i sajta je šifrovana. Ne znače da je sajt bezbedan, da nije hakovan ni da iza njega stoji poštena firma. Mnogi vlasnici misle da ih katanac štiti, a to je opasna zabluda.</p>
+<p>Katanac je i dalje obavezan. Bez njega pregledači upozoravaju posetioce da sajt nije bezbedan, a kontakt forme šalju podatke otvoreno. Ali katanac je minimum, ne zaštita.</p>
+<p>U ovom članku objašnjavamo šta HTTPS radi, šta ne radi i šta da proverite na svom sajtu.</p>
+<nav class="b3-toc b3-toc--inline" aria-label="Sadržaj članka">
+          <p>U ovom članku</p>
+          <ol>
+            <li><a href="#sta-je-https">Šta je HTTPS i šta radi katanac</a></li>
+            <li><a href="#sta-ne-garantuje">Šta katanac ne garantuje</a></li>
+            <li><a href="#lazni-sajtovi">Lažni sajtovi takođe imaju katanac</a></li>
+            <li><a href="#provera-sajta">Kako da proverite HTTPS na svom sajtu</a></li>
+            <li><a href="#sledeci-korak">HTTPS je početak, ne kraj</a></li>
+          </ol>
+        </nav>
+<h2 id="sta-je-https">Šta je HTTPS i šta radi katanac</h2>
+<p>HTTPS je način na koji pregledač i sajt razgovaraju preko šifrovane veze. Da bi to radilo, sajt mora da ima SSL sertifikat, malu digitalnu potvrdu da adresa pripada tom serveru. Kad je sve ispravno, pregledač pored adrese prikaže katanac ili sličnu ikonicu.</p>
+<p>Šifrovanje znači da niko između posetioca i sajta ne može da pročita ili izmeni podatke. To je važno na javnom Wi-Fi-ju, u kafiću ili na aerodromu. Lozinke, podaci iz forme i brojevi telefona putuju zaštićeni.</p>
+<p>Sertifikat danas ne mora da košta. Postoje besplatni sertifikati, a većina hosting firmi ih uključuje i automatski obnavlja. Zato sajt firme bez HTTPS-a danas nema opravdanje.</p>
+
+<h2 id="sta-ne-garantuje">Šta katanac ne garantuje</h2>
+<p>Katanac štiti put podataka, a ne sam sajt. Ako je sajt hakovan, napadač i dalje može da ubacuje spam, krade podatke iz formi ili šalje posetioce na lažne stranice. Sve to se dešava iza katanca, preko šifrovane veze.</p>
+<p>Katanac ne garantuje:</p>
+<ul>
+<li>da sajt nije hakovan,</li>
+<li>da su dodaci (plugin-ovi) i WordPress ažurni,</li>
+<li>da su lozinke administratora jake,</li>
+<li>da firma koja stoji iza sajta postoji i da je poštena,</li>
+<li>da se podaci na serveru čuvaju bezbedno.</li>
+</ul>
+<p>U našem pregledu 80 sajtova firmi iz Srbije i regiona, kazino i slot spam smo našli na 35 sajtova, a pornografiju i eskort stranice na 15. Na jednom je u mapi sajta bilo više od 37.000 spam stranica. Katanac ne sprečava takve napade. Oni ne idu preko veze, nego preko slabosti samog sajta.</p>
+<p class="b3-note"><strong>Zapamtite:</strong> katanac kaže da niko ne prisluškuje razgovor. Ne kaže ništa o tome sa kim razgovarate.</p>
+
+<h2 id="lazni-sajtovi">Lažni sajtovi takođe imaju katanac</h2>
+<p>Besplatne sertifikate može da dobije svako ko kontroliše neki domen. To uključuje i prevarante. Lažna stranica banke, kurirske službe ili Vaše firme može da ima katanac kao i prava.</p>
+<p>Zato zaposlenima ne treba da kažete „proverite da li ima katanac”. Treba da kažete „proverite tačnu adresu”. Lažni sajtovi često koriste domene koji liče na prave, sa jednim slovom više ili drugim nastavkom.</p>
+<p>Ovo je posebno važno danas, kad prevaranti pomoću veštačke inteligencije prave uverljive mejlove i stranice. Kako da prepoznate takve mejlove objasnili smo u članku <a href="../phishing-mejlovi-ai/">Lažni mejlovi napisani veštačkom inteligencijom</a>.</p>
+
+<h2 id="provera-sajta">Kako da proverite HTTPS na svom sajtu</h2>
+<p>Ovo možete da uradite sami, za nekoliko minuta:</p>
+<ol>
+<li>U pregledaču ukucajte adresu sa <code>http://</code> umesto <code>https://</code>. Sajt treba sam da Vas prebaci na <code>https://</code>.</li>
+<li>Probajte i sa <code>www</code> i bez njega. Sve četiri varijante treba da završe na istoj adresi sa HTTPS-om.</li>
+<li>Kliknite na ikonicu pored adrese i pogledajte do kada važi sertifikat.</li>
+<li>Otvorite kontakt formu i nekoliko unutrašnjih strana. Pregledač ne sme da prikaže upozorenje da delovi strane nisu bezbedni.</li>
+</ol>
+<p>Ako sertifikat ističe uskoro, a niste sigurni da se obnavlja automatski, pitajte hosting firmu. Istekao sertifikat znači da će posetioci videti veliko crveno upozorenje i da će većina odustati.</p>
+<p>Proverite i Google Search Console, ako ga koristite. Tu možete videti da li Google prikazuje <code>https</code> verziju sajta i da li postoje bezbednosni problemi. Vodič kroz najvažnije izveštaje imamo u članku <a href="../google-search-console-vodic/">Google Search Console za vlasnike firmi</a>.</p>
+
+<h2 id="sledeci-korak">HTTPS je početak, ne kraj</h2>
+<p>Ako Vaš sajt nema HTTPS, to rešite odmah, jer je to najlakši korak. Ali ne stajte tu. Prava zaštita su ažurni dodaci, jake lozinke, prijava u dva koraka i redovne rezervne kopije.</p>
+<p>Najčešće greške zbog kojih sajtovi stradaju, sa katancem ili bez njega, opisali smo u članku <a href="../zastita-wordpress-sajta/">7 grešaka zbog kojih se WordPress sajtovi najčešće hakuju</a>. Prođite tu listu i uporedite je sa svojim sajtom.</p>
+<p>Ako sumnjate da je sajt već kompromitovan, katanac Vam neće pomoći da to vidite. Za to postoje provere koje radite u Google-u i u administraciji sajta. Opisali smo ih u članku <a href="../hakovan-sajt-provera/">Kako da proverite da li je Vaš sajt hakovan</a>.</p>
+<p>Dogovorite i ko u firmi prati stanje sajta. Neko treba da zna kada ističe sertifikat, ko ažurira dodatke i gde su rezervne kopije. Kad ta odgovornost nije jasna, problemi se primete tek kada ih primete kupci.</p>
+        <aside class="b3-box">
+          <h2>Imate katanac, a niste sigurni da je sajt čist?</h2>
+          <p>Pošaljite nam adresu sajta. Besplatno proveravamo da li je sajt hakovan i da li HTTPS radi ispravno na svim stranama.</p>
+          <a href="../../pages/kontakt.html" class="h3-btn h3-btn--lime" data-cursor="book">Pošaljite adresu sajta →</a>
+        </aside>
+      </div>
+      <aside class="b3-side" aria-label="Sadržaj i besplatna provera">
+        <div class="b3-side__inner">
+          <nav class="b3-toc b3-toc--side" aria-label="Sadržaj članka">
+            <p>U ovom članku</p>
+            <ol>
+              <li><a href="#sta-je-https">Šta je HTTPS i šta radi katanac</a></li>
+              <li><a href="#sta-ne-garantuje">Šta katanac ne garantuje</a></li>
+              <li><a href="#lazni-sajtovi">Lažni sajtovi takođe imaju katanac</a></li>
+              <li><a href="#provera-sajta">Kako da proverite HTTPS na svom sajtu</a></li>
+              <li><a href="#sledeci-korak">HTTPS je početak, ne kraj</a></li>
+            </ol>
+          </nav>
+          <div class="b3-side__cta">
+            <p class="b3-side__title">Besplatna provera sajta</p>
+            <p>Pošaljite adresu. Javljamo Vam šta se vidi u Google-u, sa snimkom ekrana.</p>
+            <a href="../../pages/kontakt.html" class="h3-btn h3-btn--lime" data-cursor="book">Pošaljite adresu →</a>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </article>
+  <section class="p3-related"><div class="h3-wrap"><p class="h3-kicker">Pročitajte i</p><nav class="p3-chips" aria-label="Povezane strane"><a class="p3-chip" href="../zastita-wordpress-sajta/">7 grešaka zbog kojih se WordPress sajtovi najčešće hakuju</a><a class="p3-chip" href="../../pages/audit.html">Pregled sajta</a><a class="p3-chip" href="../../pages/usluge.html#redizajn">Redizajn i održavanje</a><a class="p3-chip" href="../">Svi članci</a></nav></div></section>
+  </main>
+
+  <!-- ── FOOTER ────────────────────────────── -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <div class="footer__brand-name"><span class="footer__brand-dot"></span>Studio One</div>
+          <p class="footer__brand-desc">
+            Studio za izradu, redizajn i razvoj sajtova za brendove koji žele ozbiljan online utisak i jasnu digitalnu osnovu.
+          </p>
+        </div>
+        <div>
+          <div class="footer__col-title">Usluge</div>
+          <ul class="footer__links">
+            <li><a href="../../pages/izrada-sajtova.html">Izrada sajtova</a></li>
+            <li><a href="../../pages/online-prodavnica.html">Online prodavnica</a></li>
+            <li><a href="../../pages/b2b-portal.html">B2B portal</a></li>
+            <li><a href="../../pages/usluge.html#redizajn">Redizajn i održavanje</a></li>
+            <li><a href="../../pages/koliko-kosta-izrada-sajta.html">Cene izrade sajta</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer__col-title">Studio</div>
+          <ul class="footer__links">
+            <li><a href="../../pages/radovi.html">Radovi</a></li>
+            <li><a href="../">Blog</a></li>
+            <li><a href="../../pages/faq.html">FAQ</a></li>
+            <li><a href="../../pages/kontakt.html">Kontakt</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span class="footer__bottom-copy">© Studio One 2026</span>
+        <span class="footer__bottom-center">Međunarodno</span>
+        <div class="footer__lang">
+          <span class="footer__lang-item is-active" aria-current="true">SR</span>
+          <span class="footer__lang-sep">·</span>
+          <a href="../../en/" class="footer__lang-item">EN</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ── SCRIPTS ───────────────────────────── -->
+  <script src="../../js/cursor.js" defer></script>
+  <script src="../../js/nav.js" defer></script>
+  <script src="../../js/reveal.js" defer></script>
+  <script src="../../js/motion.js" defer></script>
+  <script src="../../js/blog.js" defer></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      if (typeof initCursor === 'function') initCursor();
+      if (typeof initNav    === 'function') initNav();
+      if (typeof initReveal === 'function') initReveal();
+    });
+  </script>
+
+</body>
+</html>

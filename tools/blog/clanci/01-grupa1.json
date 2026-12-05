@@ -1,0 +1,206 @@
+[
+  {
+    "slug": "zastita-wordpress-sajta",
+    "kicker": "Zaštita sajta",
+    "title": "7 grešaka zbog kojih se WordPress sajtovi najčešće hakuju",
+    "h1": "7 grešaka zbog kojih se <em>WordPress sajtovi</em> najčešće hakuju",
+    "seo_title": "Zaštita WordPress sajta: 7 najčešćih grešaka | Studio One",
+    "desc": "Zaštita WordPress sajta počinje od sedam grešaka koje napadači najčešće koriste. Proverite koje od njih postoje na Vašem sajtu i kako da ih uklonite.",
+    "card": "WordPress nije nesiguran sam po sebi. Sajtove obaraju iste greške: stari dodaci, slabe lozinke, višak administratora i backup koji niko nije proverio.",
+    "read": "5 min čitanja",
+    "toc": [
+      [
+        "azuriranja",
+        "1. WordPress i dodaci se ne ažuriraju"
+      ],
+      [
+        "napusteni-dodaci",
+        "2. Napušteni i piratski dodaci i teme"
+      ],
+      [
+        "lozinke",
+        "3. Slabe i ponovljene lozinke"
+      ],
+      [
+        "dva-koraka",
+        "4. Nema prijave u dva koraka"
+      ],
+      [
+        "pristup",
+        "5. Previše ljudi ima administratorski pristup"
+      ],
+      [
+        "backup",
+        "6. Backup ne postoji ili ne radi"
+      ],
+      [
+        "niko-ne-prati",
+        "7. Niko ne prati šta se dešava na sajtu"
+      ],
+      [
+        "sta-dalje",
+        "Šta da uradite ove nedelje"
+      ]
+    ],
+    "body": "<p class=\"b3-lead\">Zaštita WordPress sajta najčešće ne pada zbog genijalnog hakera, nego zbog nekoliko običnih grešaka. Napadači ne biraju Vašu firmu. Oni automatski pretražuju hiljade sajtova i ulaze tamo gde su vrata otvorena.</p>\n<p>WordPress je najrašireniji sistem za sajtove na svetu. Zato je i najčešća meta. Sam WordPress nije loš, ali sajt na njemu traži redovnu pažnju, a u malim firmama tu pažnju često niko nema u opisu posla.</p>\n<p>U našem pregledu 80 sajtova firmi iz Srbije i regiona našli smo kazino i slot spam na 35 sajtova. Skoro svaki od tih slučajeva počeo je od neke od grešaka sa ove liste.</p>\n{toc}\n<h2 id=\"azuriranja\">1. WordPress i dodaci se ne ažuriraju</h2>\n<p>Svako ažuriranje (nova verzija programa) često zatvara neku poznatu bezbednosnu rupu. Kad se rupa objavi, napadači odmah prave alate koji je traže po internetu. Sajt koji mesecima nije ažuriran za njih je lak plen.</p>\n<p>Problem je što ažuriranje ponekad pokvari nešto na sajtu. Zato ga ljudi odlažu. Rešenje nije da se ne ažurira, nego da se ažurira redovno, posle backup-a, i da neko odmah proveri da sajt radi.</p>\n<h2 id=\"napusteni-dodaci\">2. Napušteni i piratski dodaci i teme</h2>\n<p>Dodaci (plugin-ovi) su mali programi koji sajtu dodaju funkcije, na primer kontakt formu ili galeriju. Svaki dodatak je novi kod na Vašem serveru. Ako ga autor više ne održava, rupe u njemu ostaju zauvek otvorene.</p>\n<p>Još gore su piratske, „besplatne” verzije plaćenih tema i dodataka. Takve kopije sa sumnjivih sajtova mogu već da sadrže skriven zlonameran kod. Sajt je tada zaražen od prvog dana. Više o tome pišemo u članku <a href=\"../wordpress-dodaci-bezbednost/\">Stari dodaci (plugin-ovi): najveća rupa na WordPress sajtu</a>.</p>\n<ul>\n<li>Obrišite dodatke koje ne koristite, ne samo da ih isključite.</li>\n<li>Proverite kad je svaki dodatak poslednji put ažuriran.</li>\n<li>Koristite samo dodatke iz zvaničnog WordPress kataloga ili od poznatih autora.</li>\n</ul>\n<h2 id=\"lozinke\">3. Slabe i ponovljene lozinke</h2>\n<p>Napadači koriste programe koji isprobavaju hiljade lozinki na stranici za prijavu. Lozinke kao „Firma123” ili ime firme sa godinom padaju brzo. Korisničko ime „admin” im dodatno olakšava posao.</p>\n<p>Drugi problem je ista lozinka na više mesta. Kad procuri baza nekog drugog servisa, napadači tu lozinku probaju i na Vašem sajtu i mejlu. Kako da firma uvede jake lozinke bez muke, objasnili smo u članku <a href=\"../jake-lozinke/\">o jakim lozinkama i menadžeru lozinki</a>.</p>\n<h2 id=\"dva-koraka\">4. Nema prijave u dva koraka</h2>\n<p>Prijava u dva koraka znači da osim lozinke treba i kod sa telefona. Čak i kad napadač sazna lozinku, bez tog koda ne može da uđe. To je jedna od najjeftinijih zaštita koje postoje.</p>\n<p>Na WordPress-u se uključuje preko dodatka, a na hostingu i mejlu obično u podešavanjima naloga. Ipak, u većini malih firmi nije uključena nigde. Kako se uključuje, piše u članku <a href=\"../prijava-u-dva-koraka/\">Prijava u dva koraka</a>.</p>\n<h2 id=\"pristup\">5. Previše ljudi ima administratorski pristup</h2>\n<p>Administrator na WordPress-u može sve: da doda korisnika, instalira dodatak ili obriše sajt. Često taj pristup imaju bivši zaposleni, stara agencija, frilenser od pre tri godine i rođak koji je „pomogao oko sajta”.</p>\n<p>Svaki od tih naloga je još jedna lozinka koja može da procuri. Napravite spisak svih korisnika i ostavite administratorska prava samo onima kojima su zaista potrebna. Ostalima dajte niža prava, na primer urednik.</p>\n<p class=\"b3-note\"><strong>Nepoznat administrator je ozbiljan znak.</strong> Ako na spisku vidite korisnika kog niko ne prepoznaje, sajt je možda već hakovan. Ne brišite ga odmah, prvo zapišite ime i datum kad je napravljen.</p>\n<h2 id=\"backup\">6. Backup ne postoji ili ne radi</h2>\n<p>Backup (rezervna kopija sajta) ne sprečava napad. Ali odlučuje da li ćete se oporaviti za nekoliko sati ili ćete sajt praviti iznova. Mnoge firme misle da hosting „sigurno čuva kopije”, a da to nikad nisu proverile.</p>\n<p>Česti problemi su kopija koja se čuva na istom serveru kao sajt, kopija bez baze podataka ili kopija koju niko nikad nije probao da vrati. Kako to da proverite, piše u članku <a href=\"../backup-sajta/\">Backup sajta</a>.</p>\n<h2 id=\"niko-ne-prati\">7. Niko ne prati šta se dešava na sajtu</h2>\n<p>Najskuplja greška je što hakovanje niko ne primeti. Napadači namerno ne diraju početnu stranu. Ubacuju spam stranice koje vidi Google, a Vi ih ne vidite. Na jednom sajtu iz našeg pregleda bilo je više od 37.000 spam stranica u mapi sajta, a vlasnik nije znao ništa.</p>\n<p>Zato neko mora redovno da gleda Google Search Console (besplatan Google-ov alat za praćenje sajta), spisak korisnika i rezultate pretrage za Vaš domen. Brzu proveru možete da uradite i sami, uz članak <a href=\"../hakovan-sajt-provera/\">5 provera za 5 minuta</a>.</p>\n<h2 id=\"sta-dalje\">Šta da uradite ove nedelje</h2>\n<p>Ne morate sve da rešite odjednom. Krenite od onoga što košta najmanje vremena, a zatvara najviše rupa.</p>\n<ol>\n<li>Proverite spisak korisnika i uklonite one koji tu ne treba da budu.</li>\n<li>Promenite administratorske lozinke i uključite prijavu u dva koraka.</li>\n<li>Obrišite dodatke i teme koje ne koristite.</li>\n<li>Proverite da li postoji backup i gde se čuva.</li>\n<li>Odredite jednu osobu ili firmu koja je zadužena za ažuriranja i praćenje.</li>\n</ol>\n<p>Ako ne znate ko je od toga zadužen kod Vas, to je već odgovor. Sajt bez odgovorne osobe pre ili kasnije postane nečiji tuđ sajt.</p>",
+    "box_title": "Ne znate ko ažurira Vaš sajt?",
+    "box_text": "Pošaljite nam adresu sajta. Besplatno proveravamo da li na njemu postoji neka od ovih sedam grešaka i javljamo Vam šta smo našli.",
+    "related": "wordpress-dodaci-bezbednost"
+  },
+  {
+    "slug": "odrzavanje-wordpress-sajta",
+    "kicker": "Zaštita sajta",
+    "title": "Šta treba da uključuje održavanje WordPress sajta: lista za proveru",
+    "h1": "Šta treba da uključuje <em>održavanje WordPress sajta</em>: lista za proveru",
+    "seo_title": "Održavanje WordPress sajta: lista za proveru | Studio One",
+    "desc": "Održavanje WordPress sajta nije samo klik na „ažuriraj”. Lista za proveru: šta se radi nedeljno, mesečno i godišnje i kakav izveštaj treba da dobijete.",
+    "card": "Plaćate održavanje sajta, a ne znate šta tačno dobijate? Lista za proveru: ažuriranja, backup, korisnici, praćenje u Google-u i izveštaj koji treba da stigne.",
+    "read": "5 min čitanja",
+    "toc": [
+      [
+        "sta-je",
+        "Šta održavanje zaista znači"
+      ],
+      [
+        "nedeljno",
+        "Svake nedelje"
+      ],
+      [
+        "mesecno",
+        "Svakog meseca"
+      ],
+      [
+        "godisnje",
+        "Jednom do dva puta godišnje"
+      ],
+      [
+        "izvestaj",
+        "Kakav izveštaj treba da dobijete"
+      ],
+      [
+        "provera",
+        "Kako da proverite da li se održavanje radi"
+      ]
+    ],
+    "body": "<p class=\"b3-lead\">Održavanje WordPress sajta nije povremeni klik na dugme „ažuriraj”. To je redovan posao koji sprečava hakovanje, gubitak podataka i pad sajta. Ako ne znate šta tačno uključuje, ne znate ni da li ga neko zaista radi.</p>\n<p>Mnoge firme plaćaju „održavanje” godinama, a da nikad nisu dobile nijedan izveštaj. Druge misle da sajt ne treba održavati jer „radi”. Oba slučaja često završe isto: sajt bude hakovan, a niko ne zna od kada.</p>\n<p>Ispod je lista za proveru. Možete da je koristite da proverite svoju agenciju, frilensera ili sopstveni tim.</p>\n{toc}\n<h2 id=\"sta-je\">Šta održavanje zaista znači</h2>\n<p>Održavanje ima tri cilja. Prvi je da sajt bude bezbedan. Drugi je da se, ako se nešto desi, može brzo vratiti. Treći je da neko primeti problem pre nego što ga primete Vaši kupci ili Google.</p>\n<p>Izmene teksta, nove stranice i dizajn nisu održavanje. To je rad na sadržaju i plaća se posebno. Dobro je da ugovor jasno razdvaja ta dva posla, da ne bi bilo nesporazuma.</p>\n<p>Održavanje takođe nije isto što i hosting. Hosting firma iznajmljuje prostor na serveru i brine o serveru. Za ono što je instalirano na Vašem sajtu, od WordPress-a do dodataka, odgovornost je najčešće na Vama ili na onome ko Vam održava sajt.</p>\n<p>Zato je važno da znate ko je tačno zadužen. Ako na to pitanje u firmi niko nema odgovor, sajt u praksi niko ne održava.</p>\n<h2 id=\"nedeljno\">Svake nedelje</h2>\n<ul>\n<li><strong>Ažuriranja.</strong> WordPress, dodaci (plugin-ovi) i tema se ažuriraju čim izađe bezbednosna ispravka. Ostala ažuriranja mogu da sačekaju redovan termin.</li>\n<li><strong>Provera posle ažuriranja.</strong> Neko otvori početnu stranu, kontakt formu i korpu, ako je imate, i proveri da sve radi.</li>\n<li><strong>Backup.</strong> Rezervna kopija sajta i baze podataka pravi se automatski. Za sajtove koji se često menjaju, na primer prodavnice, kopija treba da se pravi svaki dan.</li>\n<li><strong>Dostupnost.</strong> Alat za praćenje javlja ako sajt prestane da radi, pa se reaguje za nekoliko minuta, a ne za nekoliko dana.</li>\n</ul>\n<p class=\"b3-note\"><strong>Ažuriranje bez backup-a je rizik.</strong> Ako ažuriranje pokvari sajt, a sveže kopije nema, popravka može da traje danima. Redosled je uvek isti: prvo backup, pa ažuriranje, pa provera.</p>\n<h2 id=\"mesecno\">Svakog meseca</h2>\n<ul>\n<li><strong>Spisak korisnika.</strong> Proverava se da na sajtu nema nepoznatih administratora i da su uklonjeni bivši zaposleni i saradnici. Više o tome u članku <a href=\"../ko-ima-pristup-sajtu/\">Ko sve ima pristup Vašem sajtu</a>.</li>\n<li><strong>Google Search Console.</strong> U ovom besplatnom Google-ovom alatu proverava se da li ima bezbednosnih upozorenja, naglog rasta broja stranica ili čudnih pretraga.</li>\n<li><strong>Pretraga u Google-u.</strong> Pretraga <code>site:vasajt.rs</code> pokazuje šta Google vidi na Vašem domenu. Spam stranice se ovde često vide pre nego bilo gde drugde.</li>\n<li><strong>Nepotrebni dodaci.</strong> Dodaci koji se ne koriste brišu se, a oni koje autor više ne održava menjaju se drugim.</li>\n<li><strong>Brzina.</strong> Kratka provera da sajt nije postao spor, jer spor sajt gubi i posetioce i pozicije u Google-u.</li>\n</ul>\n<p>Spam pod imenom firme nije retkost. U našem pregledu 80 sajtova firmi iz Srbije i regiona našli smo pornografiju, webcam ili eskort stranice na 15 sajtova. Mesečna provera bi takav problem otkrila na vreme.</p>\n<h2 id=\"godisnje\">Jednom do dva puta godišnje</h2>\n<ul>\n<li><strong>Probno vraćanje backup-a.</strong> Kopija se vrati na probni server da se proveri da zaista radi. Kopija koju niko nije probao je samo nada. Detaljno u članku <a href=\"../backup-sajta/\">Backup sajta</a>.</li>\n<li><strong>Verzija PHP-a.</strong> PHP je programski jezik na kom radi WordPress. Stare verzije više ne dobijaju bezbednosne ispravke, pa se server mora povremeno prebaciti na noviju.</li>\n<li><strong>Domen i hosting.</strong> Proverava se na koga glase, kad ističu i ko ima pristupne podatke.</li>\n<li><strong>Lozinke i prijava u dva koraka.</strong> Proverava se da svi administratori imaju jaku lozinku i uključenu prijavu u dva koraka.</li>\n</ul>\n<h2 id=\"izvestaj\">Kakav izveštaj treba da dobijete</h2>\n<p>Ako neko održava Vaš sajt, treba da Vam bar jednom mesečno pošalje kratak izveštaj. Ne mora da bude dugačak, ali mora da bude konkretan.</p>\n<ul>\n<li>Šta je ažurirano i kada.</li>\n<li>Kada je napravljen poslednji backup i gde se čuva.</li>\n<li>Da li je bilo prekida u radu sajta.</li>\n<li>Da li je u Google Search Console bilo upozorenja.</li>\n<li>Šta je primećeno i šta se predlaže.</li>\n</ul>\n<p>Izveštaj „sve je u redu” bez ikakvih detalja nije izveštaj. Ako ga dobijate u tom obliku, tražite više.</p>\n<h2 id=\"provera\">Kako da proverite da li se održavanje radi</h2>\n<p>Ne morate da budete tehničar da biste proverili svoju agenciju. Postavite tri pitanja i tražite pisane odgovore.</p>\n<ol>\n<li>Kada je poslednji put napravljen backup i da li je ikada probno vraćen?</li>\n<li>Koliko administratora ima na sajtu i ko su oni?</li>\n<li>Da li Google Search Console prijavljuje neki problem?</li>\n</ol>\n<p>Ako odgovori kasne ili su nejasni, održavanje verovatno postoji samo na fakturi. Brzu proveru sajta možete da uradite i sami, uz članak <a href=\"../hakovan-sajt-provera/\">5 provera za 5 minuta</a>. Ako nešto od toga pokaže problem, ne čekajte sledeći mesečni izveštaj.</p>",
+    "box_title": "Plaćate održavanje, a ne dobijate izveštaj?",
+    "box_text": "Pošaljite nam adresu sajta. Besplatno proveravamo da li su ažuriranja, korisnici i Google Search Console u redu i šaljemo Vam kratak nalaz.",
+    "related": "zastita-wordpress-sajta"
+  },
+  {
+    "slug": "backup-sajta",
+    "kicker": "Zaštita sajta",
+    "title": "Backup sajta: koliko često, gde da ga čuvate i kako da proverite da radi",
+    "h1": "<em>Backup sajta</em>: koliko često, gde da ga čuvate i kako da proverite da radi",
+    "seo_title": "Backup sajta: koliko često i gde da ga čuvate | Studio One",
+    "desc": "Backup sajta koji niko nije probao da vrati može da ne radi baš kad Vam zatreba. Koliko često da ga pravite, gde da ga čuvate i kako da proverite da radi.",
+    "card": "Backup koji se čuva na istom serveru kao sajt, bez baze ili bez probe nije zaštita. Koliko često, gde i koliko dugo da čuvate kopije i kako da ih proverite.",
+    "read": "5 min čitanja",
+    "toc": [
+      [
+        "sta-je",
+        "Šta tačno treba da sadrži backup"
+      ],
+      [
+        "koliko-cesto",
+        "Koliko često da pravite backup"
+      ],
+      [
+        "gde",
+        "Gde da čuvate kopije"
+      ],
+      [
+        "koliko-dugo",
+        "Koliko dugo da čuvate stare kopije"
+      ],
+      [
+        "proba",
+        "Kako da proverite da backup radi"
+      ],
+      [
+        "sta-dalje",
+        "Šta da uradite danas"
+      ]
+    ],
+    "body": "<p class=\"b3-lead\">Backup sajta vredi samo ako može da se vrati. Mnoge firme imaju kopije koje nikad niko nije probao, pa saznaju da ne rade tek kad je sajt već pao ili hakovan. Tada je kasno.</p>\n<p>Backup (rezervna kopija sajta) ne sprečava napad ni kvar. On određuje koliko će Vas problem koštati. Sa dobrom kopijom sajt se vraća za nekoliko sati. Bez nje, sajt se često pravi iznova, a deo podataka se gubi zauvek.</p>\n<p>Ovo nije pitanje samo za velike firme. Porudžbine, upiti kupaca, tekstovi i slike koje ste godinama dodavali mogu da nestanu jednim kvarom servera ili jednim napadom.</p>\n{toc}\n<h2 id=\"sta-je\">Šta tačno treba da sadrži backup</h2>\n<p>WordPress sajt ima dva dela. Prvi su fajlovi: tema, dodaci (plugin-ovi), slike i dokumenti. Drugi je baza podataka, u kojoj su tekstovi, stranice, korisnici, porudžbine i podešavanja.</p>\n<p>Backup mora da sadrži oba dela. Česta greška je kopija samo fajlova, bez baze. Takva kopija izgleda kao da postoji, ali iz nje ne možete da vratite nijednu stranicu teksta.</p>\n<p>Uz kopiju sajta čuvajte i spisak važnih pristupnih podataka: gde je hosting, ko upravlja domenom i ko ima pristup. Bez toga ni najbolja kopija ne pomaže brzo.</p>\n<p>Ako imate online prodavnicu, u bazi su i porudžbine i podaci kupaca. Zato se kopija baze čuva jednako pažljivo kao i sam sajt, na mestu kom pristup ima samo nekoliko ljudi.</p>\n<h2 id=\"koliko-cesto\">Koliko često da pravite backup</h2>\n<p>Pravilo je jednostavno: koliko podataka možete da priuštite da izgubite? Toliko često treba da pravite kopiju.</p>\n<ul>\n<li><strong>Prezentacioni sajt</strong> koji se retko menja: često je dovoljna nedeljna kopija, plus kopija pre svake veće izmene.</li>\n<li><strong>Sajt sa blogom ili vestima</strong>: dnevna kopija baze, jer se sadržaj menja često.</li>\n<li><strong>Online prodavnica</strong>: najmanje dnevna kopija, a za prodavnice sa mnogo porudžbina i češće.</li>\n</ul>\n<p>Uvek napravite dodatnu kopiju neposredno pre ažuriranja WordPress-a, teme ili dodataka. Ako ažuriranje pokvari sajt, vraćate se za nekoliko minuta.</p>\n<h2 id=\"gde\">Gde da čuvate kopije</h2>\n<p>Kopija koja se čuva samo na istom serveru kao sajt nije prava zaštita. Ako server otkaže, nestaju i sajt i kopija. Ako napadač dobije pristup serveru, može da obriše ili zarazi i kopije.</p>\n<p>Poznato pravilo „3-2-1” kaže: tri kopije, na dve različite vrste mesta, od kojih je jedna van servera. Za malu firmu to u praksi znači ovo:</p>\n<ul>\n<li>Jedna kopija kod hosting firme, ako je nudi.</li>\n<li>Jedna kopija na odvojenom mestu za skladištenje u oblaku, na nalogu koji glasi na firmu.</li>\n<li>Pristup tom nalogu ima samo nekoliko ljudi, sa jakom lozinkom i <a href=\"../prijava-u-dva-koraka/\">prijavom u dva koraka</a>.</li>\n</ul>\n<p class=\"b3-note\"><strong>Kopija mora da glasi na firmu.</strong> Ako backup čuva agencija ili frilenser na svom nalogu, a saradnja se prekine, kopija često odlazi sa njima. Tražite da nalog i pristupni podaci budu Vaši.</p>\n<h2 id=\"koliko-dugo\">Koliko dugo da čuvate stare kopije</h2>\n<p>Hakovanje se često ne primeti odmah. Napadači ubacuju spam stranice koje vidi Google, a vlasnik ih ne vidi. Na jednom sajtu iz našeg pregleda 80 sajtova firmi iz Srbije i regiona bilo je više od 37.000 spam stranica u mapi sajta, a vlasnik nije znao ništa.</p>\n<p>Ako čuvate samo kopije iz poslednjih sedam dana, sve one mogu već da budu zaražene. Zato je dobro čuvati i starije kopije, na primer nekoliko nedeljnih i nekoliko mesečnih. Tako možete da se vratite na stanje pre napada.</p>\n<p>Ne vraćajte staru kopiju naslepo posle hakovanja. Prvo treba otkriti kako je napadač ušao, inače se sajt može zaraziti ponovo. Šta prvo da uradite, piše u članku <a href=\"../sajt-hakovan-prvih-24-sata/\">Sajt je hakovan: šta da uradite u prvih 24 sata</a>.</p>\n<h2 id=\"proba\">Kako da proverite da backup radi</h2>\n<p>Jedini pravi dokaz da backup radi je da ga neko vrati. Ne na pravi sajt, nego na probni server ili probnu adresu. Ovo treba uraditi bar jednom do dva puta godišnje.</p>\n<ol>\n<li>Pitajte ko pravi kopije, koliko često i gde se čuvaju. Tražite odgovor u pisanom obliku.</li>\n<li>Proverite datum poslednje kopije. Ako je star nekoliko nedelja, automatsko pravljenje verovatno ne radi.</li>\n<li>Proverite da kopija sadrži i fajlove i bazu podataka.</li>\n<li>Tražite da se kopija vrati na probnu adresu i otvorite sajt sami.</li>\n<li>Zapišite koliko je vraćanje trajalo. To je vreme koje će Vam trebati i kad se desi pravi problem.</li>\n</ol>\n<p>Ako na neko od ovih pitanja ne dobijete jasan odgovor, smatrajte da backup ne postoji dok se ne dokaže suprotno.</p>\n<h2 id=\"sta-dalje\">Šta da uradite danas</h2>\n<p>Pošaljite jedno pitanje onome ko Vam održava sajt: „Kada je napravljen poslednji backup i kada je poslednji put probno vraćen?” Odgovor će Vam reći više od bilo kog ugovora.</p>\n<p>Backup je samo jedan deo redovne brige o sajtu. Šta još treba da uključuje, pogledajte u listi za proveru <a href=\"../odrzavanje-wordpress-sajta/\">održavanja WordPress sajta</a>.</p>",
+    "box_title": "Ne znate da li Vaš backup zaista radi?",
+    "box_text": "Pošaljite nam adresu sajta. Besplatno proveravamo kako se pravi backup, gde se čuva i da li može da se vrati, pa Vam javljamo šta treba popraviti.",
+    "related": "odrzavanje-wordpress-sajta"
+  },
+  {
+    "slug": "prijava-u-dva-koraka",
+    "kicker": "Zaštita sajta",
+    "title": "Prijava u dva koraka: najjeftinija zaštita koju verovatno niste uključili",
+    "h1": "<em>Prijava u dva koraka</em>: najjeftinija zaštita koju verovatno niste uključili",
+    "seo_title": "Prijava u dva koraka: kako da je uključite | Studio One",
+    "desc": "Prijava u dva koraka sprečava ulaz u nalog i kad napadač zna lozinku. Gde da je uključite prvo, koju vrstu da izaberete i kako da ne ostanete bez pristupa.",
+    "card": "Lozinka može da procuri. Kod sa telefona napadač nema. Gde firma prvo treba da uključi prijavu u dva koraka i kako da to uradi bez zaključavanja naloga.",
+    "read": "5 min čitanja",
+    "toc": [
+      [
+        "sta-je",
+        "Šta je prijava u dva koraka"
+      ],
+      [
+        "zasto",
+        "Zašto lozinka više nije dovoljna"
+      ],
+      [
+        "gde-prvo",
+        "Gde da je uključite prvo"
+      ],
+      [
+        "vrste",
+        "Koju vrstu da izaberete"
+      ],
+      [
+        "rezervni-kodovi",
+        "Kako da ne ostanete bez pristupa"
+      ],
+      [
+        "sta-dalje",
+        "Plan za ovu nedelju"
+      ]
+    ],
+    "body": "<p class=\"b3-lead\">Prijava u dva koraka zaustavlja napadača i kad zna Vašu lozinku. Ne košta ništa, uključuje se za nekoliko minuta i štiti mejl, sajt i hosting. Ipak, u većini malih firmi nije uključena nigde.</p>\n<p>Razlog obično nije novac, nego navika. Ljudi misle da je to komplikovano ili da „nama to ne treba”. Napadači računaju upravo na to.</p>\n{toc}\n<h2 id=\"sta-je\">Šta je prijava u dva koraka</h2>\n<p>Kod obične prijave unosite samo lozinku. Kod prijave u dva koraka, posle lozinke unosite i jednokratni kod. Taj kod se menja na svakih nekoliko desetina sekundi i postoji samo na Vašem telefonu ili posebnom ključu.</p>\n<p>Na engleskom se zove „two-factor authentication”, skraćeno 2FA. Ideja je jednostavna: napadač mora da ima i nešto što znate (lozinku) i nešto što imate (telefon). Jedno bez drugog ne vredi.</p>\n<p>Isti princip već koristite u banci. Za plaćanje karticom na internetu banka često traži potvrdu u aplikaciji na telefonu. Prijava u dva koraka radi isto, samo za mejl, sajt i hosting.</p>\n<p>Ne morate da je potvrđujete pri svakoj prijavi. Mnogi servisi pamte uređaj koji redovno koristite, pa kod traži samo kad se prijavljujete sa novog uređaja.</p>\n<h2 id=\"zasto\">Zašto lozinka više nije dovoljna</h2>\n<p>Lozinke cure na više načina. Zaposleni koristi istu lozinku na nekom drugom sajtu, a taj sajt bude hakovan. Neko upiše lozinku na lažnu stranicu za prijavu iz mejla. Ili je lozinka jednostavno slaba, pa je program pogodi.</p>\n<p>Lažni mejlovi su danas uverljiviji nego ranije, jer ih napadači pišu uz pomoć veštačke inteligencije, bez gramatičkih grešaka. Kako da ih prepoznate, piše u članku <a href=\"../phishing-mejlovi-ai/\">Lažni mejlovi napisani veštačkom inteligencijom</a>. Ali čak i kad neko nasedne i upiše lozinku, prijava u dva koraka često zaustavi napad.</p>\n<p class=\"b3-note\"><strong>Kod nikome ne dajte.</strong> Nijedna banka, hosting firma ni Google neće Vas zvati da bi tražila kod sa telefona. Ako neko traži kod telefonom ili mejlom, to je pokušaj prevare, ma koliko poziv zvučao ozbiljno.</p>\n<h2 id=\"gde-prvo\">Gde da je uključite prvo</h2>\n<p>Ne morate sve odjednom. Krenite od naloga preko kojih napadač može da preuzme sve ostalo.</p>\n<ol>\n<li><strong>Poslovni mejl.</strong> Preko mejla se resetuju lozinke za sve druge naloge. Ko preuzme mejl, često preuzme i sve ostalo.</li>\n<li><strong>Nalog kod registra domena.</strong> Ko kontroliše domen, može da preusmeri i sajt i mejl.</li>\n<li><strong>Hosting.</strong> Kontrolni panel hostinga daje pristup svim fajlovima i bazi sajta.</li>\n<li><strong>WordPress administratori.</strong> Na WordPress-u se prijava u dva koraka uključuje preko dodatka (plugin-a). Obavezna je bar za sve koji imaju administratorska prava.</li>\n<li><strong>Društvene mreže i Google nalog firme.</strong> Tu su Google Search Console, oglasi i stranica firme na mapama.</li>\n</ol>\n<p>Ako je poslovni mejl već bio meta napada, pogledajte članak <a href=\"../hakovan-poslovni-mejl/\">Hakovan poslovni mejl: znaci i šta odmah da uradite</a>.</p>\n<h2 id=\"vrste\">Koju vrstu da izaberete</h2>\n<p>Postoji nekoliko načina da dobijete drugi korak. Nisu svi jednako sigurni.</p>\n<ul>\n<li><strong>Aplikacija za autentifikaciju</strong> (na primer Google Authenticator ili Microsoft Authenticator) pravi kodove na telefonu. Besplatna je i radi bez interneta. Za većinu firmi to je najbolji izbor.</li>\n<li><strong>Fizički bezbednosni ključ</strong> je mali uređaj koji se uključi u računar ili prisloni uz telefon. Najsigurniji je, ali košta i treba ga čuvati. Ima smisla za vlasnike i administratore.</li>\n<li><strong>Kod putem SMS poruke</strong> je bolji nego ništa. Ali poruka može da se presretne ili da se broj prebaci na drugu SIM karticu. Koristite ga samo ako servis ne nudi ništa drugo.</li>\n</ul>\n<p>Neki servisi umesto koda šalju obaveštenje na telefon, pa samo potvrdite prijavu. To je udobno, ali ima jednu zamku. Napadači ponekad šalju mnogo takvih zahteva zaredom, u nadi da ćete jedan potvrditi samo da prestanu. Ako stigne zahtev za prijavu koju niste Vi pokrenuli, odbijte ga i odmah promenite lozinku.</p>\n<h2 id=\"rezervni-kodovi\">Kako da ne ostanete bez pristupa</h2>\n<p>Najčešći strah je: „Šta ako izgubim telefon?” To je opravdano pitanje i ima jednostavan odgovor.</p>\n<ul>\n<li>Kad uključite prijavu u dva koraka, servis Vam ponudi rezervne kodove. Odštampajte ih ili ih sačuvajte u menadžeru lozinki.</li>\n<li>Za najvažnije naloge firme dodajte i drugu osobu ili drugi uređaj, da pristup ne zavisi od jednog telefona.</li>\n<li>Ne vezujte naloge firme za lični broj zaposlenog koji može da ode iz firme.</li>\n</ul>\n<p>Menadžer lozinki je program koji bezbedno čuva lozinke i rezervne kodove na jednom mestu. Kako da ga uvedete u firmu, objasnili smo u članku <a href=\"../jake-lozinke/\">o jakim lozinkama i menadžeru lozinki</a>.</p>\n<h2 id=\"sta-dalje\">Plan za ovu nedelju</h2>\n<p>Prijava u dva koraka je najveća zaštita za najmanje vremena. Napravite kratak plan i završite ga do kraja nedelje.</p>\n<ol>\n<li>Uključite je danas na poslovnom mejlu vlasnika i direktora.</li>\n<li>Sutra na nalogu za domen i hosting.</li>\n<li>Do kraja nedelje za sve administratore WordPress sajta.</li>\n<li>Proverite da su rezervni kodovi sačuvani na sigurnom mestu.</li>\n</ol>\n<p>Ako ne znate ko sve ima administratorski pristup Vašem sajtu, krenite od tog spiska. Prijava u dva koraka ne pomaže na nalogu za koji niste ni znali da postoji.</p>",
+    "box_title": "Ne znate ko sve ima pristup Vašem sajtu?",
+    "box_text": "Pošaljite nam adresu sajta. Besplatno proveravamo korisnike i prijavu na sajtu i javljamo Vam gde prvo treba uključiti prijavu u dva koraka.",
+    "related": "jake-lozinke"
+  },
+  {
+    "slug": "jake-lozinke",
+    "kicker": "Zaštita sajta",
+    "title": "Jaka lozinka i menadžer lozinki: kako da firma prestane da koristi „Firma123”",
+    "h1": "<em>Jaka lozinka</em> i menadžer lozinki: kako da firma prestane da koristi „Firma123”",
+    "seo_title": "Jaka lozinka i menadžer lozinki za firmu | Studio One",
+    "desc": "Jaka lozinka je duga, jedinstvena i nigde zapisana na papiru. Kako da firma pređe na menadžer lozinki i prestane da deli „Firma123” po mejlu i porukama.",
+    "card": "Ista lozinka za mejl, sajt i hosting, poslata porukom celom timu. Kako izgleda jaka lozinka, zašto firmi treba menadžer lozinki i kako da ga uvedete bez otpora.",
+    "read": "5 min čitanja",
+    "toc": [
+      [
+        "kako-padaju",
+        "Kako lozinke zaista padaju"
+      ],
+      [
+        "jaka-lozinka",
+        "Kako izgleda jaka lozinka"
+      ],
+      [
+        "menadzer",
+        "Menadžer lozinki: jedina lozinka koju pamtite"
+      ],
+      [
+        "deljenje",
+        "Kako da delite pristup bez slanja lozinki"
+      ],
+      [
+        "uvodjenje",
+        "Kako da uvedete promenu u firmi"
+      ]
+    ],
+    "body": "<p class=\"b3-lead\">Jaka lozinka nije „Firma123!” sa uzvičnikom na kraju. To je duga, jedinstvena lozinka koju niko ne pamti napamet, jer je čuva menadžer lozinki. Sve ostalo je samo malo sporiji put do hakovanog naloga.</p>\n<p>U mnogim malim firmama ista lozinka otvara mejl, sajt, hosting i društvene mreže. Zna je pola firme, stoji u nekoj staroj poruci, a bivši zaposleni je verovatno još pamte. Niko to nije planirao, tako se jednostavno desilo.</p>\n<p>Dobra vest je da se ovo rešava bez velikih troškova i bez tehničkog znanja. Treba samo promeniti naviku.</p>\n{toc}\n<h2 id=\"kako-padaju\">Kako lozinke zaista padaju</h2>\n<p>Retko ko pogađa Vašu lozinku ručno. Napadači koriste programe koji automatski isprobavaju ogromne spiskove čestih lozinki na stranicama za prijavu. Lozinke kao „Firma123”, ime firme sa godinom ili „Beograd2024” su na tim spiskovima.</p>\n<p>Drugi način je ponovljena lozinka. Kad procuri baza nekog drugog sajta, napadači uzmu parove mejl i lozinka i probaju ih na mejlu, sajtu i hostingu. Ako ste koristili istu lozinku, ulaze bez ikakvog pogađanja.</p>\n<p>Kod sajtova je posledica često nevidljiva. Napadač ne menja početnu stranu, nego tiho ubacuje spam stranice. U našem pregledu 80 sajtova firmi iz Srbije i regiona našli smo kazino i slot spam na 35 sajtova. Vlasnici o tome najčešće nisu znali ništa.</p>\n<p>Treći način su lažni mejlovi koji vode na lažnu stranicu za prijavu. Tu ni najjača lozinka ne pomaže, jer je čovek sam upiše. Zato uz jaku lozinku uvek ide i <a href=\"../prijava-u-dva-koraka/\">prijava u dva koraka</a>.</p>\n<h2 id=\"jaka-lozinka\">Kako izgleda jaka lozinka</h2>\n<p>Dužina je važnija od komplikovanosti. Duga lozinka od više nasumičnih reči jača je od kratke lozinke sa mnogo znakova. Ovo su osnovna pravila:</p>\n<ul>\n<li><strong>Duga.</strong> Bar 14 do 16 znakova, a za najvažnije naloge i više.</li>\n<li><strong>Jedinstvena.</strong> Svaki nalog ima svoju lozinku. Nikad ista lozinka na dva mesta.</li>\n<li><strong>Nasumična.</strong> Bez imena firme, imena dece, datuma rođenja i godine.</li>\n<li><strong>Neispisana.</strong> Ne stoji na papiriću na monitoru, u Excel tabeli ni u poruci.</li>\n</ul>\n<p>Primer forme koja dobro radi je niz nepovezanih reči, na primer četiri do pet reči koje nemaju veze jedna sa drugom. Ali ne koristite primere iz članaka, pa ni ovog. Najbolje je da lozinku napravi menadžer lozinki.</p>\n<p>Posebnu pažnju zaslužuju lozinke za poslovni mejl, domen i hosting. Ko ima te lozinke, može da preuzme sve ostalo, jer se preko mejla resetuju lozinke za druge naloge. Te tri lozinke nikad ne smeju da budu iste kao bilo koja druga.</p>\n<p class=\"b3-note\"><strong>Česta promena nije zamena za jaku lozinku.</strong> Ako se „Firma123” svakog meseca menja u „Firma124”, to nije zaštita. Lozinku menjajte kad postoji razlog: kad ode zaposleni, kad sumnjate da je procurila ili kad je slaba.</p>\n<h2 id=\"menadzer\">Menadžer lozinki: jedina lozinka koju pamtite</h2>\n<p>Menadžer lozinki je program koji pravi jake lozinke, čuva ih šifrovane i sam ih upisuje kad se prijavljujete. Vi pamtite samo jednu, glavnu lozinku. Ona mora da bude zaista jaka i zaštićena prijavom u dva koraka.</p>\n<p>Postoje menadžeri lozinki napravljeni za firme. Oni omogućavaju da svaki zaposleni ima svoj nalog, a da firma ima zajedničke foldere za pristupe koje tim deli. Kad neko ode iz firme, njegov pristup se ukida na jednom mestu.</p>\n<p>Menadžer lozinki ima i jednu manje poznatu prednost. Lozinku upisuje samo na pravoj adresi sajta. Ako zaposleni otvori lažnu stranicu za prijavu, menadžer neće ponuditi lozinku, što je često prvi znak da nešto nije u redu.</p>\n<h2 id=\"deljenje\">Kako da delite pristup bez slanja lozinki</h2>\n<p>Lozinke poslate mejlom, porukom ili u grupi na telefonu ostaju tamo zauvek. Ko god kasnije dobije pristup tom mejlu ili telefonu, dobija i sve lozinke iz njega.</p>\n<ul>\n<li>Za WordPress, hosting i mejl svaki čovek treba da ima svoj nalog, a ne zajednički „admin”.</li>\n<li>Zajedničke pristupe, kad baš moraju da postoje, delite kroz menadžer lozinki.</li>\n<li>Spoljnim saradnicima dajte poseban nalog sa najmanjim potrebnim pravima i ukinite ga kad posao završe.</li>\n</ul>\n<p>Lični nalozi imaju još jednu prednost: vidi se ko je šta uradio. Kako da napravite spisak svih koji imaju pristup, piše u članku <a href=\"../ko-ima-pristup-sajtu/\">Ko sve ima pristup Vašem sajtu</a>.</p>\n<h2 id=\"uvodjenje\">Kako da uvedete promenu u firmi</h2>\n<p>Ljudi ne vole nove programe. Zato promenu uvedite postepeno i krenite od naloga koji su najvažniji.</p>\n<ol>\n<li>Izaberite jedan menadžer lozinki za celu firmu i otvorite nalog koji glasi na firmu.</li>\n<li>Prvo prebacite najvažnije pristupe: poslovni mejl, domen, hosting i administratore sajta.</li>\n<li>Za svaki od tih naloga napravite novu, jaku i jedinstvenu lozinku.</li>\n<li>Uključite prijavu u dva koraka na svim tim nalozima.</li>\n<li>Obrišite stare lozinke iz mejlova, poruka i tabela.</li>\n<li>Dogovorite pravilo: nijedna nova lozinka se ne šalje porukom.</li>\n</ol>\n<p>Slabe lozinke su jedna od najčešćih grešaka zbog kojih se sajtovi hakuju, ali nisu jedina. Ostale pogledajte u članku <a href=\"../zastita-wordpress-sajta/\">7 grešaka zbog kojih se WordPress sajtovi najčešće hakuju</a>.</p>",
+    "box_title": "Da li je „Firma123” i dalje negde u upotrebi?",
+    "box_text": "Pošaljite nam adresu sajta. Besplatno proveravamo korisnike i prijavu na WordPress-u i javljamo Vam koje pristupe prvo treba zaštititi.",
+    "related": "prijava-u-dva-koraka"
+  }
+]

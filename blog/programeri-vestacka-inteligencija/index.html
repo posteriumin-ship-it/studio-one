@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="sr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Programeri i veštačka inteligencija: brži sajt | Studio One</title>
+  <meta name="description" content="Kako programeri koriste veštačku inteligenciju za pisanje, pregled i testiranje koda, gde čovek i dalje odlučuje i šta da pitate pre izrade sajta." />
+  <link rel="canonical" href="https://www.studio-one.rs/blog/programeri-vestacka-inteligencija/" />
+  <meta property="og:title" content="Programeri i veštačka inteligencija: brži sajt | Studio One" />
+  <meta property="og:description" content="Kako programeri koriste veštačku inteligenciju za pisanje, pregled i testiranje koda, gde čovek i dalje odlučuje i šta da pitate pre izrade sajta." />
+  <meta property="og:url" content="https://www.studio-one.rs/blog/programeri-vestacka-inteligencija/" />
+  <meta property="og:type" content="article" />
+  <meta property="og:image" content="https://www.studio-one.rs/assets/og/studio-one-sr.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Studio One — sajtovi, online prodavnice i B2B portali" />
+  <meta property="og:site_name" content="Studio One" />
+  <meta property="og:locale" content="sr_RS" />
+  <meta name="twitter:image" content="https://www.studio-one.rs/assets/og/studio-one-sr.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Programeri i veštačka inteligencija: brži sajt | Studio One" />
+  <meta name="twitter:description" content="Kako programeri koriste veštačku inteligenciju za pisanje, pregled i testiranje koda, gde čovek i dalje odlučuje i šta da pitate pre izrade sajta." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,ital,wght@9..144,0,300;9..144,0,400;9..144,1,300;9..144,1,400&family=Inter+Tight:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+
+  <link rel="stylesheet" href="../../css/tokens.css">
+  <link rel="stylesheet" href="../../css/base.css">
+  <link rel="stylesheet" href="../../css/animations.css">
+  <link rel="stylesheet" href="../../css/nav.css">
+  <link rel="stylesheet" href="../../css/misc.css">
+  <link rel="stylesheet" href="../../css/responsive.css">
+  <link rel="stylesheet" href="../../css/v3.css">
+  <link rel="stylesheet" href="../../css/home-v3.css">
+  <link rel="stylesheet" href="../../css/pages-v3.css">
+  <link rel="stylesheet" href="../../css/blog.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Studio One", "item": "https://www.studio-one.rs/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.studio-one.rs/blog/"}, {"@type": "ListItem", "position": 3, "name": "Kako programeri koriste veštačku inteligenciju za brži i bezbedniji sajt", "item": "https://www.studio-one.rs/blog/programeri-vestacka-inteligencija/"}]}, {"@type": "BlogPosting", "headline": "Kako programeri koriste veštačku inteligenciju za brži i bezbedniji sajt", "description": "Kako programeri koriste veštačku inteligenciju za pisanje, pregled i testiranje koda, gde čovek i dalje odlučuje i šta da pitate pre izrade sajta.", "datePublished": "2026-12-05", "dateModified": "2026-12-05", "inLanguage": "sr", "mainEntityOfPage": "https://www.studio-one.rs/blog/programeri-vestacka-inteligencija/", "image": "https://www.studio-one.rs/assets/og/studio-one-sr.jpg", "author": {"@type": "Organization", "name": "Studio One", "url": "https://www.studio-one.rs/"}, "publisher": {"@type": "Organization", "name": "Studio One", "url": "https://www.studio-one.rs/"}}]}</script>
+</head>
+<body class="page-usluge page-blog lang-sr">
+
+  <!-- ── CURSOR ─────────────────────────────── -->
+  <div class="c-ring" id="cRing"></div>
+  <div class="c-dot"  id="cDot"></div>
+
+  <!-- ── NAVIGATION ────────────────────────── -->
+  <nav class="nav" id="nav" aria-label="Glavna navigacija">
+    <a href="/" class="nav__logo" aria-label="Studio One — naslovna">
+      <span class="nav__logo-dot" aria-hidden="true"></span>Studio One
+    </a>
+
+    <div class="nav__links">
+      <a href="../../pages/usluge.html">Usluge</a>
+      <a href="../../pages/audit.html">Audit</a>
+      <a href="../../pages/radovi.html">Radovi</a>
+      <a href="../../pages/faq.html">FAQ</a>
+      <a href="../" class="nav__link--active">Blog</a>
+      <a href="../../pages/kontakt.html">Kontakt</a>
+    </div>
+
+    <div class="nav__lang" aria-label="Jezik">
+      <span class="nav__lang-item is-active" aria-current="true">SR</span>
+      <span class="nav__lang-sep" aria-hidden="true">·</span>
+      <a href="../../en/" class="nav__lang-item" hreflang="en">EN</a>
+    </div>
+
+    <a href="../../pages/kontakt.html" class="nav__cta" data-cursor="book">Zakaži poziv</a>
+
+    <button
+      class="nav__burger"
+      id="navBurger"
+      type="button"
+      aria-label="Otvori meni"
+      aria-expanded="false"
+      aria-controls="navMobile">
+      <span aria-hidden="true"></span>
+      <span aria-hidden="true"></span>
+      <span aria-hidden="true"></span>
+    </button>
+  </nav>
+
+  <nav class="nav__mobile" id="navMobile" aria-label="Mobilni meni" aria-hidden="true">
+    <a href="../../pages/usluge.html">Usluge</a>
+    <a href="../../pages/audit.html">Audit</a>
+    <a href="../../pages/radovi.html">Radovi</a>
+    <a href="../../pages/faq.html">FAQ</a>
+    <a href="../">Blog</a>
+    <a href="../../pages/kontakt.html">Kontakt</a>
+
+    <div class="nav__mobile-lang" aria-label="Jezik">
+      <span class="nav__lang-item is-active" aria-current="true">SR</span>
+      <span class="nav__lang-sep" aria-hidden="true">·</span>
+      <a href="../../en/" class="nav__lang-item" hreflang="en">EN</a>
+    </div>
+
+    <a href="../../pages/kontakt.html" class="nav__mobile-cta">Zakaži poziv →</a>
+  </nav>
+
+  <main>
+  <section class="p3-hero">
+    <div class="h3-wrap">
+      <p class="h3-kicker"><a href="../">Blog</a> · Veštačka inteligencija</p>
+      <h1>Kako programeri koriste <em>veštačku inteligenciju</em> za brži i bezbedniji sajt</h1>
+      <p class="b3-meta"><span><time datetime="2026-12-05">5. decembar 2026.</time></span><span>5 min čitanja</span><span>Studio One</span></p>
+    </div>
+  </section>
+  <article class="b3-article">
+    <div class="h3-wrap b3-layout">
+      <div class="b3-body">
+<p class="b3-lead">Programeri koriste veštačku inteligenciju da brže pišu kod, temeljnije ga pregledaju i češće testiraju. Dobro korišćena, ona može da donese brži i bezbedniji sajt. Ali odgovornost za taj sajt i dalje ima čovek koji ga je napravio.</p>
+<p>O veštačkoj inteligenciji (AI) se često piše kao o alatu napadača. To je samo pola priče. Isti alati pomažu i onima koji sajtove prave i čuvaju.</p>
+<p>Za Vas kao vlasnika firme pitanje nije da li Vaš programer koristi AI. Pitanje je kako ga koristi i ko proverava rezultat.</p>
+<nav class="b3-toc b3-toc--inline" aria-label="Sadržaj članka">
+          <p>U ovom članku</p>
+          <ol>
+            <li><a href="#pisanje-koda">Brže pisanje koda</a></li>
+            <li><a href="#pregled-koda">Pregled koda pre objave</a></li>
+            <li><a href="#testiranje">Testiranje i održavanje</a></li>
+            <li><a href="#gde-covek">Gde čovek i dalje odlučuje</a></li>
+            <li><a href="#pitanja">Šta da pitate pre nego što izaberete izvođača</a></li>
+          </ol>
+        </nav>
+<h2 id="pisanje-koda">Brže pisanje koda</h2>
+<p>Veliki deo izrade sajta je posao koji se ponavlja: forme, šabloni stranica, podešavanja i povezivanje sa drugim servisima. AI alati taj deo mogu da napišu brzo, na osnovu jasnog opisa.</p>
+<p>Programer tako manje vremena troši na rutinu, a više na ono što je bitno za Vašu firmu. To je struktura sajta, brzina učitavanja, tekstovi i put kupca do kontakta.</p>
+<p>Brže ne znači bez provere. Kod koji napiše AI može da radi, a da ima slabost koju ne vidite na prvi pogled. Zato se svaki deo pregleda pre nego što ode na sajt.</p>
+<p>Dobar programer koristi AI kao pomoćnika koji piše prvi nacrt. Zatim taj nacrt čita, menja i prilagođava Vašem sajtu. Ako se taj korak preskoči, brzina postaje rizik.</p>
+<h2 id="pregled-koda">Pregled koda pre objave</h2>
+<p>Pregled koda znači da neko pročita kod pre objave i potraži greške. Ranije se to u malim timovima često preskakalo, jer nije bilo vremena.</p>
+<p>AI alati mogu da pročitaju kod i ukažu na sumnjiva mesta. Na primer forme koje ne proveravaju šta korisnik upisuje, lozinke ostavljene u kodu ili zastarele biblioteke (gotove delove koda koje programer koristi).</p>
+<p>Takav pregled je dodatni par očiju, ne zamena za stručnjaka. AI ponekad prijavi problem koji ne postoji, a ponekad propusti pravi. Programer odlučuje šta je stvarno greška i kako da se ispravi.</p>
+<p class="b3-note"><strong>Najveći rizik nije AI, nego nepregledan kod.</strong> Kod koji niko nije pročitao opasan je bez obzira na to da li ga je napisao čovek ili alat.</p>
+<p>AI pomaže i kod starih sajtova. Može brže da objasni kod koji je pisao neko drugi, pre više godina, bez dokumentacije. Programer tako brže razume šta sajt radi i gde su slabe tačke.</p>
+<h2 id="testiranje">Testiranje i održavanje</h2>
+<p>Testovi su mali programi koji proveravaju da li sajt radi kako treba. Da li forma šalje poruku, da li se korpa ispravno računa, da li se stranica otvara na telefonu.</p>
+<p>Pisanje testova je dosadno i zato se često preskače. AI tu mnogo pomaže, jer testove piše brzo. Kada postoje testovi, svako ažuriranje je sigurnije, jer se odmah vidi ako je nešto prestalo da radi.</p>
+<p>To je bitno za bezbednost. Najčešći razlog zašto se sajtovi ne ažuriraju je strah da će se nešto pokvariti. Sajt sa testovima može redovno da se ažurira, a <a href="../wordpress-dodaci-bezbednost/">stari dodaci (plugin-ovi)</a> su jedna od najvećih rupa na WordPress sajtu.</p>
+<p>Testovi ne zamenjuju čoveka koji klikne kroz sajt posle izmene. Ali hvataju greške koje bi čovek propustio, jer proveravaju iste stvari svaki put, bez umora.</p>
+<h2 id="gde-covek">Gde čovek i dalje odlučuje</h2>
+<p>AI ne zna Vaš posao, Vaše kupce ni Vaše obaveze. Ne zna ko sve treba da ima pristup sajtu, gde se čuvaju podaci kupaca ni šta se dešava ako sajt padne u petak uveče.</p>
+<p>Odluke o bezbednosti donosi čovek:</p>
+<ul>
+<li>koji dodaci se koriste, a koji ne;</li>
+<li>ko ima administratorski pristup i sa kojim pravima;</li>
+<li>kako se pravi i proverava backup (rezervna kopija sajta);</li>
+<li>da li je prijava u dva koraka uključena za sve naloge;</li>
+<li>šta se radi kada nešto krene loše.</li>
+</ul>
+<p>Postoji i pitanje podataka. Ako programer u AI alat kopira lozinke, podatke kupaca ili poverljive delove koda, ti podaci mogu da završe tamo gde ne treba. Dobar programer zna šta sme da pošalje alatu, a šta ne.</p>
+<p>Programer koji kaže „to je napisao AI” kada nešto ne radi, ne preuzima odgovornost. Dobar programer koristi alat, ali za rezultat odgovara sam.</p>
+<h2 id="pitanja">Šta da pitate pre nego što izaberete izvođača</h2>
+<p>Ne morate da razumete kod da biste procenili kako neko radi. Postavite nekoliko jednostavnih pitanja i slušajte da li su odgovori jasni.</p>
+<ol>
+<li><strong>Da li koristite AI alate i kako?</strong> Iskren odgovor je dobar znak. Važno je da neko pregleda sve što alat napiše.</li>
+<li><strong>Ko proverava kod pre objave?</strong> Tražite konkretan odgovor, ne „sve je testirano”.</li>
+<li><strong>Kako se sajt ažurira posle predaje?</strong> Sajt bez održavanja brzo zastareva, bez obzira na to kako je napravljen.</li>
+<li><strong>Na čije ime su domen, hosting i nalozi?</strong> Treba da budu na Vašu firmu, o čemu pišemo u članku <a href="../domen-na-ime-firme/">Domen i hosting na ime firme</a>.</li>
+<li><strong>Šta se dešava ako sajt bude hakovan?</strong> Izvođač treba da ima plan, a ne da tek tada počne da razmišlja.</li>
+</ol>
+<p>Brzina koju donosi AI je korisna samo ako ide uz proveru i odgovornost. Birajte nekoga ko Vam jasno kaže šta alat radi, a šta radi on lično.</p>
+        <aside class="b3-box">
+          <h2>Već imate sajt, a ne znate u kakvom je stanju?</h2>
+          <p>Pošaljite nam adresu sajta. Besplatno proveravamo da li ima znakova hakovanja i zastarelih delova i javljamo Vam šta smo našli.</p>
+          <a href="../../pages/kontakt.html" class="h3-btn h3-btn--lime" data-cursor="book">Pošaljite adresu sajta →</a>
+        </aside>
+      </div>
+      <aside class="b3-side" aria-label="Sadržaj i besplatna provera">
+        <div class="b3-side__inner">
+          <nav class="b3-toc b3-toc--side" aria-label="Sadržaj članka">
+            <p>U ovom članku</p>
+            <ol>
+              <li><a href="#pisanje-koda">Brže pisanje koda</a></li>
+              <li><a href="#pregled-koda">Pregled koda pre objave</a></li>
+              <li><a href="#testiranje">Testiranje i održavanje</a></li>
+              <li><a href="#gde-covek">Gde čovek i dalje odlučuje</a></li>
+              <li><a href="#pitanja">Šta da pitate pre nego što izaberete izvođača</a></li>
+            </ol>
+          </nav>
+          <div class="b3-side__cta">
+            <p class="b3-side__title">Besplatna provera sajta</p>
+            <p>Pošaljite adresu. Javljamo Vam šta se vidi u Google-u, sa snimkom ekrana.</p>
+            <a href="../../pages/kontakt.html" class="h3-btn h3-btn--lime" data-cursor="book">Pošaljite adresu →</a>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </article>
+  <section class="p3-related"><div class="h3-wrap"><p class="h3-kicker">Pročitajte i</p><nav class="p3-chips" aria-label="Povezane strane"><a class="p3-chip" href="../hakeri-vestacka-inteligencija/">Kako hakeri koriste veštačku inteligenciju protiv malih firmi</a><a class="p3-chip" href="../../pages/audit.html">Pregled sajta</a><a class="p3-chip" href="../../pages/usluge.html#redizajn">Redizajn i održavanje</a><a class="p3-chip" href="../">Svi članci</a></nav></div></section>
+  </main>
+
+  <!-- ── FOOTER ────────────────────────────── -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <div class="footer__brand-name"><span class="footer__brand-dot"></span>Studio One</div>
+          <p class="footer__brand-desc">
+            Studio za izradu, redizajn i razvoj sajtova za brendove koji žele ozbiljan online utisak i jasnu digitalnu osnovu.
+          </p>
+        </div>
+        <div>
+          <div class="footer__col-title">Usluge</div>
+          <ul class="footer__links">
+            <li><a href="../../pages/izrada-sajtova.html">Izrada sajtova</a></li>
+            <li><a href="../../pages/online-prodavnica.html">Online prodavnica</a></li>
+            <li><a href="../../pages/b2b-portal.html">B2B portal</a></li>
+            <li><a href="../../pages/usluge.html#redizajn">Redizajn i održavanje</a></li>
+            <li><a href="../../pages/koliko-kosta-izrada-sajta.html">Cene izrade sajta</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer__col-title">Studio</div>
+          <ul class="footer__links">
+            <li><a href="../../pages/radovi.html">Radovi</a></li>
+            <li><a href="../">Blog</a></li>
+            <li><a href="../../pages/faq.html">FAQ</a></li>
+            <li><a href="../../pages/kontakt.html">Kontakt</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span class="footer__bottom-copy">© Studio One 2026</span>
+        <span class="footer__bottom-center">Međunarodno</span>
+        <div class="footer__lang">
+          <span class="footer__lang-item is-active" aria-current="true">SR</span>
+          <span class="footer__lang-sep">·</span>
+          <a href="../../en/" class="footer__lang-item">EN</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ── SCRIPTS ───────────────────────────── -->
+  <script src="../../js/cursor.js" defer></script>
+  <script src="../../js/nav.js" defer></script>
+  <script src="../../js/reveal.js" defer></script>
+  <script src="../../js/motion.js" defer></script>
+  <script src="../../js/blog.js" defer></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      if (typeof initCursor === 'function') initCursor();
+      if (typeof initNav    === 'function') initNav();
+      if (typeof initReveal === 'function') initReveal();
+    });
+  </script>
+
+</body>
+</html>

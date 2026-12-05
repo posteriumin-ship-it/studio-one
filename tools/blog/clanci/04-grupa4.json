@@ -1,0 +1,198 @@
+[
+  {
+    "slug": "hakeri-vestacka-inteligencija",
+    "kicker": "Veštačka inteligencija",
+    "title": "Kako hakeri koriste veštačku inteligenciju protiv malih firmi",
+    "h1": "Kako hakeri koriste <em>veštačku inteligenciju</em> protiv malih firmi",
+    "seo_title": "Kako hakeri koriste veštačku inteligenciju | Studio One",
+    "desc": "Kako hakeri koriste veštačku inteligenciju protiv malih firmi: lažni mejlovi, lažni glas direktora, brže traženje ranjivih sajtova i mere zaštite.",
+    "card": "Lažni mejlovi na dobrom srpskom, lažni glas direktora i automatsko traženje ranjivih sajtova. Šta se promenilo i koje mere zaštite stvarno pomažu.",
+    "read": "5 min čitanja",
+    "toc": [
+      [
+        "sta-se-promenilo",
+        "Šta se promenilo"
+      ],
+      [
+        "lazni-mejlovi",
+        "Lažni mejlovi bez grešaka"
+      ],
+      [
+        "lazni-glas",
+        "Lažni glas direktora"
+      ],
+      [
+        "ranjivi-sajtovi",
+        "Brže traženje ranjivih sajtova"
+      ],
+      [
+        "male-firme",
+        "Zašto su male firme na meti"
+      ],
+      [
+        "mere-zastite",
+        "Pet mera koje danas pomažu"
+      ]
+    ],
+    "body": "<p class=\"b3-lead\">Hakeri koriste veštačku inteligenciju da bi napadi na male firme bili brži, jeftiniji i uverljiviji. Ne treba im više znanje srpskog, ni mnogo vremena, ni veliki tim. Zato je mala firma danas laka meta kao i velika, a često i lakša.</p>\n<p>Veštačka inteligencija (AI) nije napravila nove vrste napada. Ona je pojačala stare: lažne mejlove, lažne pozive i napade na zastarele sajtove. Razlika je u tome što stari znaci upozorenja više ne rade.</p>\n<p>Ovaj članak nije uputstvo za napad. Objašnjava šta napadači rade i šta Vi možete da uradite ove nedelje.</p>\n{toc}\n<h2 id=\"sta-se-promenilo\">Šta se promenilo</h2>\n<p>Ranije ste prevaru prepoznavali po lošem jeziku, čudnom tonu i opštim porukama. Napadač koji ne zna srpski pisao je kao prevodilac iz loše knjige. To je bila besplatna zaštita.</p>\n<p>Danas alati za pisanje teksta pišu tečno, pristojno i bez grešaka. Napadač može za nekoliko minuta da napravi stotine različitih poruka. Svaka može da izgleda kao da ju je pisao neko ko Vas poznaje.</p>\n<p>Isto važi za glas i za tehnički deo napada. Ono što je ranije tražilo vreme i znanje, sada se delom radi automatski.</p>\n<h2 id=\"lazni-mejlovi\">Lažni mejlovi bez grešaka</h2>\n<p>Lažni mejl (phishing) je poruka koja Vas navodi da kliknete na link, otvorite prilog ili uplatite novac. Uz AI, takav mejl je napisan na dobrom srpskom. Često pominje pravo ime kolege, dobavljača ili projekta.</p>\n<p>Napadači te podatke skupljaju sa javnih mesta: sa Vašeg sajta, sa društvenih mreža i iz oglasa za posao. AI im pomaže da od toga brzo naprave ličnu poruku. Kada mejl zvuči kao Vaš knjigovođa, lako se zaboravi provera.</p>\n<p>Najčešći cilj je jedan od tri: lozinka za mejl, zaraza računara ili lažna uplata. Kako da prepoznate ovakve poruke, objasnili smo u članku <a href=\"../phishing-mejlovi-ai/\">Lažni mejlovi napisani veštačkom inteligencijom</a>.</p>\n<h2 id=\"lazni-glas\">Lažni glas direktora</h2>\n<p>Alati za kloniranje glasa mogu da naprave glas koji zvuči kao određena osoba. Za to im je često dovoljno kratak snimak, na primer video sa sajta, intervju ili glasovna poruka.</p>\n<p>Scenario je obično isti. Računovodstvu stiže poziv ili glasovna poruka „od direktora”. Hitno je, direktor je na putu, uplata mora da ode danas, i niko ne sme da zna.</p>\n<p>Glas više nije dokaz identiteta. To je najvažnija promena koju firma treba da usvoji. Detaljnije mere opisali smo u članku <a href=\"../lazni-glas-ai-prevara/\">Lažni pozivi i glasovi napravljeni veštačkom inteligencijom</a>.</p>\n<h2 id=\"ranjivi-sajtovi\">Brže traženje ranjivih sajtova</h2>\n<p>Napadači ne biraju sajtove ručno. Programi automatski obilaze hiljade sajtova i traže poznate slabosti, najčešće zastarele dodatke (plugin-ove) i stare verzije WordPress-a.</p>\n<p>AI ubrzava deo tog posla. Pomaže da se brže razume objavljena greška u nekom dodatku i da se brže napravi alat koji je koristi. Vreme od objave greške do prvih napada zato može biti kraće nego ranije.</p>\n<p>Za Vas to znači jedno: sajt koji se ne ažurira redovno ostaje otvoren duže nego što mislite. Posledice vidimo stalno. U našem pregledu 80 sajtova firmi iz Srbije i regiona, kazino i slot spam našli smo na 35 sajtova.</p>\n<p class=\"b3-note\"><strong>Napadač ne mora da zna ko ste.</strong> Automatski programi ne gledaju veličinu firme. Gledaju samo da li sajt ima slabost koju znaju da iskoriste.</p>\n<p>Hakovan sajt retko izgleda hakovano. Napadač ostavlja početnu stranu na miru, a ubacuje stranice koje vidi Google. Kako to da proverite sami, opisali smo u članku <a href=\"../hakovan-sajt-provera/\">Kako da proverite da li je Vaš sajt hakovan</a>.</p>\n<h2 id=\"male-firme\">Zašto su male firme na meti</h2>\n<p>Velike firme imaju IT službu, pravila za uplate i obuku zaposlenih. Male firme to često nemaju. Jedna osoba odobrava i plaća, a sajt je napravljen pre nekoliko godina i niko ga ne održava.</p>\n<p>AI je smanjio cenu napada. Kada je napad jeftin, isplati se i kada donese mali iznos. Zato napadači sada ciljaju i firme koje ranije nisu bile vredne truda.</p>\n<p>Postoji i treći razlog. Mala firma često koristi isti nalog i istu lozinku na više mesta. Kada napadač dobije jednu lozinku, otvori mu se i mejl, i sajt, i društvene mreže.</p>\n<p>Male firme imaju i jednu prednost. Pravila mogu da se uvedu za jedan dan, bez sastanaka i odobrenja.</p>\n<h2 id=\"mere-zastite\">Pet mera koje danas pomažu</h2>\n<p>Nijedna od ovih mera ne traži skupe programe. Traže dogovor i disciplinu.</p>\n<ol>\n<li><strong>Pravilo povratnog poziva za uplate.</strong> Svaki zahtev za uplatu ili promenu računa dobavljača proverava se pozivom na broj koji već imate, ne na broj iz poruke.</li>\n<li><strong>Šifra za proveru u firmi.</strong> Dogovorite reč ili pitanje koje zna samo uprava i računovodstvo. Ko traži hitnu uplatu, mora da je zna.</li>\n<li><strong>Prijava u dva koraka.</strong> Uključite je za mejl, hosting i WordPress. Ukradena lozinka tada sama nije dovoljna. Više u članku <a href=\"../prijava-u-dva-koraka/\">Prijava u dva koraka</a>.</li>\n<li><strong>Redovna ažuriranja.</strong> WordPress, dodaci i tema ažuriraju se redovno, a nekorišćeni dodaci brišu se.</li>\n<li><strong>Kratak razgovor sa zaposlenima.</strong> Recite im da mejl bez grešaka i poznat glas više nisu dokaz. Pitanje „mogu li da proverim” nikad nije nepristojno.</li>\n</ol>\n<p>Počnite od sajta, jer je on javno izložen svakog dana. Ako ne znate kada je poslednji put ažuriran i ko ima pristup, to je prvi zadatak.</p>",
+    "box_title": "Ne znate da li je Vaš sajt ažuran?",
+    "box_text": "Pošaljite nam adresu sajta. Besplatno proveravamo da li ima znakova hakovanja i zastarelih dodataka i javljamo Vam šta smo našli.",
+    "related": "lazni-glas-ai-prevara"
+  },
+  {
+    "slug": "lazni-glas-ai-prevara",
+    "kicker": "Veštačka inteligencija",
+    "title": "Lažni pozivi i glasovi napravljeni veštačkom inteligencijom: kako da zaštitite firmu",
+    "h1": "Lažni pozivi i <em>glasovi napravljeni veštačkom inteligencijom</em>: kako da zaštitite firmu",
+    "seo_title": "Lažni glas i AI prevara: kako da zaštitite firmu | Studio One",
+    "desc": "Lažni glas napravljen veštačkom inteligencijom može da zvuči kao Vaš direktor. Kako AI prevara izgleda i koja pravila štite novac Vaše firme.",
+    "card": "Poziv „od direktora” koji traži hitnu uplatu možda nije od direktora. Pravilo povratnog poziva i šifra za proveru štite firmu bolje od svakog programa.",
+    "read": "5 min čitanja",
+    "toc": [
+      [
+        "kako-izgleda",
+        "Kako izgleda prevara lažnim glasom"
+      ],
+      [
+        "zasto-uspeva",
+        "Zašto ova prevara uspeva"
+      ],
+      [
+        "povratni-poziv",
+        "Pravilo povratnog poziva"
+      ],
+      [
+        "sifra-za-proveru",
+        "Šifra za proveru u firmi"
+      ],
+      [
+        "pravila-za-uplate",
+        "Pravila za uplate i promene računa"
+      ],
+      [
+        "ako-se-desi",
+        "Šta ako je uplata već otišla"
+      ]
+    ],
+    "body": "<p class=\"b3-lead\">Lažni glas napravljen veštačkom inteligencijom može da zvuči kao Vaš direktor, partner ili dobavljač. Uho to često ne može da razlikuje. Zato glas više nije dokaz da razgovarate sa pravom osobom.</p>\n<p>Ova prevara ne napada računare, nego ljude i navike. Cilj je skoro uvek isti: hitna uplata, promena broja računa ili podaci za prijavu.</p>\n<p>Dobra vest je da odbrana ne košta ništa. Treba Vam nekoliko jasnih pravila i dosledno poštovanje.</p>\n{toc}\n<h2 id=\"kako-izgleda\">Kako izgleda prevara lažnim glasom</h2>\n<p>Alati za kloniranje glasa uče kako neko govori iz snimka. Snimak se može naći na sajtu firme, na društvenim mrežama, u intervjuu ili u glasovnoj poruci. Što je osoba javnija, to je snimak lakše naći.</p>\n<p>Poziv obično dolazi u nezgodnom trenutku. Direktor je „na sastanku” ili „na putu”, veza je loša, a stvar je hitna. Traži se uplata novom dobavljaču, avans ili promena računa na koji se plaća.</p>\n<p>Ponekad poziv dolazi posle mejla. Prvo stigne uverljiva poruka, pa poziv koji je „potvrđuje”. Tako jedan lažni kanal potvrđuje drugi.</p>\n<p>Prevara ne mora da bude samo telefonom. Isto se može desiti i u video pozivu, gde se lažira i lice, ili u glasovnoj poruci u aplikaciji za dopisivanje. Što je kanal brži i neformalniji, to je provera ređa.</p>\n<p>Na meti nisu samo direktori. Napadač može da se predstavi kao dobavljač, knjigovođa, banka ili kolega iz druge kancelarije. Svako čiji glas zaposleni prepoznaje može da bude lažiran.</p>\n<h2 id=\"zasto-uspeva\">Zašto ova prevara uspeva</h2>\n<p>Ljudi veruju poznatom glasu. To je prirodno i godinama je bilo sigurno. Prevara koristi upravo to poverenje.</p>\n<p>Drugi razlog je pritisak. Hitnost, tajnost i autoritet zajedno teraju čoveka da preskoči proveru. Zaposleni ne želi da ispadne da ne veruje šefu.</p>\n<p>Treći razlog je što male firme često nemaju pisana pravila za uplate. Jedna osoba i odlučuje i plaća. Ako ta osoba poveruje pozivu, nema drugog koraka koji bi zaustavio novac.</p>\n<p class=\"b3-note\"><strong>Hitnost i tajnost su znak za proveru.</strong> Kada neko traži da se uplata uradi odmah i da niko drugi ne zna, to je trenutak da usporite, ne da ubrzate.</p>\n<h2 id=\"povratni-poziv\">Pravilo povratnog poziva</h2>\n<p>Ovo je najvažnija mera u celom članku. Svaki zahtev za uplatu, promenu računa ili slanje poverljivih podataka proverava se povratnim pozivom.</p>\n<ul>\n<li>Prekinite razgovor ljubazno, bez rasprave.</li>\n<li>Pozovite osobu na broj koji već imate u imeniku ili u ugovoru.</li>\n<li>Nikad ne zovite broj koji je stigao u poruci, mejlu ili tokom samog poziva.</li>\n<li>Ako ne možete da dobijete osobu, uplata čeka.</li>\n</ul>\n<p>Pravilo mora da važi za sve, uključujući direktora. Ako direktor jednom kaže „ma nema veze, uplati”, pravilo više ne postoji. Zato ga uprava treba prva da poštuje.</p>\n<p>Povratni poziv traje dva minuta. Lažna uplata se često ne može vratiti. Ta razlika je dovoljan razlog da pravilo bude obavezno, a ne preporuka.</p>\n<h2 id=\"sifra-za-proveru\">Šifra za proveru u firmi</h2>\n<p>Dogovorite reč ili kratko pitanje koje zna samo uži krug ljudi: uprava i računovodstvo. Ko telefonom traži hitnu uplatu, mora da zna šifru.</p>\n<p>Šifra se ne piše u mejl, ne čuva se u zajedničkoj grupi za poruke i ne stavlja se na papir pored telefona. Menjajte je kad neko od tih ljudi napusti firmu.</p>\n<p>Šifra je dopuna, ne zamena za povratni poziv. Ako je neko zna, a poziv je i dalje čudan, svejedno pozovite nazad.</p>\n<p>Pitanje za proveru može da bude i lično, ali ne sme da se nađe na internetu. Ime ljubimca ili mesto odmora često se vidi na društvenim mrežama, pa nije dobar izbor.</p>\n<h2 id=\"pravila-za-uplate\">Pravila za uplate i promene računa</h2>\n<p>Nekoliko pravila koja možete da uvedete odmah:</p>\n<ol>\n<li><strong>Dve osobe za veće uplate.</strong> Jedna priprema, druga odobrava. Iznos iznad kog važi pravilo odredite sami.</li>\n<li><strong>Promena računa dobavljača samo uz proveru.</strong> Novi broj računa proverava se pozivom na stari, poznat broj dobavljača.</li>\n<li><strong>Bez izuzetaka zbog hitnosti.</strong> Pravi partner razume kad uplata kasni sat vremena zbog provere.</li>\n<li><strong>Zaštićen mejl.</strong> Mnoge prevare kreću iz hakovanog mejl naloga. Uključite <a href=\"../prijava-u-dva-koraka/\">prijavu u dva koraka</a> za sve poslovne mejlove.</li>\n</ol>\n<p>Zapišite ova pravila na jednu stranu i pošaljite svima koji rade sa novcem. Pravilo koje nije zapisano brzo se zaboravi.</p>\n<h2 id=\"ako-se-desi\">Šta ako je uplata već otišla</h2>\n<p>Brzina je presudna. Odmah pozovite svoju banku i tražite da pokušaju da zaustave ili povrate uplatu. Što ranije javite, to su veće šanse.</p>\n<p>Zatim prijavite slučaj policiji i sačuvajte sve: broj sa kog je stigao poziv, vreme, mejlove i podatke o uplati. Ne brišite ništa, čak i ako Vam je neprijatno.</p>\n<p>Proverite i da li je neki mejl nalog u firmi hakovan, jer prevara često počinje odatle. Znake i prve korake opisali smo u članku <a href=\"../hakovan-poslovni-mejl/\">Hakovan poslovni mejl</a>. Posle toga sednite sa zaposlenima i dogovorite pravila iz ovog članka, da se isto ne ponovi.</p>",
+    "box_title": "Niste sigurni da su Vaši nalozi zaštićeni?",
+    "box_text": "Pošaljite nam adresu sajta. Besplatno proveravamo da li ima znakova hakovanja i savetujemo koje naloge prvo treba zaštititi.",
+    "related": "phishing-mejlovi-ai"
+  },
+  {
+    "slug": "phishing-mejlovi-ai",
+    "kicker": "Veštačka inteligencija",
+    "title": "Lažni mejlovi napisani veštačkom inteligencijom: kako da ih prepoznate",
+    "h1": "Lažni mejlovi napisani <em>veštačkom inteligencijom</em>: kako da ih prepoznate",
+    "seo_title": "Phishing mejlovi i AI: kako da ih prepoznate | Studio One",
+    "desc": "Phishing mejlovi napisani veštačkom inteligencijom nemaju greške u jeziku. Kako da ih prepoznate po pošiljaocu, linkovima, prilozima i hitnosti.",
+    "card": "Lažni mejl danas je napisan na dobrom srpskom i pominje prava imena. Ovo su znaci koji i dalje rade i navike koje štite Vašu firmu.",
+    "read": "5 min čitanja",
+    "toc": [
+      [
+        "stari-znaci",
+        "Stari znaci više ne rade"
+      ],
+      [
+        "adresa-posiljaoca",
+        "Proverite adresu pošiljaoca"
+      ],
+      [
+        "linkovi",
+        "Linkovi i stranice za prijavu"
+      ],
+      [
+        "prilozi",
+        "Prilozi koji traže dozvolu"
+      ],
+      [
+        "hitnost",
+        "Hitnost, tajnost i novac"
+      ],
+      [
+        "sta-uraditi",
+        "Šta da uradite sa sumnjivim mejlom"
+      ]
+    ],
+    "body": "<p class=\"b3-lead\">Phishing mejlovi napisani veštačkom inteligencijom nemaju pravopisne greške, čudan ton ni loš prevod. Izgledaju kao poruke koje svakog dana dobijate od kolega i dobavljača. Zato ih ne prepoznajete po jeziku, nego po onome što traže.</p>\n<p>Phishing je lažni mejl koji Vas navodi da kliknete na link, otvorite prilog, upišete lozinku ili uplatite novac. Veštačka inteligencija (AI) napadačima omogućava da takve poruke pišu brzo, tečno i lično.</p>\n<p>Ispod su znaci koji i dalje rade, bez obzira na to ko je ili šta je napisao tekst.</p>\n{toc}\n<h2 id=\"stari-znaci\">Stari znaci više ne rade</h2>\n<p>Godinama je savet bio jednostavan: ako je mejl pun grešaka, prevara je. Taj savet danas može da škodi. Daje lažan osećaj sigurnosti kada je mejl napisan lepo.</p>\n<p>AI alati pišu na dobrom srpskom i mogu da oponašaju stil određene osobe. Napadač može da ubaci pravo ime Vašeg kolege, naziv projekta ili dobavljača. Te podatke često nađe javno, na Vašem sajtu ili na društvenim mrežama.</p>\n<p>Zato pravilo glasi: lep jezik ne dokazuje ništa. Proveravate pošiljaoca, link, prilog i zahtev.</p>\n<p>AI omogućava i još nešto: napadač više ne šalje istu poruku svima. Svaki primalac može da dobije drugačiji tekst. Zato filteri za neželjenu poštu teže hvataju takve mejlove, a više njih stigne do Vašeg sandučeta.</p>\n<p>Lažni mejl može da dođe i kao odgovor u postojećem razgovoru. To se dešava kada je napadač već ušao u nečiji nalog i čita prepisku. Tada je poruka još uverljivija, jer nastavlja temu o kojoj ste zaista pričali.</p>\n<h2 id=\"adresa-posiljaoca\">Proverite adresu pošiljaoca</h2>\n<p>Ime koje vidite u sandučetu može da se upiše bilo kako. Bitna je adresa iza imena. Kliknite na ime ili pređite mišem preko njega da vidite celu adresu.</p>\n<ul>\n<li>Domen je sličan, ali nije isti, na primer slovo više, crtica ili druga završnica.</li>\n<li>Poznata osoba piše sa javnog naloga, a ne sa poslovnog.</li>\n<li>Odgovor ide na drugu adresu od one sa koje je mejl stigao.</li>\n</ul>\n<p>Ako je poruka stigla sa prave adrese kolege, a i dalje deluje čudno, moguće je da mu je nalog hakovan. To je razlog više za proveru telefonom. Znake hakovanog naloga opisali smo u članku <a href=\"../hakovan-poslovni-mejl/\">Hakovan poslovni mejl</a>.</p>\n<h2 id=\"linkovi\">Linkovi i stranice za prijavu</h2>\n<p>Najčešći cilj je Vaša lozinka. Mejl kaže da je sanduče puno, da je stigao dokument ili da nalog ističe. Link vodi na stranicu koja izgleda kao prava prijava.</p>\n<p>Pre klika pređite mišem preko linka i pogledajte pravu adresu. Na telefonu dugo pritisnite link. Ako adresa ne pripada servisu koji mejl pominje, ne otvarajte je.</p>\n<p>Još sigurnije je da uopšte ne klikćete. Otvorite servis sami, kucanjem adrese ili iz sačuvanih stranica, i tamo proverite da li Vas zaista nešto čeka. Katanac u pregledaču tu ne pomaže, jer ga imaju i lažne stranice, o čemu pišemo u članku <a href=\"../https-katanac/\">HTTPS i katanac u pregledaču</a>.</p>\n<p class=\"b3-note\"><strong>Prijava u dva koraka je mreža za slučaj greške.</strong> Ako neko ipak upiše lozinku na lažnoj stranici, drugi korak često sprečava ulaz u nalog. Uključite je za sve poslovne mejlove.</p>\n<h2 id=\"prilozi\">Prilozi koji traže dozvolu</h2>\n<p>Prilog može da bude faktura, ponuda ili „skenirani dokument”. Opasan je kad posle otvaranja traži nešto dodatno.</p>\n<ul>\n<li>Dokument traži da kliknete na „omogući sadržaj” ili „omogući makroe”.</li>\n<li>Prilog je arhiva sa lozinkom koja je napisana u istom mejlu.</li>\n<li>Umesto dokumenta, prilog Vas šalje na stranicu za prijavu.</li>\n</ul>\n<p>Pravi dokumenti od pravih partnera retko traže bilo šta od toga. Ako niste očekivali prilog, pitajte pošiljaoca drugim putem pre otvaranja.</p>\n<p>Posebno budite oprezni sa porukama koje stižu u vreme kada se mnogo plaća, na primer krajem meseca. Napadači znaju da je tada računovodstvo pod pritiskom i da proverava manje.</p>\n<h2 id=\"hitnost\">Hitnost, tajnost i novac</h2>\n<p>Najskuplji lažni mejlovi nemaju ni link ni prilog. Samo traže da se nešto uplati ili da se promeni broj računa dobavljača.</p>\n<p>Prepoznaju se po pritisku. Rok je danas, osoba je nedostupna telefonom, a stvar je poverljiva. AI pomaže napadaču da taj pritisak zvuči prirodno i ljubazno.</p>\n<p>Odbrana je pravilo, ne osećaj. Svaki zahtev za uplatu ili promenu računa proverava se pozivom na broj koji već imate. Ako zahtev prati i telefonski poziv, pročitajte članak <a href=\"../lazni-glas-ai-prevara/\">Lažni pozivi i glasovi napravljeni veštačkom inteligencijom</a>.</p>\n<h2 id=\"sta-uraditi\">Šta da uradite sa sumnjivim mejlom</h2>\n<ol>\n<li>Ne odgovarajte na mejl i ne klikćite na linkove.</li>\n<li>Proverite zahtev drugim putem: telefonom ili lično.</li>\n<li>Javite osobi koja kod Vas brine o mejlu i računarima, da upozori i ostale.</li>\n<li>Ako ste već upisali lozinku, odmah je promenite i proverite da li je prijava u dva koraka uključena.</li>\n<li>Ako je novac već otišao, odmah zovite banku.</li>\n</ol>\n<p>Dogovorite u firmi da je provera uvek dozvoljena. Zaposleni koji pita „da li si ti ovo poslao” čuva novac firme. Takvo pitanje treba pohvaliti, ne kritikovati.</p>",
+    "box_title": "Mejl stiže sa Vašeg domena, a niste ga poslali?",
+    "box_text": "Pošaljite nam adresu sajta. Besplatno proveravamo da li sajt ili domen pokazuju znake hakovanja i javljamo Vam šta smo našli.",
+    "related": "hakovan-poslovni-mejl"
+  },
+  {
+    "slug": "programeri-vestacka-inteligencija",
+    "kicker": "Veštačka inteligencija",
+    "title": "Kako programeri koriste veštačku inteligenciju za brži i bezbedniji sajt",
+    "h1": "Kako programeri koriste <em>veštačku inteligenciju</em> za brži i bezbedniji sajt",
+    "seo_title": "Programeri i veštačka inteligencija: brži sajt | Studio One",
+    "desc": "Kako programeri koriste veštačku inteligenciju za pisanje, pregled i testiranje koda, gde čovek i dalje odlučuje i šta da pitate pre izrade sajta.",
+    "card": "AI pomaže programerima da brže pišu, pregledaju i testiraju kod. Ali za bezbednost i dalje odgovara čovek. Šta to znači kada birate ko pravi Vaš sajt.",
+    "read": "5 min čitanja",
+    "toc": [
+      [
+        "pisanje-koda",
+        "Brže pisanje koda"
+      ],
+      [
+        "pregled-koda",
+        "Pregled koda pre objave"
+      ],
+      [
+        "testiranje",
+        "Testiranje i održavanje"
+      ],
+      [
+        "gde-covek",
+        "Gde čovek i dalje odlučuje"
+      ],
+      [
+        "pitanja",
+        "Šta da pitate pre nego što izaberete izvođača"
+      ]
+    ],
+    "body": "<p class=\"b3-lead\">Programeri koriste veštačku inteligenciju da brže pišu kod, temeljnije ga pregledaju i češće testiraju. Dobro korišćena, ona može da donese brži i bezbedniji sajt. Ali odgovornost za taj sajt i dalje ima čovek koji ga je napravio.</p>\n<p>O veštačkoj inteligenciji (AI) se često piše kao o alatu napadača. To je samo pola priče. Isti alati pomažu i onima koji sajtove prave i čuvaju.</p>\n<p>Za Vas kao vlasnika firme pitanje nije da li Vaš programer koristi AI. Pitanje je kako ga koristi i ko proverava rezultat.</p>\n{toc}\n<h2 id=\"pisanje-koda\">Brže pisanje koda</h2>\n<p>Veliki deo izrade sajta je posao koji se ponavlja: forme, šabloni stranica, podešavanja i povezivanje sa drugim servisima. AI alati taj deo mogu da napišu brzo, na osnovu jasnog opisa.</p>\n<p>Programer tako manje vremena troši na rutinu, a više na ono što je bitno za Vašu firmu. To je struktura sajta, brzina učitavanja, tekstovi i put kupca do kontakta.</p>\n<p>Brže ne znači bez provere. Kod koji napiše AI može da radi, a da ima slabost koju ne vidite na prvi pogled. Zato se svaki deo pregleda pre nego što ode na sajt.</p>\n<p>Dobar programer koristi AI kao pomoćnika koji piše prvi nacrt. Zatim taj nacrt čita, menja i prilagođava Vašem sajtu. Ako se taj korak preskoči, brzina postaje rizik.</p>\n<h2 id=\"pregled-koda\">Pregled koda pre objave</h2>\n<p>Pregled koda znači da neko pročita kod pre objave i potraži greške. Ranije se to u malim timovima često preskakalo, jer nije bilo vremena.</p>\n<p>AI alati mogu da pročitaju kod i ukažu na sumnjiva mesta. Na primer forme koje ne proveravaju šta korisnik upisuje, lozinke ostavljene u kodu ili zastarele biblioteke (gotove delove koda koje programer koristi).</p>\n<p>Takav pregled je dodatni par očiju, ne zamena za stručnjaka. AI ponekad prijavi problem koji ne postoji, a ponekad propusti pravi. Programer odlučuje šta je stvarno greška i kako da se ispravi.</p>\n<p class=\"b3-note\"><strong>Najveći rizik nije AI, nego nepregledan kod.</strong> Kod koji niko nije pročitao opasan je bez obzira na to da li ga je napisao čovek ili alat.</p>\n<p>AI pomaže i kod starih sajtova. Može brže da objasni kod koji je pisao neko drugi, pre više godina, bez dokumentacije. Programer tako brže razume šta sajt radi i gde su slabe tačke.</p>\n<h2 id=\"testiranje\">Testiranje i održavanje</h2>\n<p>Testovi su mali programi koji proveravaju da li sajt radi kako treba. Da li forma šalje poruku, da li se korpa ispravno računa, da li se stranica otvara na telefonu.</p>\n<p>Pisanje testova je dosadno i zato se često preskače. AI tu mnogo pomaže, jer testove piše brzo. Kada postoje testovi, svako ažuriranje je sigurnije, jer se odmah vidi ako je nešto prestalo da radi.</p>\n<p>To je bitno za bezbednost. Najčešći razlog zašto se sajtovi ne ažuriraju je strah da će se nešto pokvariti. Sajt sa testovima može redovno da se ažurira, a <a href=\"../wordpress-dodaci-bezbednost/\">stari dodaci (plugin-ovi)</a> su jedna od najvećih rupa na WordPress sajtu.</p>\n<p>Testovi ne zamenjuju čoveka koji klikne kroz sajt posle izmene. Ali hvataju greške koje bi čovek propustio, jer proveravaju iste stvari svaki put, bez umora.</p>\n<h2 id=\"gde-covek\">Gde čovek i dalje odlučuje</h2>\n<p>AI ne zna Vaš posao, Vaše kupce ni Vaše obaveze. Ne zna ko sve treba da ima pristup sajtu, gde se čuvaju podaci kupaca ni šta se dešava ako sajt padne u petak uveče.</p>\n<p>Odluke o bezbednosti donosi čovek:</p>\n<ul>\n<li>koji dodaci se koriste, a koji ne;</li>\n<li>ko ima administratorski pristup i sa kojim pravima;</li>\n<li>kako se pravi i proverava backup (rezervna kopija sajta);</li>\n<li>da li je prijava u dva koraka uključena za sve naloge;</li>\n<li>šta se radi kada nešto krene loše.</li>\n</ul>\n<p>Postoji i pitanje podataka. Ako programer u AI alat kopira lozinke, podatke kupaca ili poverljive delove koda, ti podaci mogu da završe tamo gde ne treba. Dobar programer zna šta sme da pošalje alatu, a šta ne.</p>\n<p>Programer koji kaže „to je napisao AI” kada nešto ne radi, ne preuzima odgovornost. Dobar programer koristi alat, ali za rezultat odgovara sam.</p>\n<h2 id=\"pitanja\">Šta da pitate pre nego što izaberete izvođača</h2>\n<p>Ne morate da razumete kod da biste procenili kako neko radi. Postavite nekoliko jednostavnih pitanja i slušajte da li su odgovori jasni.</p>\n<ol>\n<li><strong>Da li koristite AI alate i kako?</strong> Iskren odgovor je dobar znak. Važno je da neko pregleda sve što alat napiše.</li>\n<li><strong>Ko proverava kod pre objave?</strong> Tražite konkretan odgovor, ne „sve je testirano”.</li>\n<li><strong>Kako se sajt ažurira posle predaje?</strong> Sajt bez održavanja brzo zastareva, bez obzira na to kako je napravljen.</li>\n<li><strong>Na čije ime su domen, hosting i nalozi?</strong> Treba da budu na Vašu firmu, o čemu pišemo u članku <a href=\"../domen-na-ime-firme/\">Domen i hosting na ime firme</a>.</li>\n<li><strong>Šta se dešava ako sajt bude hakovan?</strong> Izvođač treba da ima plan, a ne da tek tada počne da razmišlja.</li>\n</ol>\n<p>Brzina koju donosi AI je korisna samo ako ide uz proveru i odgovornost. Birajte nekoga ko Vam jasno kaže šta alat radi, a šta radi on lično.</p>",
+    "box_title": "Već imate sajt, a ne znate u kakvom je stanju?",
+    "box_text": "Pošaljite nam adresu sajta. Besplatno proveravamo da li ima znakova hakovanja i zastarelih delova i javljamo Vam šta smo našli.",
+    "related": "hakeri-vestacka-inteligencija"
+  },
+  {
+    "slug": "google-search-console-vodic",
+    "kicker": "Google i SEO",
+    "title": "Google Search Console za vlasnike firmi: 3 izveštaja koje treba da gledate",
+    "h1": "<em>Google Search Console</em> za vlasnike firmi: 3 izveštaja koje treba da gledate",
+    "seo_title": "Google Search Console: 3 izveštaja za vlasnike | Studio One",
+    "desc": "Google Search Console je besplatan alat koji pokazuje kako Google vidi Vaš sajt. Tri izveštaja koje vlasnik firme treba da gleda jednom mesečno.",
+    "card": "Učinak, Stranice i Bezbednost i ručne radnje. Tri izveštaja u Google Search Console koja otkrivaju pad posete, spam stranice i hakovanje na vreme.",
+    "read": "5 min čitanja",
+    "toc": [
+      [
+        "sta-je",
+        "Šta je Google Search Console"
+      ],
+      [
+        "pristup",
+        "Kako da dobijete pristup"
+      ],
+      [
+        "ucinak",
+        "Izveštaj 1: Učinak"
+      ],
+      [
+        "stranice",
+        "Izveštaj 2: Stranice"
+      ],
+      [
+        "bezbednost",
+        "Izveštaj 3: Bezbednost i ručne radnje"
+      ],
+      [
+        "koliko-cesto",
+        "Koliko često i šta dalje"
+      ]
+    ],
+    "body": "<p class=\"b3-lead\">Google Search Console je besplatan Google alat koji pokazuje kako Google vidi Vaš sajt. Tu se prvo vidi pad posete, spam stranice i hakovanje, često pre nego što primetite bilo šta drugo. Vlasniku firme dovoljna su tri izveštaja, jednom mesečno.</p>\n<p>Većina vlasnika nikad nije otvorila Search Console. Pristup je ostao kod firme koja je pravila sajt, ili nalog uopšte ne postoji. To znači da Google šalje upozorenja, a niko ih ne čita.</p>\n<p>Ovaj vodič nije za stručnjake za SEO (optimizaciju sajta za pretragu). Napisan je za Vas koji želite da znate da li je sajt zdrav.</p>\n{toc}\n<h2 id=\"sta-je\">Šta je Google Search Console</h2>\n<p>Search Console je izveštaj koji Google vodi o Vašem sajtu. Pokazuje po kojim pretragama Vas ljudi nalaze, koje stranice Google ima u svojoj bazi i da li je našao neki problem.</p>\n<p>Alat ne menja sajt i ne utiče na pozicije u pretrazi. Samo prikazuje podatke i šalje upozorenja. Zato je bezbedno da ga otvara i neko ko nije tehničar.</p>\n<p>Search Console nije isto što i Google Analytics. Analytics pokazuje šta ljudi rade na sajtu, a Search Console šta se dešava pre nego što dođu, u samoj pretrazi.</p>\n<h2 id=\"pristup\">Kako da dobijete pristup</h2>\n<p>Prijavite se Google nalogom na <code>search.google.com/search-console</code>. Ako sajt već postoji kao svojina (property), tražite od onoga ko ga je podesio da Vas doda kao vlasnika.</p>\n<p>Ako svojina ne postoji, dodajte novu. Najbolje je izabrati tip „Domen”, jer pokriva sve verzije sajta, sa i bez www. Google će tražiti da potvrdite vlasništvo upisom jednog zapisa u DNS (podešavanja domena kod registra).</p>\n<p class=\"b3-note\"><strong>Nalog treba da bude na firmu.</strong> Kao i domen i hosting, Search Console mora da bude pod kontrolom firme, a ne samo spoljnog saradnika. Više o tome u članku <a href=\"../domen-na-ime-firme/\">Domen i hosting na ime firme</a>.</p>\n<p>Kada dobijete pristup, proverite i spisak korisnika u podešavanjima. Ako tu vidite ljude ili firme sa kojima više ne radite, uklonite ih. Isto važi za sve druge naloge, o čemu pišemo u članku <a href=\"../ko-ima-pristup-sajtu/\">Ko sve ima pristup Vašem sajtu</a>.</p>\n<p>Podaci se ne pojavljuju odmah. Ako ste tek dodali sajt, sačekajte nekoliko dana da se izveštaji popune.</p>\n<h2 id=\"ucinak\">Izveštaj 1: Učinak</h2>\n<p>Otvorite <strong>Učinak</strong> i izaberite period od poslednja tri meseca. Videćete četiri broja: klikove, prikazivanja, prosečan CTR (udeo ljudi koji su kliknuli) i prosečnu poziciju.</p>\n<p>Gledajte dve stvari. Prva je oblik krive: nagli pad klikova bez Vaše izmene na sajtu znak je da nešto nije u redu. Druga je spisak upita, odnosno pretraga po kojima Vas ljudi nalaze.</p>\n<p>Ako među upitima vidite reči koje nemaju veze sa Vašim poslom, na primer „casino”, „slot” ili lekove, to je ozbiljan znak. Google prikazuje Vaš sajt za te pretrage jer na njemu postoje stranice o tome.</p>\n<p>Pogledajte i karticu <strong>Stranice</strong> unutar istog izveštaja. Pokazuje koje stranice Vašeg sajta dobijaju najviše klikova. Ako se na vrhu nađe adresa koju ne prepoznajete, otvorite je i proverite šta na njoj piše.</p>\n<h2 id=\"stranice\">Izveštaj 2: Stranice</h2>\n<p>Izveštaj <strong>Stranice</strong> pokazuje koliko stranica Vašeg sajta Google ima u svojoj bazi (indeksu). Taj broj treba da bude blizu broja stranica koje ste stvarno napravili.</p>\n<p>Ako sajt ima 30 stranica, a Google prijavljuje hiljade, neko dodaje stranice umesto Vas. U našem pregledu sajtova firmi iz Srbije i regiona našli smo sajt sa više od 37.000 spam stranica u mapi sajta. Vlasnik o tome nije znao ništa.</p>\n<p>Kliknite na primere stranica i pogledajte adrese. Strani jezik, nasumična slova u adresi ili teme koje nemaju veze sa firmom znače da je sajt kompromitovan. Kako izgleda takav sadržaj, objasnili smo u članku <a href=\"../japanski-spam-na-sajtu/\">Japanski i indonežanski spam na sajtu</a>.</p>\n<h2 id=\"bezbednost\">Izveštaj 3: Bezbednost i ručne radnje</h2>\n<p>Ovo je najkraći izveštaj i najvažniji. U meniju otvorite <strong>Bezbednost i ručne radnje</strong>. Tu su dva dela: <strong>Bezbednosni problemi</strong> i <strong>Ručne radnje</strong>.</p>\n<p>Bezbednosni problemi znače da je Google našao hakovan sadržaj, zlonamerni kod ili stranice koje kradu podatke. Ručna radnja znači da je zaposleni u Google-u pregledao sajt i kaznio ga, na primer zbog spama.</p>\n<p>Poruka „Nisu otkriveni problemi” je ono što želite da vidite. Ako piše bilo šta drugo, ne čekajte. U pretrazi se tada često pojavi i upozorenje, o kom pišemo u članku <a href=\"../this-site-may-be-hacked/\">„This site may be hacked” u Google-u</a>.</p>\n<p>Ako je sajt očišćen, Google ne skida oznaku sam. U istom izveštaju postoji dugme za zahtev za proveru, kojim javljate da je problem rešen. Zahtev ima smisla tek kad je sajt zaista čist i ulaz zatvoren.</p>\n<h2 id=\"koliko-cesto\">Koliko često i šta dalje</h2>\n<p>Jednom mesečno je dovoljno, a treba Vam oko deset minuta. Upišite podsetnik u kalendar i prođite tri izveštaja istim redom.</p>\n<ul>\n<li>Učinak: da li je bilo naglog pada i da li su upiti povezani sa Vašim poslom.</li>\n<li>Stranice: da li broj stranica u indeksu odgovara stvarnom broju.</li>\n<li>Bezbednost i ručne radnje: da li piše da nema problema.</li>\n</ul>\n<p>Proverite i da li stižu mejlovi iz Search Console na adresu koju zaista čitate. Ako nešto od navedenog ne izgleda dobro, ne brišite stranice ručno, jer se bez zatvaranja ulaza vraćaju.</p>",
+    "box_title": "Search Console pokazuje čudne stranice?",
+    "box_text": "Pošaljite nam adresu sajta. Besplatno proveravamo da li ima spam stranica i znakova hakovanja i javljamo Vam šta smo našli.",
+    "related": "hakovan-sajt-provera"
+  }
+]

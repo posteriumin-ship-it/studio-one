@@ -1,0 +1,194 @@
+[
+  {
+    "slug": "wordpress-dodaci-bezbednost",
+    "kicker": "Zaštita sajta",
+    "title": "Stari dodaci (plugin-ovi): najveća rupa na WordPress sajtu",
+    "h1": "Stari dodaci (plugin-ovi): najveća rupa na <em>WordPress sajtu</em>",
+    "seo_title": "Stari WordPress dodaci: najveća rupa na sajtu | Studio One",
+    "desc": "Stari WordPress dodaci (plugin-ovi) su najčešći ulaz za napadače. Kako da proverite koje dodatke imate, šta da obrišete i kako da ih održavate bez rizika.",
+    "card": "Zastareli dodaci (plugin-ovi) su najčešća vrata kroz koja napadači ulaze u WordPress sajt. Kako da napravite spisak, obrišete višak i ostatak držite ažurnim.",
+    "read": "6 min čitanja",
+    "toc": [
+      [
+        "zasto-dodaci",
+        "Zašto su dodaci najslabija tačka"
+      ],
+      [
+        "spisak-dodataka",
+        "Napravite spisak svih dodataka"
+      ],
+      [
+        "napusteni-dodaci",
+        "Kako da prepoznate napušten dodatak"
+      ],
+      [
+        "piratski-dodaci",
+        "Piratske verzije plaćenih dodataka"
+      ],
+      [
+        "azuriranje",
+        "Kako da ažurirate bez straha"
+      ],
+      [
+        "sta-sada",
+        "Šta da uradite ove nedelje"
+      ]
+    ],
+    "body": "<p class=\"b3-lead\">Stari dodaci (plugin-ovi) su najčešći razlog zbog kog napadači uđu u WordPress sajt. Ne lozinka, ne hosting, nego mali dodatak koji niko nije ažurirao godinama. Što ih imate više, to je više vrata koja neko mora da čuva.</p>\n<p>Dodatak je mali program koji sajtu dodaje funkciju: kontakt formu, galeriju, prodavnicu, kolačiće. Napisali su ga drugi ljudi, a ne Vaš programer. Kad u njemu pronađu grešku, ispravku dobijate samo ako ga ažurirate.</p>\n<p>Problem je što se greške u popularnim dodacima javno objavljuju. Napadači onda automatski pretražuju internet i traže sajtove na kojima ta greška još nije zakrpljena.</p>\n{toc}\n<h2 id=\"zasto-dodaci\">Zašto su dodaci najslabija tačka</h2>\n<p>Sam WordPress održava veliki tim i greške se brzo ispravljaju. Dodatke često piše jedan čovek ili mala firma. Neki se održavaju odlično, a neki su napušteni pre nekoliko godina.</p>\n<p>Napadači ne biraju Vaš sajt ručno. Njihovi programi obilaze hiljade sajtova i proveravaju koje dodatke i koje verzije imaju. Ako pronađu ranjivu verziju, napad se dešava bez ikakvog ljudskog učešća.</p>\n<p>Zato mala firma nije zaštićena time što je mala. Napadaču je svejedno da li je sajt pekare ili banke. Bitno mu je samo da su vrata otvorena.</p>\n<p class=\"b3-note\"><strong>Važno:</strong> isključen dodatak i dalje stoji na serveru. Ako ga ne koristite, nemojte ga samo deaktivirati. Obrišite ga.</p>\n\n<h2 id=\"spisak-dodataka\">Napravite spisak svih dodataka</h2>\n<p>Prijavite se u WordPress i otvorite meni Dodaci (Plugins). Tu vidite sve instalirane dodatke, i aktivne i neaktivne. Za svaki zapišite tri stvari:</p>\n<ul>\n<li>čemu služi i da li ga sajt zaista koristi,</li>\n<li>da li postoji novija verzija (WordPress to obično označi),</li>\n<li>kada je poslednji put ažuriran od strane autora.</li>\n</ul>\n<p>Na mnogim sajtovima koje pregledamo polovina dodataka više ništa ne radi. Ostali su od starog dizajna, od probe koja nije uspela ili od programera koji više ne radi sa firmom. Svaki takav dodatak je rizik bez ikakve koristi.</p>\n<p>Ako ne znate čemu dodatak služi, pitajte onoga ko je pravio sajt. Ako niko ne zna, to je već znak da sajt niko ne održava. O tome šta redovno održavanje treba da uključi pisali smo u članku <a href=\"../odrzavanje-wordpress-sajta/\">Šta treba da uključuje održavanje WordPress sajta</a>.</p>\n\n<h2 id=\"napusteni-dodaci\">Kako da prepoznate napušten dodatak</h2>\n<p>Dodatak može da bude ažuran na Vašem sajtu, a da ga autor više ne održava. Tada nove verzije jednostavno ne stižu. Ovo su znaci na koje treba da obratite pažnju:</p>\n<ul>\n<li>autor nije objavio novu verziju duže od godinu dana,</li>\n<li>na stranici dodatka stoji upozorenje da nije testiran sa novijim verzijama WordPress-a,</li>\n<li>dodatak je uklonjen sa zvaničnog spiska WordPress dodataka,</li>\n<li>pitanja korisnika na forumu ostaju bez odgovora.</li>\n</ul>\n<p>Uklonjen dodatak je posebno opasan. Uklanjanje se često dešava baš zbog bezbednosnog problema koji niko ne ispravlja. Takav dodatak treba zameniti drugim koji radi isto, i to što pre.</p>\n\n<h2 id=\"piratski-dodaci\">Piratske verzije plaćenih dodataka</h2>\n<p>Neki dodaci i teme (dizajni sajta) se plaćaju. Na internetu postoje sajtovi koji iste te dodatke nude besplatno. To su piratske, takozvane „nulled” verzije.</p>\n<p>U takvim verzijama često je ubačen skriveni kod. On može da otvori zadnja vrata za napadača, da ubacuje spam linkove ili da kasnije pravi lažne stranice. Uštedeli ste nekoliko desetina evra, a dobili ste sajt koji Vam ne pripada u potpunosti.</p>\n<p>Piratska verzija takođe ne dobija ispravke. Čak i da je čista na početku, posle nekoliko meseci postaje ranjiva. Ako ne znate da li su Vaši plaćeni dodaci kupljeni legalno, tražite od programera račun ili licencu.</p>\n<p>Spam stranice koje nastaju na ovaj način mogu da završe u Google-u pod imenom Vaše firme. U pregledu 80 sajtova firmi iz Srbije i regiona našli smo kazino i slot spam na 35 sajtova. Više o tome u članku <a href=\"../kazino-linkovi-na-sajtu/\">Kazino, slot i pornografija u Google rezultatima Vašeg sajta</a>.</p>\n\n<h2 id=\"azuriranje\">Kako da ažurirate bez straha</h2>\n<p>Mnogi vlasnici ne ažuriraju dodatke jer se boje da će se sajt pokvariti. Taj strah nije bez osnova. Ažuriranje ponekad zaista izazove grešku u izgledu ili u formi.</p>\n<p>Rešenje nije da se ne ažurira, nego da se ažurira sa planom:</p>\n<ol>\n<li>Napravite rezervnu kopiju (backup) celog sajta i baze pre svakog ažuriranja.</li>\n<li>Ažurirajte dodatke jedan po jedan, a ne sve odjednom.</li>\n<li>Posle svakog ažuriranja otvorite početnu stranu, kontakt formu i korpu, ako je imate.</li>\n<li>Ako nešto ne radi, vratite rezervnu kopiju i javite autoru dodatka.</li>\n</ol>\n<p>Kako se pravi i proverava rezervna kopija objasnili smo u članku <a href=\"../backup-sajta/\">Backup sajta: koliko često, gde da ga čuvate i kako da proverite da radi</a>. Bez rezervne kopije svako ažuriranje je kockanje.</p>\n<p>WordPress ima i automatsko ažuriranje dodataka. Ono je dobro za jednostavne sajtove sa malo dodataka. Za prodavnice i složenije sajtove bolje je da ažuriranje radi čovek koji odmah proverava rezultat.</p>\n\n<h2 id=\"sta-sada\">Šta da uradite ove nedelje</h2>\n<p>Ne morate sve da rešite odjednom. Ali ne odlažite početak, jer napadači ne čekaju. Ovo je realan plan za jednu nedelju:</p>\n<ul>\n<li>napravite spisak svih dodataka i označite one koji se ne koriste,</li>\n<li>obrišite neaktivne i nepotrebne dodatke,</li>\n<li>proverite kada je svaki preostali dodatak poslednji put ažuriran od strane autora,</li>\n<li>zamenite napuštene i piratske dodatke,</li>\n<li>dogovorite ko i koliko često ažurira ostatak.</li>\n</ul>\n<p>Manje dodataka znači manje vrata. Sajt sa deset dobro održavanih dodataka je mnogo bezbedniji od sajta sa trideset zaboravljenih. Ako već sumnjate da je neko ušao, prvo uradite <a href=\"../hakovan-sajt-provera/\">5 provera za 5 minuta</a>.</p>",
+    "box_title": "Ne znate koji dodaci stoje na Vašem sajtu?",
+    "box_text": "Pošaljite nam adresu sajta. Besplatno proveravamo koji dodaci su zastareli ili ranjivi i šta prvo treba da uradite.",
+    "related": "odrzavanje-wordpress-sajta"
+  },
+  {
+    "slug": "ko-ima-pristup-sajtu",
+    "kicker": "Zaštita sajta",
+    "title": "Ko sve ima pristup Vašem sajtu? Kako da napravite spisak i uklonite višak",
+    "h1": "Ko sve ima <em>pristup Vašem sajtu</em>? Kako da napravite spisak i uklonite višak",
+    "seo_title": "Ko ima pristup Vašem sajtu? Spisak i čišćenje | Studio One",
+    "desc": "Ko ima pristup Vašem sajtu, hostingu i domenu? Kako da napravite spisak svih naloga, uklonite bivše saradnike i ostavite samo prava koja su zaista potrebna.",
+    "card": "Bivši programeri, agencije i zaposleni često i dalje imaju pristup sajtu. Kako da napravite spisak svih naloga i uklonite one koji više ne treba da postoje.",
+    "read": "5 min čitanja",
+    "toc": [
+      [
+        "gde-sve-postoji-pristup",
+        "Gde sve postoji pristup"
+      ],
+      [
+        "wordpress-korisnici",
+        "Korisnici u WordPress-u"
+      ],
+      [
+        "hosting-i-domen",
+        "Hosting, FTP i domen"
+      ],
+      [
+        "google-nalozi",
+        "Google nalozi i ostali servisi"
+      ],
+      [
+        "pravilo-najmanjeg-prava",
+        "Pravilo: svako samo ono što mu treba"
+      ],
+      [
+        "redovna-provera",
+        "Kako da spisak ostane tačan"
+      ]
+    ],
+    "body": "<p class=\"b3-lead\">Većina firmi ne zna tačno ko sve ima pristup njihovom sajtu. Bivši programer, stara agencija, zaposleni koji je otišao pre dve godine: njihovi nalozi često i dalje rade. Svaki takav nalog je ulaz koji ne kontrolišete.</p>\n<p>Ne mora niko od njih da ima loše namere. Dovoljno je da je njihova lozinka procurela negde drugde. Napadač onda ulazi sa važećim nalogom i ništa ne izgleda sumnjivo.</p>\n<p>Rešenje je jednostavno, ali zahteva malo discipline: spisak svih pristupa, uklanjanje viška i redovna provera.</p>\n{toc}\n<h2 id=\"gde-sve-postoji-pristup\">Gde sve postoji pristup</h2>\n<p>Sajt nije samo WordPress. Pristup postoji na više mesta, a svako od njih može da se zloupotrebi. Napravite tabelu i za svako mesto upišite ko ima nalog i sa kojim pravima:</p>\n<ul>\n<li>administracija sajta (najčešće WordPress),</li>\n<li>hosting, odnosno server na kome sajt stoji,</li>\n<li>FTP i baza podataka, ako se koriste,</li>\n<li>registrar domena, firma kod koje je domen zakupljen,</li>\n<li>Google Search Console, Google Analytics i Google profil firme,</li>\n<li>poslovni mejl i nalozi na društvenim mrežama povezani sa sajtom.</li>\n</ul>\n<p>Ako za neko mesto ne znate ni ko ima pristup ni ko je vlasnik naloga, upišite i to. Takve rupe su najvažnije da se zatvore.</p>\n\n<h2 id=\"wordpress-korisnici\">Korisnici u WordPress-u</h2>\n<p>Prijavite se u WordPress i otvorite meni Korisnici (Users). Tu vidite sve naloge i njihove uloge. Uloga određuje šta neko sme da radi.</p>\n<ul>\n<li><strong>Administrator</strong> može sve: da instalira dodatke, menja kod i pravi nove naloge.</li>\n<li><strong>Urednik</strong> (Editor) uređuje sve tekstove, ali ne dira podešavanja.</li>\n<li><strong>Autor</strong> i <strong>Saradnik</strong> pišu samo svoje tekstove.</li>\n</ul>\n<p>Za svaki nalog proverite da li znate čiji je i da li ta osoba i dalje radi sa Vama. Nalog koji ne prepoznajete ne brišite odmah. Prvo zapišite ime, mejl i datum, jer to može biti trag napada.</p>\n<p class=\"b3-note\"><strong>Upozorenje:</strong> nepoznat administratorski nalog je jedan od najčešćih znakova da je sajt hakovan. Ako ga nađete, pročitajte <a href=\"../sajt-hakovan-prvih-24-sata/\">šta da uradite u prvih 24 sata</a>.</p>\n<p>Proverite i mejl adrese na nalozima. Nalog „admin” sa privatnom adresom bivšeg programera i dalje pripada njemu. On može da zatraži novu lozinku kad god poželi.</p>\n\n<h2 id=\"hosting-i-domen\">Hosting, FTP i domen</h2>\n<p>Hosting je mesto sa najviše moći. Ko ima pristup hostingu, može da promeni bilo koji fajl, obriše sajt ili preuzme bazu sa podacima kupaca. Zato tu treba da bude najmanje ljudi.</p>\n<p>U kontrolnom panelu hostinga proverite ko ima glavni nalog i da li postoje dodatni korisnici. Proverite i FTP naloge, to su posebni nalozi za prenos fajlova na server. Često ih ima više nego što iko pamti.</p>\n<p>Kod domena je pitanje drugačije: na čije ime je zakupljen i ko ima nalog kod registra. Ako je domen na ime agencije ili bivšeg saradnika, to je ozbiljan problem. Objasnili smo ga u članku <a href=\"../domen-na-ime-firme/\">Domen i hosting na ime firme</a>.</p>\n\n<h2 id=\"google-nalozi\">Google nalozi i ostali servisi</h2>\n<p>U Google Search Console otvorite Podešavanja, pa Korisnici i dozvole. Tu vidite ko može da gleda podatke, a ko može da menja podešavanja. Vlasnik bi trebalo da bude nalog firme, ne lični nalog nekog zaposlenog.</p>\n<p>Isto uradite u Google Analytics i u Google profilu firme. Pogledajte i servise za slanje mejlova, platne sisteme i alate za kolačiće. Svaki servis povezan sa sajtom ima svoj spisak korisnika.</p>\n<p>Posebno proverite deljene naloge, gde više ljudi koristi istu lozinku. Kod njih ne znate ko je šta uradio. Takođe, kad neko ode, morate da menjate lozinku svima. Bolje je da svako ima svoj nalog.</p>\n\n<h2 id=\"pravilo-najmanjeg-prava\">Pravilo: svako samo ono što mu treba</h2>\n<p>Osoba koja piše tekstove za blog ne treba da bude administrator. Agencija koja vodi oglase ne treba da ima pristup hostingu. Što manje ljudi ima velika prava, to je manja šteta ako jedan nalog padne.</p>\n<p>Za svaki nalog na spisku postavite tri pitanja:</p>\n<ol>\n<li>Da li ova osoba i dalje radi sa nama?</li>\n<li>Da li joj je ovaj pristup potreban za posao koji danas radi?</li>\n<li>Da li može da radi isto sa manjim pravima?</li>\n</ol>\n<p>Ako je odgovor na prvo ili drugo pitanje „ne”, uklonite nalog. Ako je odgovor na treće „da”, smanjite prava. Na nalozima koji ostaju uključite <a href=\"../prijava-u-dva-koraka/\">prijavu u dva koraka</a> i jake, različite lozinke.</p>\n\n<h2 id=\"redovna-provera\">Kako da spisak ostane tačan</h2>\n<p>Spisak pristupa nema vrednost ako ga napravite jednom i zaboravite. Ljudi dolaze i odlaze, agencije se menjaju. Uvedite dva jednostavna pravila.</p>\n<p>Prvo: kad neko napusti firmu ili prestane saradnja, istog dana uklonite sve njegove pristupe. Spisak Vam govori gde tačno da gledate. Drugo: jednom u tri meseca prođite ceo spisak i uporedite ga sa stanjem na sajtu, hostingu i Google nalozima.</p>\n<p>Spisak čuvajte na sigurnom mestu, najbolje u <a href=\"../jake-lozinke/\">menadžeru lozinki</a> firme. Nikako ne u otvorenom dokumentu koji svi mogu da vide. Ako ne znate odakle da počnete, počnite od WordPress korisnika i hostinga, jer tu je rizik najveći.</p>",
+    "box_title": "Ne znate ko sve ima pristup Vašem sajtu?",
+    "box_text": "Pošaljite nam adresu sajta. Besplatno proveravamo naloge i pristupe i kažemo Vam koje treba odmah ukloniti.",
+    "related": "prijava-u-dva-koraka"
+  },
+  {
+    "slug": "domen-na-ime-firme",
+    "kicker": "Zaštita sajta",
+    "title": "Domen i hosting na ime firme: zašto je bitno i kako da proverite",
+    "h1": "Domen i hosting <em>na ime firme</em>: zašto je bitno i kako da proverite",
+    "seo_title": "Domen na ime firme: zašto je bitno | Studio One",
+    "desc": "Da li je Vaš domen na ime firme ili na ime programera? Zašto je to bitno, kako da proverite ko je vlasnik domena i hostinga i kako da ih prebacite na firmu.",
+    "card": "Ako je domen na ime agencije ili bivšeg programera, firma ne kontroliše svoj sajt ni mejl. Kako da proverite ko je vlasnik i prebacite domen i hosting na firmu.",
+    "read": "5 min čitanja",
+    "toc": [
+      [
+        "sta-je-domen",
+        "Šta je domen, a šta hosting"
+      ],
+      [
+        "zasto-je-bitno",
+        "Zašto je bitno na čije ime su"
+      ],
+      [
+        "kako-proveriti-domen",
+        "Kako da proverite ko je vlasnik domena"
+      ],
+      [
+        "kako-proveriti-hosting",
+        "Kako da proverite hosting"
+      ],
+      [
+        "prenos-na-firmu",
+        "Kako da prebacite domen i hosting na firmu"
+      ]
+    ],
+    "body": "<p class=\"b3-lead\">Domen na ime firme je jedina garancija da sajt i poslovni mejl zaista pripadaju Vama. Ako je domen na ime programera, agencije ili bivšeg zaposlenog, oni ga pravno drže, a ne Vi. To često postane jasno tek kad saradnja pukne.</p>\n<p>Ovo se dešava češće nego što mislite. Programer je pre nekoliko godina „sve sredio” i platio domen sa svog naloga. Firma mu je vratila novac i niko više nije razmišljao o tome.</p>\n<p>Dok je saradnja dobra, sve radi. Problem nastaje kad programer nestane, promeni broj telefona ili kad se razidete u svađi.</p>\n{toc}\n<h2 id=\"sta-je-domen\">Šta je domen, a šta hosting</h2>\n<p>Domen je adresa sajta, na primer <code>vasafirma.rs</code>. Zakupljuje se na godinu ili više dana kod registra, firme koja je ovlašćena da prodaje domene. Za domene <code>.rs</code> i <code>.срб</code> registar domena vodi RNIDS, a prodaju ih ovlašćeni registri.</p>\n<p>Hosting je server, računar na kome stoje fajlovi sajta i često poslovni mejlovi. Domen i hosting mogu biti kod iste firme, ali i kod dve različite. Zato je potrebno da proverite oba.</p>\n<p>Na domen je vezano više od sajta. Poslovni mejl, Google nalozi i mnogi servisi koriste baš tu adresu. Ko kontroliše domen, kontroliše i sve to.</p>\n\n<h2 id=\"zasto-je-bitno\">Zašto je bitno na čije ime su</h2>\n<p>Vlasnik domena je onaj ko je upisan kao registrant, a ne onaj ko plaća račun. Ako ste plaćali programeru, a on je domen registrovao na sebe, pravno je domen njegov. Isto važi i za hosting nalog.</p>\n<p>Evo šta može da se desi kad domen nije na ime firme:</p>\n<ul>\n<li>domen istekne jer obaveštenja o produženju stižu na mejl koji niko ne čita,</li>\n<li>neko drugi ga zakupi čim se oslobodi, a Vi ostanete bez adrese i mejla,</li>\n<li>bivši saradnik odbije da ga prebaci ili traži novac za to,</li>\n<li>ne možete da promenite hosting, jer nemate pristup podešavanjima domena,</li>\n<li>posle hakovanja ne možete brzo da reagujete, jer pristup ima neko drugi.</li>\n</ul>\n<p class=\"b3-note\"><strong>Važno:</strong> istekao domen ne znači samo da sajt ne radi. Prestaju da stižu i poslovni mejlovi, a to često znači izgubljene porudžbine i upite.</p>\n<p>Isto pitanje važi za sve naloge. U članku <a href=\"../ko-ima-pristup-sajtu/\">Ko sve ima pristup Vašem sajtu</a> objasnili smo kako da napravite spisak svih pristupa i očistite višak.</p>\n\n<h2 id=\"kako-proveriti-domen\">Kako da proverite ko je vlasnik domena</h2>\n<p>Za domene <code>.rs</code> provera se radi preko WHOIS pretrage na sajtu RNIDS-a. WHOIS je javna baza podataka o domenima. Upišite svoj domen i pogledajte podatke o registrantu.</p>\n<p>Za pravna lica se tu obično vidi naziv firme. Ako umesto naziva Vaše firme stoji ime fizičkog lica ili druge firme, domen nije Vaš. Za domene <code>.com</code> i druge međunarodne postoje WHOIS pretrage kod registara, ali su podaci često skriveni.</p>\n<p>Zato je najsigurnija provera ona preko naloga. Pitajte se i proverite:</p>\n<ul>\n<li>kod kog registra je domen zakupljen,</li>\n<li>da li firma ima svoj nalog kod tog registra i ko zna lozinku,</li>\n<li>na koju mejl adresu stižu obaveštenja o produženju,</li>\n<li>do kog datuma je domen plaćen.</li>\n</ul>\n<p>Ako na ova pitanja ne znate odgovor, javite se onome ko je pravio sajt i zatražite podatke pismeno. Odgovor sačuvajte.</p>\n\n<h2 id=\"kako-proveriti-hosting\">Kako da proverite hosting</h2>\n<p>Kod hostinga je pitanje ko je korisnik naloga i na koga glase računi. Ako račun za hosting stiže na firmu, to je dobar znak, ali nije dovoljno. Proverite da li firma ima svoje podatke za prijavu u kontrolni panel hostinga.</p>\n<p>Česta situacija je da agencija drži sajtove više klijenata na jednom svom hostingu. To ne mora da bude loše, ako imate ugovor koji to jasno uređuje. Ugovor treba da kaže da su sajt, baza i sadržaj Vaši i da Vam se predaju na zahtev.</p>\n<p>Proverite i da li postoji rezervna kopija sajta van tog hostinga. Ako hosting ili agencija nestanu, ona je jedino što Vam ostaje. Više o tome u članku <a href=\"../backup-sajta/\">Backup sajta</a>.</p>\n\n<h2 id=\"prenos-na-firmu\">Kako da prebacite domen i hosting na firmu</h2>\n<p>Prenos domena na drugog vlasnika je redovan postupak kod svakog registra. Za domene <code>.rs</code> obično je potreban zahtev starog i novog registranta. Tačan postupak i dokumenta proverite kod registra kod kog je domen zakupljen.</p>\n<ol>\n<li>Otvorite nalog firme kod registra, sa službenim mejlom firme.</li>\n<li>Zatražite od trenutnog registranta saglasnost za prenos.</li>\n<li>Kada je prenos završen, proverite WHOIS podatke i datum isteka.</li>\n<li>Uključite automatsko produženje i <a href=\"../prijava-u-dva-koraka/\">prijavu u dva koraka</a> na nalogu.</li>\n</ol>\n<p>Hosting prebacite tako što otvorite nalog na ime firme i preselite sajt na njega. Ako sajt ostaje kod agencije, tražite pisani ugovor i svoje pristupe. U oba slučaja upišite u spisak ko ima koji pristup i čuvajte ga na sigurnom.</p>\n<p>Ne čekajte da domen istekne ili da saradnja pukne. Tada je prenos sporiji, skuplji i često ide preko advokata.</p>",
+    "box_title": "Ne znate na čije ime je Vaš domen?",
+    "box_text": "Pošaljite nam adresu sajta. Besplatno proveravamo ko je vlasnik domena, do kada je plaćen i šta treba da uradite.",
+    "related": "ko-ima-pristup-sajtu"
+  },
+  {
+    "slug": "https-katanac",
+    "kicker": "Zaštita sajta",
+    "title": "HTTPS i katanac u pregledaču: šta znači, a šta ne garantuje",
+    "h1": "HTTPS i katanac u pregledaču: <em>šta znači</em>, a šta ne garantuje",
+    "seo_title": "HTTPS i katanac: šta znači, a šta ne garantuje | Studio One",
+    "desc": "HTTPS i katanac u pregledaču znače da je veza šifrovana, ali ne i da je sajt bezbedan. Šta HTTPS štiti, šta ne štiti i kako da proverite svoj sajt.",
+    "card": "Katanac pored adrese ne znači da je sajt bezbedan ni da nije hakovan. Šta HTTPS zaista štiti, šta ne štiti i šta svaki sajt firme danas mora da ima.",
+    "read": "5 min čitanja",
+    "toc": [
+      [
+        "sta-je-https",
+        "Šta je HTTPS i šta radi katanac"
+      ],
+      [
+        "sta-ne-garantuje",
+        "Šta katanac ne garantuje"
+      ],
+      [
+        "lazni-sajtovi",
+        "Lažni sajtovi takođe imaju katanac"
+      ],
+      [
+        "provera-sajta",
+        "Kako da proverite HTTPS na svom sajtu"
+      ],
+      [
+        "sledeci-korak",
+        "HTTPS je početak, ne kraj"
+      ]
+    ],
+    "body": "<p class=\"b3-lead\">HTTPS i katanac u pregledaču znače samo jedno: veza između posetioca i sajta je šifrovana. Ne znače da je sajt bezbedan, da nije hakovan ni da iza njega stoji poštena firma. Mnogi vlasnici misle da ih katanac štiti, a to je opasna zabluda.</p>\n<p>Katanac je i dalje obavezan. Bez njega pregledači upozoravaju posetioce da sajt nije bezbedan, a kontakt forme šalju podatke otvoreno. Ali katanac je minimum, ne zaštita.</p>\n<p>U ovom članku objašnjavamo šta HTTPS radi, šta ne radi i šta da proverite na svom sajtu.</p>\n{toc}\n<h2 id=\"sta-je-https\">Šta je HTTPS i šta radi katanac</h2>\n<p>HTTPS je način na koji pregledač i sajt razgovaraju preko šifrovane veze. Da bi to radilo, sajt mora da ima SSL sertifikat, malu digitalnu potvrdu da adresa pripada tom serveru. Kad je sve ispravno, pregledač pored adrese prikaže katanac ili sličnu ikonicu.</p>\n<p>Šifrovanje znači da niko između posetioca i sajta ne može da pročita ili izmeni podatke. To je važno na javnom Wi-Fi-ju, u kafiću ili na aerodromu. Lozinke, podaci iz forme i brojevi telefona putuju zaštićeni.</p>\n<p>Sertifikat danas ne mora da košta. Postoje besplatni sertifikati, a većina hosting firmi ih uključuje i automatski obnavlja. Zato sajt firme bez HTTPS-a danas nema opravdanje.</p>\n\n<h2 id=\"sta-ne-garantuje\">Šta katanac ne garantuje</h2>\n<p>Katanac štiti put podataka, a ne sam sajt. Ako je sajt hakovan, napadač i dalje može da ubacuje spam, krade podatke iz formi ili šalje posetioce na lažne stranice. Sve to se dešava iza katanca, preko šifrovane veze.</p>\n<p>Katanac ne garantuje:</p>\n<ul>\n<li>da sajt nije hakovan,</li>\n<li>da su dodaci (plugin-ovi) i WordPress ažurni,</li>\n<li>da su lozinke administratora jake,</li>\n<li>da firma koja stoji iza sajta postoji i da je poštena,</li>\n<li>da se podaci na serveru čuvaju bezbedno.</li>\n</ul>\n<p>U našem pregledu 80 sajtova firmi iz Srbije i regiona, kazino i slot spam smo našli na 35 sajtova, a pornografiju i eskort stranice na 15. Na jednom je u mapi sajta bilo više od 37.000 spam stranica. Katanac ne sprečava takve napade. Oni ne idu preko veze, nego preko slabosti samog sajta.</p>\n<p class=\"b3-note\"><strong>Zapamtite:</strong> katanac kaže da niko ne prisluškuje razgovor. Ne kaže ništa o tome sa kim razgovarate.</p>\n\n<h2 id=\"lazni-sajtovi\">Lažni sajtovi takođe imaju katanac</h2>\n<p>Besplatne sertifikate može da dobije svako ko kontroliše neki domen. To uključuje i prevarante. Lažna stranica banke, kurirske službe ili Vaše firme može da ima katanac kao i prava.</p>\n<p>Zato zaposlenima ne treba da kažete „proverite da li ima katanac”. Treba da kažete „proverite tačnu adresu”. Lažni sajtovi često koriste domene koji liče na prave, sa jednim slovom više ili drugim nastavkom.</p>\n<p>Ovo je posebno važno danas, kad prevaranti pomoću veštačke inteligencije prave uverljive mejlove i stranice. Kako da prepoznate takve mejlove objasnili smo u članku <a href=\"../phishing-mejlovi-ai/\">Lažni mejlovi napisani veštačkom inteligencijom</a>.</p>\n\n<h2 id=\"provera-sajta\">Kako da proverite HTTPS na svom sajtu</h2>\n<p>Ovo možete da uradite sami, za nekoliko minuta:</p>\n<ol>\n<li>U pregledaču ukucajte adresu sa <code>http://</code> umesto <code>https://</code>. Sajt treba sam da Vas prebaci na <code>https://</code>.</li>\n<li>Probajte i sa <code>www</code> i bez njega. Sve četiri varijante treba da završe na istoj adresi sa HTTPS-om.</li>\n<li>Kliknite na ikonicu pored adrese i pogledajte do kada važi sertifikat.</li>\n<li>Otvorite kontakt formu i nekoliko unutrašnjih strana. Pregledač ne sme da prikaže upozorenje da delovi strane nisu bezbedni.</li>\n</ol>\n<p>Ako sertifikat ističe uskoro, a niste sigurni da se obnavlja automatski, pitajte hosting firmu. Istekao sertifikat znači da će posetioci videti veliko crveno upozorenje i da će većina odustati.</p>\n<p>Proverite i Google Search Console, ako ga koristite. Tu možete videti da li Google prikazuje <code>https</code> verziju sajta i da li postoje bezbednosni problemi. Vodič kroz najvažnije izveštaje imamo u članku <a href=\"../google-search-console-vodic/\">Google Search Console za vlasnike firmi</a>.</p>\n\n<h2 id=\"sledeci-korak\">HTTPS je početak, ne kraj</h2>\n<p>Ako Vaš sajt nema HTTPS, to rešite odmah, jer je to najlakši korak. Ali ne stajte tu. Prava zaštita su ažurni dodaci, jake lozinke, prijava u dva koraka i redovne rezervne kopije.</p>\n<p>Najčešće greške zbog kojih sajtovi stradaju, sa katancem ili bez njega, opisali smo u članku <a href=\"../zastita-wordpress-sajta/\">7 grešaka zbog kojih se WordPress sajtovi najčešće hakuju</a>. Prođite tu listu i uporedite je sa svojim sajtom.</p>\n<p>Ako sumnjate da je sajt već kompromitovan, katanac Vam neće pomoći da to vidite. Za to postoje provere koje radite u Google-u i u administraciji sajta. Opisali smo ih u članku <a href=\"../hakovan-sajt-provera/\">Kako da proverite da li je Vaš sajt hakovan</a>.</p>\n<p>Dogovorite i ko u firmi prati stanje sajta. Neko treba da zna kada ističe sertifikat, ko ažurira dodatke i gde su rezervne kopije. Kad ta odgovornost nije jasna, problemi se primete tek kada ih primete kupci.</p>",
+    "box_title": "Imate katanac, a niste sigurni da je sajt čist?",
+    "box_text": "Pošaljite nam adresu sajta. Besplatno proveravamo da li je sajt hakovan i da li HTTPS radi ispravno na svim stranama.",
+    "related": "zastita-wordpress-sajta"
+  },
+  {
+    "slug": "sajt-hakovan-prvih-24-sata",
+    "kicker": "Kad se desi napad",
+    "title": "Sajt je hakovan: šta da uradite u prvih 24 sata",
+    "h1": "Sajt je hakovan: šta da uradite u <em>prvih 24 sata</em>",
+    "seo_title": "Sajt je hakovan: šta da uradite u prvih 24 sata | Studio One",
+    "desc": "Sajt je hakovan? Šta da uradite u prvih 24 sata: kako da sačuvate tragove, promenite lozinke, obavestite hosting i ne pogoršate stanje brzopletim brisanjem.",
+    "card": "Prvi dan posle hakovanja odlučuje koliko će šteta biti velika. Redosled koraka za prva 24 sata i greške koje vlasnici najčešće prave u panici.",
+    "read": "5 min čitanja",
+    "toc": [
+      [
+        "prvi-sat",
+        "Prvi sat: ne brišite ništa"
+      ],
+      [
+        "sacuvajte-tragove",
+        "Sačuvajte tragove"
+      ],
+      [
+        "lozinke",
+        "Promenite lozinke, pravim redom"
+      ],
+      [
+        "hosting-i-ljudi",
+        "Obavestite hosting i svoje ljude"
+      ],
+      [
+        "google",
+        "Proverite šta vidi Google"
+      ],
+      [
+        "posle-24-sata",
+        "Posle prvog dana"
+      ]
+    ],
+    "body": "<p class=\"b3-lead\">Sajt je hakovan i prvih 24 sata odlučuju koliko će šteta biti velika. Najveća greška u tom trenutku nije sporost, nego panika. Brzopleto brisanje fajlova često uništi tragove, a napadač ostane unutra.</p>\n<p>Možda ste primetili čudne stranice u Google-u, nepoznatog administratora ili Vas je kupac pozvao zbog sumnjivog preusmeravanja. Ako još niste sigurni, prvo uradite <a href=\"../hakovan-sajt-provera/\">5 provera za 5 minuta</a>.</p>\n<p>Ako ste sigurni, pratite korake ispod, ovim redom.</p>\n{toc}\n<h2 id=\"prvi-sat\">Prvi sat: ne brišite ništa</h2>\n<p>Prvi poriv je da obrišete sumnjive fajlove, nepoznate korisnike ili ceo sajt. Nemojte. Napadači skoro uvek ostave više ulaza, a Vi ćete obrisati samo onaj koji vidite.</p>\n<p>Umesto toga, odlučite da li sajt treba privremeno da sklonite. Ako sajt preusmerava posetioce na prevare, krade podatke iz formi ili zarazi računare, sklonite ga odmah. Hosting firma može da ga isključi ili da postavi stranicu „sajt je u održavanju”.</p>\n<p>Ako je problem spam u Google-u, a sajt posetiocima izgleda normalno, obično nema potrebe da ga gasite istog sata. Imate nekoliko sati da sve uradite kako treba.</p>\n<p class=\"b3-note\"><strong>Upozorenje:</strong> ne vraćajte odmah staru rezervnu kopiju. Ona može već da sadrži zlonamerni kod, a vraćanjem brišete tragove novog napada.</p>\n\n<h2 id=\"sacuvajte-tragove\">Sačuvajte tragove</h2>\n<p>Pre bilo kakvih izmena sačuvajte stanje kakvo jeste. To je potrebno da bi se otkrilo kako je napadač ušao. Bez toga, čišćenje je pogađanje, a napad se često ponovi za nekoliko nedelja.</p>\n<ul>\n<li>Napravite kompletnu kopiju fajlova i baze podataka, baš ovakvih, zaraženih.</li>\n<li>Tražite od hostinga logove, zapise o tome ko je kada pristupao serveru.</li>\n<li>Uslikajte ekran sa sumnjivim stranicama, Google rezultatima i nepoznatim korisnicima.</li>\n<li>Zapišite kada ste prvi put primetili problem i šta ste do sada radili.</li>\n</ul>\n<p>Ovu kopiju čuvajte odvojeno i nikako je ne vraćajte na sajt. Detaljnije o tome šta treba sačuvati pišemo u članku <a href=\"../sta-sacuvati-kod-hakovanja/\">Šta je najvažnije da sačuvate ako Vam hakuju sajt</a>.</p>\n\n<h2 id=\"lozinke\">Promenite lozinke, pravim redom</h2>\n<p>Lozinke menjajte sa računara za koji ste sigurni da je čist. Ako je napadač ušao preko zaraženog računara, nove lozinke mu stižu odmah. Redosled je važan:</p>\n<ol>\n<li>mejl na koji stižu resetovanja lozinki,</li>\n<li>nalog kod registra domena,</li>\n<li>hosting, FTP i baza podataka,</li>\n<li>svi administratorski nalozi u WordPress-u,</li>\n<li>Google Search Console i ostali povezani servisi.</li>\n</ol>\n<p>Mejl ide prvi jer preko njega napadač može da resetuje sve ostalo. Svaka nova lozinka mora da bude jaka i različita. Gde god je moguće, uključite i <a href=\"../prijava-u-dva-koraka/\">prijavu u dva koraka</a>.</p>\n<p>Nepoznate administratore nemojte samo obrisati. Prvo zapišite njihove podatke, pa ih tek onda uklonite.</p>\n\n<h2 id=\"hosting-i-ljudi\">Obavestite hosting i svoje ljude</h2>\n<p>Javite hosting firmi šta se desilo. Oni često vide stvari koje Vi ne vidite: sumnjiv saobraćaj, druge zaražene sajtove na istom nalogu, slanje spam mejlova sa servera. Neki hostinzi imaju i alate za skeniranje.</p>\n<p>Recite i zaposlenima. Ako je sajt slao lažne mejlove ili preusmeravao kupce, oni će dobijati pozive i treba da znaju šta da kažu. Jedna kratka poruka sprečava zbunjene i netačne odgovore.</p>\n<p>Ako sajt čuva podatke kupaca, kao što su imena, adrese ili porudžbine, pitanje je ozbiljnije. Ako su ti podaci možda procureli, zakon o zaštiti podataka o ličnosti može da Vas obaveže da obavestite Poverenika i same kupce. Ovde se posavetujte sa pravnikom.</p>\n\n<h2 id=\"google\">Proverite šta vidi Google</h2>\n<p>Otvorite Google Search Console i pogledajte izveštaj o bezbednosnim problemima i ručnim radnjama. Ako je Google primetio napad, tu piše šta je pronašao. Pogledajte i mapu sajta, jer napadači često ubacuju hiljade stranica u nju.</p>\n<p>U Google ukucajte <code>site:vasajt.rs</code> i pogledajte rezultate. Spam stranice o kazinu, lekovima ili pornografiji znače da je napad usmeren na Google. Kako takve stranice izgledaju opisali smo u članku <a href=\"../kazino-linkovi-na-sajtu/\">Kazino, slot i pornografija u Google rezultatima</a>.</p>\n<p>Ne tražite od Google-a da ponovo pregleda sajt dok ga potpuno ne očistite. Ako Google ponovo nađe spam, uklanjanje upozorenja može da potraje duže.</p>\n\n<h2 id=\"posle-24-sata\">Posle prvog dana</h2>\n<p>Prvih 24 sata služi da zaustavite štetu i sačuvate tragove. Pravo čišćenje dolazi posle: pronalaženje ulaza, uklanjanje svih zadnjih vrata, zamena zaraženih fajlova i provera baze.</p>\n<p>To je posao za koji treba iskustvo. Delimično očišćen sajt često bude ponovo hakovan, nekad za nekoliko dana. Tek kada je sajt potpuno čist, zatražite od Google-a uklanjanje upozorenja i spam stranica.</p>\n<p>Kad sve prođe, zatvorite rupu koja je dovela do napada. Najčešće su to stari dodaci, slabe lozinke i nalozi koje niko ne kontroliše. Pregled najčešćih grešaka imate u članku <a href=\"../zastita-wordpress-sajta/\">7 grešaka zbog kojih se WordPress sajtovi najčešće hakuju</a>.</p>",
+    "box_title": "Sajt Vam je hakovan upravo sada?",
+    "box_text": "Pošaljite nam adresu sajta. Besplatno procenjujemo šta se desilo i šta prvo treba da uradite, pre nego što šteta postane veća.",
+    "related": "sta-sacuvati-kod-hakovanja"
+  }
+]

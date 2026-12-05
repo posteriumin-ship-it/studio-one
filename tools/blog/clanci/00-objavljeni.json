@@ -1,0 +1,76 @@
+[
+  {
+    "slug": "hakovan-sajt-provera",
+    "date": "2026-12-05",
+    "read": "7 min čitanja",
+    "kicker": "Kad se desi napad",
+    "title": "Kako da proverite da li je Vaš sajt hakovan: 5 provera za 5 minuta",
+    "h1": "Da li je Vaš sajt <em>hakovan?</em> 5 provera za 5 minuta",
+    "seo_title": "Hakovan sajt? 5 provera za 5 minuta | Studio One",
+    "desc": "Kazino, slot igre, pa čak i pornografija pod imenom Vaše firme u Google-u. Pet provera za pet minuta, bez programera, i šta da radite ako nešto nađete.",
+    "card": "Pod imenom Vaše firme u Google-u mogu da stoje kazino, lekovi, pa čak i pornografija, a da Vi to ne znate. Pet provera za pet minuta, bez programera.",
+    "related": "kazino-linkovi-na-sajtu",
+    "toc": [
+      [
+        "pretraga",
+        "Pretražite svoj sajt u Google-u"
+      ],
+      [
+        "spam-reci",
+        "Tražite tipične spam reči"
+      ],
+      [
+        "mapa-sajta",
+        "Otvorite mapu sajta"
+      ],
+      [
+        "search-console",
+        "Proverite Google Search Console"
+      ],
+      [
+        "korisnici",
+        "Proverite korisnike u WordPress-u"
+      ],
+      [
+        "sta-dalje",
+        "Šta da radite ako nešto nađete"
+      ]
+    ],
+    "body": "\n        <p class=\"b3-lead\">Zamislite da kupac ukuca ime Vaše firme u Google, a ispod Vašeg logoa i adrese iskoče stranice sa pornografijom, kazinom i lekovima za potenciju. Pod Vašim imenom. Na Vašem domenu. To se trenutno dešava firmama u Srbiji, a većina vlasnika o tome nema pojma.</p>\n        <p>Hakovan sajt najčešće izgleda potpuno normalno. Početna strana radi, kontakt forma radi, a Vi ne primećujete ništa. Napadači to rade namerno: ne diraju ono što Vi gledate, nego ubacuju stranice koje vidi Google, a samim tim i svaki Vaš kupac.</p>\n        <p>U pregledu 80 sajtova firmi iz Srbije i regiona našli smo kazino i slot spam na 35 sajtova, a pornografiju, webcam i eskort stranice na 15. Na jednom sajtu u mapi sajta bilo je više od 37.000 spam stranica. Vlasnik nije znao ništa.</p>\n        <p>Pet provera ispod možete da uradite sami, za pet minuta, bez ikakvog znanja programiranja. Uradite ih danas.</p>\n        {toc}\n        <h2 id=\"pretraga\">1. Pretražite svoj sajt u Google-u</h2>\n        <p>U Google ukucajte <code>site:vasajt.rs</code>, a umesto vasajt.rs upišite svoj domen. Pretrage u ovom članku možete da kopirate jednim klikom. Google će prikazati sve stranice Vašeg sajta koje ima u svojoj bazi.</p>\n        <p>Preletite rezultate. Ako vidite naslove na stranom jeziku, reči kao „slot”, „casino”, „togel”, „viagra”, „sex” ili „webcam”, ili stranice koje niste Vi napravili, sajt je kompromitovan.</p>\n\n        <h2 id=\"spam-reci\">2. Tražite tipične spam reči</h2>\n        <p>Ova pretraga je preciznija. Ukucajte redom:</p>\n        <ul>\n          <li><code>site:vasajt.rs casino</code></li>\n          <li><code>site:vasajt.rs slot</code></li>\n          <li><code>site:vasajt.rs porn</code></li>\n          <li><code>site:vasajt.rs sex</code></li>\n          <li><code>site:vasajt.rs webcam</code></li>\n          <li><code>site:vasajt.rs viagra</code></li>\n          <li><code>site:vasajt.rs togel</code></li>\n        </ul>\n        <p>Ako ijedna pretraga vrati rezultate, a Vaša firma se ne bavi tim temama, neko je ubacio sadržaj na Vaš sajt. Ne čekajte da Vam to javi kupac.</p>\n        <p class=\"b3-note\"><strong>Pornografija je najgori slučaj.</strong> Kazino stranica šteti ugledu. Pornografija pod imenom firme koja prodaje nameštaj, lekove ili usluge deci ruši poverenje za nekoliko sekundi, a Google takav sajt može da sakrije svima koji imaju uključen SafeSearch filter, što je čest slučaj u školama i firmama.</p>\n\n        <h2 id=\"mapa-sajta\">3. Otvorite mapu sajta</h2>\n        <p>U pregledaču otvorite <code>vasajt.rs/sitemap.xml</code> ili <code>vasajt.rs/sitemap_index.xml</code>. To je spisak svih stranica koje sajt prijavljuje Google-u.</p>\n        <p>Ako Vaš sajt ima 20 stranica, a mapa ih prikazuje hiljade, ili vidite kategorije sa čudnim imenima, napad je u toku. Svaka od tih stranica je Google-u prijavljena kao Vaša.</p>\n\n        <h2 id=\"search-console\">4. Proverite Google Search Console</h2>\n        <p>Ako imate pristup Google Search Console nalogu, otvorite izveštaj <strong>Bezbednost i ručne radnje</strong>. Google tu javlja ako je našao hakovan sadržaj ili zlonamerni kod.</p>\n        <p>Pogledajte i izveštaj <strong>Stranice</strong>. Nagli skok broja indeksiranih stranica, a da niste dodavali sadržaj, znači da neko drugi dodaje.</p>\n\n        <h2 id=\"korisnici\">5. Proverite korisnike u WordPress-u</h2>\n        <p>Prijavite se u WordPress i otvorite <strong>Korisnici</strong>. Ako vidite administratora kog ne poznajete, napadač ima ključeve Vašeg sajta.</p>\n        <p class=\"b3-note\">Ne brišite nepoznatog korisnika odmah. Prvo zapišite ime i datum kad je napravljen, jer to pomaže da se otkrije kako je napadač ušao.</p>\n\n        <h2 id=\"sta-dalje\">Šta da radite ako nešto nađete</h2>\n        <ol>\n          <li>Ne brišite spam stranice ručno, jednu po jednu. Ako se ne zatvori ulaz, vraćaju se za nekoliko dana, često u većem broju.</li>\n          <li>Promenite lozinke za WordPress, hosting i FTP.</li>\n          <li>Napravite kopiju sajta pre bilo kakvih izmena.</li>\n          <li>Javite se nekome ko radi čišćenje sajtova, jer treba naći i ukloniti kod kojim je napadač ušao.</li>\n        </ol>\n        <p>Kako izgledaju najčešći napadi i kako se trajno uklanjaju, objasnili smo u članku <a href=\"../kazino-linkovi-na-sajtu/\">Kazino, slot i pornografija na Vašem sajtu</a>.</p>\n\n        <h2 id=\"zasto\">Zašto ovo ne sme da čeka</h2>\n        <p>Svaki dan dok spam stoji, kupci koji traže Vašu firmu vide kockanje ili pornografiju pored Vašeg imena. Google spušta pozicije takvim sajtovima i može da prikaže upozorenje „This site may be hacked” ispod Vašeg rezultata. A onaj ko je ubacio te stranice i dalje ima pristup Vašem sajtu.</p>\n",
+    "box_title": "Niste sigurni šta vidite?",
+    "box_text": "Pošaljite nam adresu sajta. Besplatno proveravamo da li se u Google-u vidi nešto što ne pripada Vašem sajtu i šaljemo Vam snimak ekrana sa objašnjenjem."
+  },
+  {
+    "slug": "kazino-linkovi-na-sajtu",
+    "date": "2026-12-05",
+    "read": "6 min čitanja",
+    "kicker": "Kad se desi napad",
+    "title": "Kazino, slot i pornografija u Google rezultatima Vašeg sajta: šta znače i šta da radite",
+    "h1": "Kazino, slot i pornografija <em>na Vašem sajtu:</em> šta znače i šta da radite",
+    "seo_title": "Kazino i porno linkovi na sajtu: kako ih ukloniti | Studio One",
+    "desc": "Kazino, slot ili porno stranice pod imenom Vašeg sajta u Google-u znače da je sajt hakovan. Kako su tu dospele, koliko je to opasno i kako se trajno uklanjaju.",
+    "card": "Ako u Google-u pod imenom svog sajta vidite kockanje ili pornografiju, sajt je hakovan. Kako su tu dospele, koliko je to opasno i kako se trajno uklanjaju.",
+    "related": "hakovan-sajt-provera",
+    "toc": [
+      [
+        "kako-dospeju",
+        "Kako spam dospe na sajt"
+      ],
+      [
+        "oblici",
+        "Četiri oblika napada"
+      ],
+      [
+        "posledice",
+        "Koliko je to ozbiljno"
+      ],
+      [
+        "uklanjanje",
+        "Kako se trajno uklanja"
+      ]
+    ],
+    "body": "\n        <p class=\"b3-lead\">Ako u Google-u pod imenom svog sajta vidite stranice o kazinu, slot igrama, klađenju ili pornografiji, Vaš sajt je hakovan. To nije greška Google-a, ne radi se o „virusu na Vašem računaru” i neće nestati samo od sebe.</p>\n        <p>U našem pregledu 80 sajtova firmi iz Srbije i regiona kazino i slot spam se pojavio na 35 sajtova. Na još 15 našli smo pornografiju, webcam, sajtove za upoznavanje i eskort stranice, na sajtovima ozbiljnih firmi, pod njihovim domenom.</p>\n        <p>Niste sigurni da li Vaš sajt ima ovaj problem? Prvo uradite <a href=\"../hakovan-sajt-provera/\">5 provera za 5 minuta</a>.</p>\n        {toc}\n        <h2 id=\"kako-dospeju\">Kako spam dospe na sajt</h2>\n        <p>Napadači ne biraju baš Vašu firmu. Programi automatski pretražuju internet i traže WordPress sajtove sa starim dodacima (plugin-ovima), starom temom ili slabom lozinkom. Kad nađu slabo mesto, ubacuju sadržaj na hiljade sajtova odjednom.</p>\n        <p>Cilj im je da iskoriste ugled Vašeg domena. Google više veruje starom sajtu domaće firme nego novom sajtu za kockanje ili pornografiju, pa napadači preko Vašeg imena guraju svoje stranice više u rezultatima. Vi plaćate hosting, a oni zarađuju.</p>\n\n        <h2 id=\"oblici\">Četiri oblika napada</h2>\n        <ul>\n          <li><strong>Nove stranice i objave.</strong> Napadač pravi stotine članaka o slotovima, često na indonežanskom ili engleskom, sa rečima kao „slot gacor” ili „togel”.</li>\n          <li><strong>Pornografija i eskort.</strong> Kategorije i stranice sa webcam sadržajem, sajtovima za upoznavanje i eskort oglasima. Najteže pogađaju ugled jer ih kupac odmah prepozna.</li>\n          <li><strong>Skriveni linkovi.</strong> Na početnoj strani se ubaci blok linkova koji posetilac ne vidi, ali Google vidi.</li>\n          <li><strong>Prikrivanje.</strong> Sajt posetiocu prikazuje normalan sadržaj, a Google-ovom robotu prikazuje kazino ili pornografiju. Zato vlasnik ništa ne primećuje.</li>\n        </ul>\n\n        <h2 id=\"posledice\">Koliko je to ozbiljno</h2>\n        <p>Četiri posledice se dešavaju istovremeno, svaki dan dok spam stoji:</p>\n        <ol>\n          <li><strong>Ugled.</strong> Kupac koji traži Vašu firmu vidi kockanje ili pornografiju pored Vašeg imena. Takav utisak se ne popravlja jednim izvinjenjem.</li>\n          <li><strong>Pozicije u Google-u.</strong> Sajt pada u rezultatima ili dobija upozorenje da je hakovan.</li>\n          <li><strong>Skriven sajt.</strong> Zbog porno sadržaja Google Vaš sajt može da sakrije svima koji imaju uključen SafeSearch filter, što je čest slučaj u školama, firmama i na telefonima dece.</li>\n          <li><strong>Bezbednost.</strong> Onaj ko može da ubaci stranice, često može da pristupi i podacima sa kontakt formi ili da preusmeri Vaše posetioce na sumnjive sajtove.</li>\n        </ol>\n        <p class=\"b3-note\"><strong>Što duže čekate, to je gore.</strong> Napadači se vraćaju na sajtove na kojima su uspeli i dodaju nove stranice. Sajt sa 300 spam stranica za nekoliko meseci može da ima desetine hiljada.</p>\n\n        <h2 id=\"uklanjanje\">Kako se trajno uklanja</h2>\n        <p>Brisanje vidljivih stranica nije dovoljno. Trajno rešenje ima pet koraka:</p>\n        <ol>\n          <li>Pronaći kako je napadač ušao: stari dodatak, ukradena lozinka ili zaražen fajl.</li>\n          <li>Ukloniti zlonamerni kod iz fajlova i baze, ne samo vidljive stranice.</li>\n          <li>Ažurirati WordPress, teme i dodatke i obrisati one koji se ne koriste.</li>\n          <li>Promeniti sve lozinke i uključiti prijavu u dva koraka.</li>\n          <li>Zatražiti od Google-a da ponovo pregleda sajt i ukloni spam stranice iz rezultata.</li>\n        </ol>\n        <p>Posle čišćenja spam stranice obično nestaju iz Google-a za nekoliko nedelja, a Search Console pokazuje napredak.</p>\n",
+    "box_title": "Vidite kockanje ili pornografiju pod svojim imenom?",
+    "box_text": "Pošaljite nam adresu sajta. Besplatno pravimo kratak pregled: šta se tačno vidi, koliko je ozbiljno i šta prvo treba uraditi."
+  }
+]
