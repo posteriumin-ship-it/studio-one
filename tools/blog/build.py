@@ -140,6 +140,7 @@ def foot(prefix, blog_href, extra_js=""):
             <li><a href="{p}b2b-portal.html">B2B portal</a></li>
             <li><a href="{p}usluge.html#redizajn">Redizajn i održavanje</a></li>
             <li><a href="{p}koliko-kosta-izrada-sajta.html">Cene izrade sajta</a></li>
+            <li><a href="{p}ciscenje-hakovanog-sajta.html">Hakovan sajt</a></li>
           </ul>
         </div>
         <div>
@@ -269,7 +270,7 @@ def clanak(a, by_slug):
         <aside class="b3-box">
           <h2>{a['box_title']}</h2>
           <p>{a['box_text']}</p>
-          <a href="{pre}pages/kontakt.html" class="h3-btn h3-btn--lime" data-cursor="book">Pošaljite adresu sajta →</a>
+          <a href="{pre}pages/ciscenje-hakovanog-sajta.html#provera" class="h3-btn h3-btn--lime" data-cursor="book">Pošaljite adresu sajta →</a>
         </aside>
       </div>
       <aside class="b3-side" aria-label="Sadržaj i besplatna provera">
@@ -283,7 +284,7 @@ def clanak(a, by_slug):
           <div class="b3-side__cta">
             <p class="b3-side__title">Besplatna provera sajta</p>
             <p>Pošaljite adresu. Javljamo Vam šta se vidi u Google-u, sa snimkom ekrana.</p>
-            <a href="{pre}pages/kontakt.html" class="h3-btn h3-btn--lime" data-cursor="book">Pošaljite adresu →</a>
+            <a href="{pre}pages/ciscenje-hakovanog-sajta.html#provera" class="h3-btn h3-btn--lime" data-cursor="book">Pošaljite adresu →</a>
           </div>
         </div>
       </aside>
@@ -325,7 +326,7 @@ def lista(arts):
   </section>"""
     pre = "../"
     return head("Blog: sajt, Google i bezbednost za vlasnike firmi | Studio One",
-                "Praktični saveti za vlasnike firmi: kako da zaštitite sajt, šta da radite kad Vas hakuju, kako napadači koriste veštačku inteligenciju i kako da pratite sajt u Google-u.",
+                "Saveti za vlasnike firmi: kako da zaštitite sajt, šta da radite kad Vas hakuju i kako da pratite sajt u Google-u.",
                 url, pre, ld) + nav(pre, "./") + f"""
   <main>
   <section class="p3-hero">
@@ -341,7 +342,7 @@ def lista(arts):
       <h2>Niste sigurni da li je Vaš sajt <em>u redu?</em></h2>
       <p>Pošaljite adresu sajta. Besplatno proveravamo da li se u Google-u vidi nešto što ne pripada Vašem sajtu.</p>
       <div class="h3-cta__actions">
-        <a href="../pages/kontakt.html" class="h3-btn h3-btn--lime" data-cursor="book">Pošaljite adresu sajta →</a>
+        <a href="../pages/ciscenje-hakovanog-sajta.html#provera" class="h3-btn h3-btn--lime" data-cursor="book">Pošaljite adresu sajta →</a>
         <a href="../pages/audit.html" class="h3-btn h3-btn--line">Šta je pregled sajta</a>
       </div>
     </div>

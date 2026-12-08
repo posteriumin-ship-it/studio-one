@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="sr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Stranica nije pronađena | Studio One</title>
+  <meta name="description" content="Stranica koju tražite ne postoji ili je premeštena." />
+  <meta name="robots" content="noindex" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,ital,wght@9..144,0,300;9..144,0,400;9..144,1,300;9..144,1,400&family=Inter+Tight:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+
+  <link rel="stylesheet" href="/css/tokens.css">
+  <link rel="stylesheet" href="/css/base.css">
+  <link rel="stylesheet" href="/css/animations.css">
+  <link rel="stylesheet" href="/css/nav.css">
+  <link rel="stylesheet" href="/css/misc.css">
+  <link rel="stylesheet" href="/css/responsive.css">
+  <link rel="stylesheet" href="/css/v3.css">
+  <link rel="stylesheet" href="/css/home-v3.css">
+  <link rel="stylesheet" href="/css/pages-v3.css">
+  
+</head>
+<body class="page-usluge lang-sr">
+
+  <!-- ── CURSOR ─────────────────────────────── -->
+  <div class="c-ring" id="cRing"></div>
+  <div class="c-dot"  id="cDot"></div>
+
+  <!-- ── NAVIGATION ────────────────────────── -->
+  <nav class="nav" id="nav" aria-label="Glavna navigacija">
+    <a href="/" class="nav__logo" aria-label="Studio One — naslovna">
+      <span class="nav__logo-dot" aria-hidden="true"></span>Studio One
+    </a>
+
+    <div class="nav__links">
+      <a href="/pages/usluge.html" class="nav__link--active">Usluge</a>
+      <a href="/pages/audit.html">Audit</a>
+      <a href="/pages/radovi.html">Radovi</a>
+      <a href="/pages/faq.html">FAQ</a>
+      <a href="/blog/">Blog</a>
+      <a href="/pages/kontakt.html">Kontakt</a>
+    </div>
+
+    <div class="nav__lang" aria-label="Jezik">
+      <span class="nav__lang-item is-active" aria-current="true">SR</span>
+      <span class="nav__lang-sep" aria-hidden="true">·</span>
+      <a href="/en/pages/services.html" class="nav__lang-item" hreflang="en">EN</a>
+    </div>
+
+    <a href="/pages/kontakt.html" class="nav__cta" data-cursor="book">Zakaži poziv</a>
+
+    <button
+      class="nav__burger"
+      id="navBurger"
+      type="button"
+      aria-label="Otvori meni"
+      aria-expanded="false"
+      aria-controls="navMobile">
+      <span aria-hidden="true"></span>
+      <span aria-hidden="true"></span>
+      <span aria-hidden="true"></span>
+    </button>
+  </nav>
+
+  <nav class="nav__mobile" id="navMobile" aria-label="Mobilni meni" aria-hidden="true">
+    <a href="/pages/usluge.html">Usluge</a>
+    <a href="/pages/audit.html">Audit</a>
+    <a href="/pages/radovi.html">Radovi</a>
+    <a href="/pages/faq.html">FAQ</a>
+    <a href="/blog/">Blog</a>
+    <a href="/pages/kontakt.html">Kontakt</a>
+
+    <div class="nav__mobile-lang" aria-label="Jezik">
+      <span class="nav__lang-item is-active" aria-current="true">SR</span>
+      <span class="nav__lang-sep" aria-hidden="true">·</span>
+      <a href="/en/pages/services.html" class="nav__lang-item" hreflang="en">EN</a>
+    </div>
+
+    <a href="/pages/kontakt.html" class="nav__mobile-cta">Zakaži poziv →</a>
+  </nav>
+
+  <!-- ── PAGE HERO ─────────────────────────── -->
+  <main>
+  <section class="p3-hero">
+    <div class="h3-wrap">
+      <p class="h3-kicker">Greška 404</p>
+      <h1>Ova stranica <em>ne postoji.</em></h1>
+      <p class="p3-hero__sub">Možda je adresa pogrešno upisana ili je stranica premeštena. Evo gde verovatno želite da odete.</p>
+      <div class="p3-actions"><a href="/" class="h3-btn h3-btn--ink">Početna strana</a><a href="/pages/usluge.html" class="h3-link">Usluge →</a></div>
+    </div>
+  </section>
+  <section class="p3-related"><div class="h3-wrap"><p class="h3-kicker">Najčešće tražene strane</p><nav class="p3-chips" aria-label="Strane"><a class="p3-chip" href="/pages/izrada-sajtova.html">Izrada sajtova</a><a class="p3-chip" href="/pages/online-prodavnica.html">Online prodavnica</a><a class="p3-chip" href="/pages/b2b-portal.html">B2B portal</a><a class="p3-chip" href="/pages/ciscenje-hakovanog-sajta.html">Hakovan sajt</a><a class="p3-chip" href="/blog/">Blog</a><a class="p3-chip" href="/pages/kontakt.html">Kontakt</a></nav></div></section>
+  </main>
+
+  <!-- ── FOOTER ────────────────────────────── -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <div class="footer__brand-name"><span class="footer__brand-dot"></span>Studio One</div>
+          <p class="footer__brand-desc">
+            Studio za izradu, redizajn i razvoj sajtova za brendove koji žele ozbiljan online utisak i jasnu digitalnu osnovu.
+          </p>
+        </div>
+        <div>
+          <div class="footer__col-title">Usluge</div>
+          <ul class="footer__links">
+            <li><a href="/pages/izrada-sajtova.html">Izrada sajtova</a></li>
+            <li><a href="/pages/online-prodavnica.html">Online prodavnica</a></li>
+            <li><a href="/pages/b2b-portal.html">B2B portal</a></li>
+            <li><a href="/pages/usluge.html#redizajn">Redizajn i održavanje</a></li>
+            <li><a href="/pages/koliko-kosta-izrada-sajta.html">Cene izrade sajta</a></li>
+            <li><a href="/pages/ciscenje-hakovanog-sajta.html">Hakovan sajt</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer__col-title">Studio</div>
+          <ul class="footer__links">
+            <li><a href="/pages/radovi.html">Radovi</a></li>
+            <li><a href="/blog/">Blog</a></li>
+            <li><a href="/pages/faq.html">FAQ</a></li>
+            <li><a href="/pages/kontakt.html">Kontakt</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span class="footer__bottom-copy">© Studio One 2026</span>
+        <span class="footer__bottom-center">Međunarodno</span>
+        <div class="footer__lang">
+          <span class="footer__lang-item is-active" aria-current="true">SR</span>
+          <span class="footer__lang-sep">·</span>
+          <a href="/en/pages/services.html" class="footer__lang-item">EN</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ── SCRIPTS ───────────────────────────── -->
+  <script src="/js/cursor.js" defer></script>
+  <script src="/js/nav.js" defer></script>
+  <script src="/js/reveal.js" defer></script>
+  <script src="/js/motion.js" defer></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      if (typeof initCursor === 'function') initCursor();
+      if (typeof initNav    === 'function') initNav();
+      if (typeof initReveal === 'function') initReveal();
+    });
+  </script>
+
+</body>
+</html>
