@@ -37,7 +37,7 @@
 }
 
 /* ── Scroll reveal — standard ─────────────── */
-.reveal {
+.js-reveal .reveal {
   opacity: 0; transform: translateY(22px);
   transition: opacity 800ms var(--ease), transform 900ms var(--ease);
 }
@@ -48,8 +48,8 @@
 .reveal-clip {
   overflow: hidden;
 }
-.reveal-clip > span {
-  display: block;
+.reveal-clip > span { display: block; }
+.js-reveal .reveal-clip > span {
   clip-path: inset(0 0 100% 0);
   transform: translateY(12px);
   transition:
@@ -67,7 +67,7 @@
 .reveal-clip.is-in > span:nth-child(4) { transition-delay: 360ms; }
 
 /* ── Blur-rise paragraph reveal ──────────── */
-.reveal-blur {
+.js-reveal .reveal-blur {
   opacity: 0;
   filter: blur(6px);
   transform: translateY(16px);

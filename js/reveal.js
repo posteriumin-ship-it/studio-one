@@ -3,7 +3,26 @@
    Premium animation types: fade-rise, clip-path, blur-rise,
    section labels, manifesto list, ul-sweep
    ============================================================ */
+/* Sadržaj se sakriva (klasa js-reveal) tek kad ovaj fajl radi. Ako skripta ne stigne
+   ili pukne, sve ostaje vidljivo. Skripta se pokreće sama, nezavisno od drugih init funkcija. */
+document.documentElement.classList.add('js-reveal');
+
+function showAllReveals() {
+  document.querySelectorAll('.reveal, .reveal-clip, .reveal-blur, .reveal-line, .section__label, .manifesto__list, .ul-sweep')
+    .forEach(function(el) { el.classList.add('is-in'); });
+}
+
 function initReveal() {
+  if (initReveal.done) return;
+  initReveal.done = true;
+
+  if (!('IntersectionObserver' in window)) { showAllReveals(); return; }
+
+  /* Sigurnosna mreža: posle 3 s prikaži sve što je već na ekranu ili iznad njega. */
+  setTimeout(function() {
+    document.querySelectorAll('.reveal:not(.is-in), .reveal-clip:not(.is-in), .reveal-blur:not(.is-in)')
+      .forEach(function(el) { if (el.getBoundingClientRect().top < window.innerHeight) el.classList.add('is-in'); });
+  }, 3000);
 
   /* ── Shared helper ────────────────────────── */
   function observe(selector, callback, options) {
@@ -89,3 +108,7 @@ function initReveal() {
     counters.forEach(function(c) { counterIO.observe(c); });
   }
 }
+
+document.addEventListener('DOMContentLoaded', function() {
+  try { initReveal(); } catch (e) { showAllReveals(); }
+});
