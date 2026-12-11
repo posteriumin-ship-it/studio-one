@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="sr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Zaštita WordPress sajta: 7 najčešćih grešaka | Studio One</title>
+  <meta name="description" content="Zaštita WordPress sajta počinje od sedam grešaka koje napadači najčešće koriste. Proverite koje od njih postoje na Vašem sajtu i kako da ih uklonite." />
+  <link rel="canonical" href="https://www.studio-one.rs/blog/zastita-wordpress-sajta/" />
+  <meta property="og:title" content="Zaštita WordPress sajta: 7 najčešćih grešaka | Studio One" />
+  <meta property="og:description" content="Zaštita WordPress sajta počinje od sedam grešaka koje napadači najčešće koriste. Proverite koje od njih postoje na Vašem sajtu i kako da ih uklonite." />
+  <meta property="og:url" content="https://www.studio-one.rs/blog/zastita-wordpress-sajta/" />
+  <meta property="og:type" content="article" />
+  <meta property="og:image" content="https://www.studio-one.rs/assets/og/studio-one-sr.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Studio One — sajtovi, online prodavnice i B2B portali" />
+  <meta property="og:site_name" content="Studio One" />
+  <meta property="og:locale" content="sr_RS" />
+  <meta name="twitter:image" content="https://www.studio-one.rs/assets/og/studio-one-sr.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Zaštita WordPress sajta: 7 najčešćih grešaka | Studio One" />
+  <meta name="twitter:description" content="Zaštita WordPress sajta počinje od sedam grešaka koje napadači najčešće koriste. Proverite koje od njih postoje na Vašem sajtu i kako da ih uklonite." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,ital,wght@9..144,0,300;9..144,0,400;9..144,1,300;9..144,1,400&family=Inter+Tight:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+
+  <link rel="stylesheet" href="../../css/tokens.css">
+  <link rel="stylesheet" href="../../css/base.css">
+  <link rel="stylesheet" href="../../css/animations.css">
+  <link rel="stylesheet" href="../../css/nav.css">
+  <link rel="stylesheet" href="../../css/misc.css">
+  <link rel="stylesheet" href="../../css/responsive.css">
+  <link rel="stylesheet" href="../../css/v3.css">
+  <link rel="stylesheet" href="../../css/home-v3.css">
+  <link rel="stylesheet" href="../../css/pages-v3.css">
+  <link rel="stylesheet" href="../../css/blog.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Studio One", "item": "https://www.studio-one.rs/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.studio-one.rs/blog/"}, {"@type": "ListItem", "position": 3, "name": "7 grešaka zbog kojih se WordPress sajtovi najčešće hakuju", "item": "https://www.studio-one.rs/blog/zastita-wordpress-sajta/"}]}, {"@type": "BlogPosting", "headline": "7 grešaka zbog kojih se WordPress sajtovi najčešće hakuju", "description": "Zaštita WordPress sajta počinje od sedam grešaka koje napadači najčešće koriste. Proverite koje od njih postoje na Vašem sajtu i kako da ih uklonite.", "datePublished": "2026-12-11", "dateModified": "2026-12-11", "inLanguage": "sr", "mainEntityOfPage": "https://www.studio-one.rs/blog/zastita-wordpress-sajta/", "image": "https://www.studio-one.rs/assets/og/studio-one-sr.jpg", "author": {"@type": "Organization", "name": "Studio One", "url": "https://www.studio-one.rs/"}, "publisher": {"@type": "Organization", "name": "Studio One", "url": "https://www.studio-one.rs/"}}]}</script>
+</head>
+<body class="page-usluge page-blog lang-sr">
+
+  <!-- ── CURSOR ─────────────────────────────── -->
+  <div class="c-ring" id="cRing"></div>
+  <div class="c-dot"  id="cDot"></div>
+
+  <!-- ── NAVIGATION ────────────────────────── -->
+  <nav class="nav" id="nav" aria-label="Glavna navigacija">
+    <a href="/" class="nav__logo" aria-label="Studio One — naslovna">
+      <span class="nav__logo-dot" aria-hidden="true"></span>Studio One
+    </a>
+
+    <div class="nav__links">
+      <a href="../../pages/usluge.html">Usluge</a>
+      <a href="../../pages/audit.html">Audit</a>
+      <a href="../../pages/radovi.html">Radovi</a>
+      <a href="../../pages/faq.html">FAQ</a>
+      <a href="../" class="nav__link--active">Blog</a>
+      <a href="../../pages/kontakt.html">Kontakt</a>
+    </div>
+
+    <div class="nav__lang" aria-label="Jezik">
+      <span class="nav__lang-item is-active" aria-current="true">SR</span>
+      <span class="nav__lang-sep" aria-hidden="true">·</span>
+      <a href="../../en/" class="nav__lang-item" hreflang="en">EN</a>
+    </div>
+
+    <a href="../../pages/kontakt.html" class="nav__cta" data-cursor="book">Zakaži poziv</a>
+
+    <button
+      class="nav__burger"
+      id="navBurger"
+      type="button"
+      aria-label="Otvori meni"
+      aria-expanded="false"
+      aria-controls="navMobile">
+      <span aria-hidden="true"></span>
+      <span aria-hidden="true"></span>
+      <span aria-hidden="true"></span>
+    </button>
+  </nav>
+
+  <nav class="nav__mobile" id="navMobile" aria-label="Mobilni meni" aria-hidden="true">
+    <a href="../../pages/usluge.html">Usluge</a>
+    <a href="../../pages/audit.html">Audit</a>
+    <a href="../../pages/radovi.html">Radovi</a>
+    <a href="../../pages/faq.html">FAQ</a>
+    <a href="../">Blog</a>
+    <a href="../../pages/kontakt.html">Kontakt</a>
+
+    <div class="nav__mobile-lang" aria-label="Jezik">
+      <span class="nav__lang-item is-active" aria-current="true">SR</span>
+      <span class="nav__lang-sep" aria-hidden="true">·</span>
+      <a href="../../en/" class="nav__lang-item" hreflang="en">EN</a>
+    </div>
+
+    <a href="../../pages/kontakt.html" class="nav__mobile-cta">Zakaži poziv →</a>
+  </nav>
+
+  <main>
+  <section class="p3-hero">
+    <div class="h3-wrap">
+      <p class="h3-kicker"><a href="../">Blog</a> · Zaštita sajta</p>
+      <h1>7 grešaka zbog kojih se <em>WordPress sajtovi</em> najčešće hakuju</h1>
+      <p class="b3-meta"><span><time datetime="2026-12-11">11. decembar 2026.</time></span><span>5 min čitanja</span><span>Studio One</span></p>
+    </div>
+  </section>
+  <article class="b3-article">
+    <div class="h3-wrap b3-layout">
+      <div class="b3-body">
+<p class="b3-lead">Zaštita WordPress sajta najčešće ne pada zbog genijalnog hakera, nego zbog nekoliko običnih grešaka. Napadači ne biraju Vašu firmu. Oni automatski pretražuju hiljade sajtova i ulaze tamo gde su vrata otvorena.</p>
+<p>WordPress je najrašireniji sistem za sajtove na svetu. Zato je i najčešća meta. Sam WordPress nije loš, ali sajt na njemu traži redovnu pažnju, a u malim firmama tu pažnju često niko nema u opisu posla.</p>
+<p>U našem pregledu 80 sajtova firmi iz Srbije i regiona našli smo kazino i slot spam na 35 sajtova. Skoro svaki od tih slučajeva počeo je od neke od grešaka sa ove liste.</p>
+<nav class="b3-toc b3-toc--inline" aria-label="Sadržaj članka">
+          <p>U ovom članku</p>
+          <ol>
+            <li><a href="#azuriranja">1. WordPress i dodaci se ne ažuriraju</a></li>
+            <li><a href="#napusteni-dodaci">2. Napušteni i piratski dodaci i teme</a></li>
+            <li><a href="#lozinke">3. Slabe i ponovljene lozinke</a></li>
+            <li><a href="#dva-koraka">4. Nema prijave u dva koraka</a></li>
+            <li><a href="#pristup">5. Previše ljudi ima administratorski pristup</a></li>
+            <li><a href="#backup">6. Backup ne postoji ili ne radi</a></li>
+            <li><a href="#niko-ne-prati">7. Niko ne prati šta se dešava na sajtu</a></li>
+            <li><a href="#sta-dalje">Šta da uradite ove nedelje</a></li>
+          </ol>
+        </nav>
+<h2 id="azuriranja">1. WordPress i dodaci se ne ažuriraju</h2>
+<p>Svako ažuriranje (nova verzija programa) često zatvara neku poznatu bezbednosnu rupu. Kad se rupa objavi, napadači odmah prave alate koji je traže po internetu. Sajt koji mesecima nije ažuriran za njih je lak plen.</p>
+<p>Problem je što ažuriranje ponekad pokvari nešto na sajtu. Zato ga ljudi odlažu. Rešenje nije da se ne ažurira, nego da se ažurira redovno, posle backup-a, i da neko odmah proveri da sajt radi.</p>
+<h2 id="napusteni-dodaci">2. Napušteni i piratski dodaci i teme</h2>
+<p>Dodaci (plugin-ovi) su mali programi koji sajtu dodaju funkcije, na primer kontakt formu ili galeriju. Svaki dodatak je novi kod na Vašem serveru. Ako ga autor više ne održava, rupe u njemu ostaju zauvek otvorene.</p>
+<p>Još gore su piratske, „besplatne” verzije plaćenih tema i dodataka. Takve kopije sa sumnjivih sajtova mogu već da sadrže skriven zlonameran kod. Sajt je tada zaražen od prvog dana. Više o tome pišemo u članku Stari dodaci (plugin-ovi): najveća rupa na WordPress sajtu.</p>
+<ul>
+<li>Obrišite dodatke koje ne koristite, ne samo da ih isključite.</li>
+<li>Proverite kad je svaki dodatak poslednji put ažuriran.</li>
+<li>Koristite samo dodatke iz zvaničnog WordPress kataloga ili od poznatih autora.</li>
+</ul>
+<h2 id="lozinke">3. Slabe i ponovljene lozinke</h2>
+<p>Napadači koriste programe koji isprobavaju hiljade lozinki na stranici za prijavu. Lozinke kao „Firma123” ili ime firme sa godinom padaju brzo. Korisničko ime „admin” im dodatno olakšava posao.</p>
+<p>Drugi problem je ista lozinka na više mesta. Kad procuri baza nekog drugog servisa, napadači tu lozinku probaju i na Vašem sajtu i mejlu. Kako da firma uvede jake lozinke bez muke, objasnili smo u članku o jakim lozinkama i menadžeru lozinki.</p>
+<h2 id="dva-koraka">4. Nema prijave u dva koraka</h2>
+<p>Prijava u dva koraka znači da osim lozinke treba i kod sa telefona. Čak i kad napadač sazna lozinku, bez tog koda ne može da uđe. To je jedna od najjeftinijih zaštita koje postoje.</p>
+<p>Na WordPress-u se uključuje preko dodatka, a na hostingu i mejlu obično u podešavanjima naloga. Ipak, u većini malih firmi nije uključena nigde. Kako se uključuje, piše u članku Prijava u dva koraka.</p>
+<h2 id="pristup">5. Previše ljudi ima administratorski pristup</h2>
+<p>Administrator na WordPress-u može sve: da doda korisnika, instalira dodatak ili obriše sajt. Često taj pristup imaju bivši zaposleni, stara agencija, frilenser od pre tri godine i rođak koji je „pomogao oko sajta”.</p>
+<p>Svaki od tih naloga je još jedna lozinka koja može da procuri. Napravite spisak svih korisnika i ostavite administratorska prava samo onima kojima su zaista potrebna. Ostalima dajte niža prava, na primer urednik.</p>
+<p class="b3-note"><strong>Nepoznat administrator je ozbiljan znak.</strong> Ako na spisku vidite korisnika kog niko ne prepoznaje, sajt je možda već hakovan. Ne brišite ga odmah, prvo zapišite ime i datum kad je napravljen.</p>
+<h2 id="backup">6. Backup ne postoji ili ne radi</h2>
+<p>Backup (rezervna kopija sajta) ne sprečava napad. Ali odlučuje da li ćete se oporaviti za nekoliko sati ili ćete sajt praviti iznova. Mnoge firme misle da hosting „sigurno čuva kopije”, a da to nikad nisu proverile.</p>
+<p>Česti problemi su kopija koja se čuva na istom serveru kao sajt, kopija bez baze podataka ili kopija koju niko nikad nije probao da vrati. Kako to da proverite, piše u članku Backup sajta.</p>
+<h2 id="niko-ne-prati">7. Niko ne prati šta se dešava na sajtu</h2>
+<p>Najskuplja greška je što hakovanje niko ne primeti. Napadači namerno ne diraju početnu stranu. Ubacuju spam stranice koje vidi Google, a Vi ih ne vidite. Na jednom sajtu iz našeg pregleda bilo je više od 37.000 spam stranica u mapi sajta, a vlasnik nije znao ništa.</p>
+<p>Zato neko mora redovno da gleda Google Search Console (besplatan Google-ov alat za praćenje sajta), spisak korisnika i rezultate pretrage za Vaš domen. Brzu proveru možete da uradite i sami, uz članak <a href="../hakovan-sajt-provera/">5 provera za 5 minuta</a>.</p>
+<h2 id="sta-dalje">Šta da uradite ove nedelje</h2>
+<p>Ne morate sve da rešite odjednom. Krenite od onoga što košta najmanje vremena, a zatvara najviše rupa.</p>
+<ol>
+<li>Proverite spisak korisnika i uklonite one koji tu ne treba da budu.</li>
+<li>Promenite administratorske lozinke i uključite prijavu u dva koraka.</li>
+<li>Obrišite dodatke i teme koje ne koristite.</li>
+<li>Proverite da li postoji backup i gde se čuva.</li>
+<li>Odredite jednu osobu ili firmu koja je zadužena za ažuriranja i praćenje.</li>
+</ol>
+<p>Ako ne znate ko je od toga zadužen kod Vas, to je već odgovor. Sajt bez odgovorne osobe pre ili kasnije postane nečiji tuđ sajt.</p>
+        <aside class="b3-box">
+          <h2>Ne znate ko ažurira Vaš sajt?</h2>
+          <p>Pošaljite nam adresu sajta. Besplatno proveravamo da li na njemu postoji neka od ovih sedam grešaka i javljamo Vam šta smo našli.</p>
+          <a href="../../pages/ciscenje-hakovanog-sajta.html#provera" class="h3-btn h3-btn--lime" data-cursor="book">Pošaljite adresu sajta →</a>
+        </aside>
+      </div>
+      <aside class="b3-side" aria-label="Sadržaj i besplatna provera">
+        <div class="b3-side__inner">
+          <nav class="b3-toc b3-toc--side" aria-label="Sadržaj članka">
+            <p>U ovom članku</p>
+            <ol>
+              <li><a href="#azuriranja">1. WordPress i dodaci se ne ažuriraju</a></li>
+              <li><a href="#napusteni-dodaci">2. Napušteni i piratski dodaci i teme</a></li>
+              <li><a href="#lozinke">3. Slabe i ponovljene lozinke</a></li>
+              <li><a href="#dva-koraka">4. Nema prijave u dva koraka</a></li>
+              <li><a href="#pristup">5. Previše ljudi ima administratorski pristup</a></li>
+              <li><a href="#backup">6. Backup ne postoji ili ne radi</a></li>
+              <li><a href="#niko-ne-prati">7. Niko ne prati šta se dešava na sajtu</a></li>
+              <li><a href="#sta-dalje">Šta da uradite ove nedelje</a></li>
+            </ol>
+          </nav>
+          <div class="b3-side__cta">
+            <p class="b3-side__title">Besplatna provera sajta</p>
+            <p>Pošaljite adresu. Javljamo Vam šta se vidi u Google-u, sa snimkom ekrana.</p>
+            <a href="../../pages/ciscenje-hakovanog-sajta.html#provera" class="h3-btn h3-btn--lime" data-cursor="book">Pošaljite adresu →</a>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </article>
+  <section class="p3-related"><div class="h3-wrap"><p class="h3-kicker">Pročitajte i</p><nav class="p3-chips" aria-label="Povezane strane"><a class="p3-chip" href="../hakovan-sajt-provera/">Kako da proverite da li je Vaš sajt hakovan</a><a class="p3-chip" href="../../pages/audit.html">Pregled sajta</a><a class="p3-chip" href="../../pages/usluge.html#redizajn">Redizajn i održavanje</a><a class="p3-chip" href="../">Svi članci</a></nav></div></section>
+  </main>
+
+  <!-- ── FOOTER ────────────────────────────── -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <div class="footer__brand-name"><span class="footer__brand-dot"></span>Studio One</div>
+          <p class="footer__brand-desc">
+            Studio za izradu, redizajn i razvoj sajtova za brendove koji žele ozbiljan online utisak i jasnu digitalnu osnovu.
+          </p>
+        </div>
+        <div>
+          <div class="footer__col-title">Usluge</div>
+          <ul class="footer__links">
+            <li><a href="../../pages/izrada-sajtova.html">Izrada sajtova</a></li>
+            <li><a href="../../pages/online-prodavnica.html">Online prodavnica</a></li>
+            <li><a href="../../pages/b2b-portal.html">B2B portal</a></li>
+            <li><a href="../../pages/usluge.html#redizajn">Redizajn i održavanje</a></li>
+            <li><a href="../../pages/koliko-kosta-izrada-sajta.html">Cene izrade sajta</a></li>
+            <li><a href="../../pages/ciscenje-hakovanog-sajta.html">Hakovan sajt</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer__col-title">Studio</div>
+          <ul class="footer__links">
+            <li><a href="../../pages/radovi.html">Radovi</a></li>
+            <li><a href="../">Blog</a></li>
+            <li><a href="../../pages/faq.html">FAQ</a></li>
+            <li><a href="../../pages/kontakt.html">Kontakt</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span class="footer__bottom-copy">© Studio One 2026</span>
+        <span class="footer__bottom-center">Međunarodno</span>
+        <div class="footer__lang">
+          <span class="footer__lang-item is-active" aria-current="true">SR</span>
+          <span class="footer__lang-sep">·</span>
+          <a href="../../en/" class="footer__lang-item">EN</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ── SCRIPTS ───────────────────────────── -->
+  <script src="../../js/cursor.js" defer></script>
+  <script src="../../js/nav.js" defer></script>
+  <script src="../../js/reveal.js" defer></script>
+  <script src="../../js/motion.js" defer></script>
+  <script src="../../js/blog.js" defer></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      if (typeof initCursor === 'function') initCursor();
+      if (typeof initNav    === 'function') initNav();
+      if (typeof initReveal === 'function') initReveal();
+    });
+  </script>
+
+</body>
+</html>
