@@ -17,7 +17,7 @@
       { id: 'rab', n: 'Cene i rabati po kupcu', d: 'Svaki kupac vidi svoju cenu. Rabati se mogu izvesti iz postojećih faktura.', p: 700, m: 10, on: 1 },
       { id: 'odo', n: 'Odobravanje promena cena', d: 'Komercijalista predlaže, vlasnik odobrava, sve ostaje u istoriji.', p: 300, m: 0 },
       { id: 'vpc', n: 'Priprema VP cenovnika', d: 'Novi cenovnik se sprema i proverava pre nego što važi.', p: 400, m: 0 },
-      { id: 'pre', n: 'Preporuke i lista „Za razgovor”', d: 'Komercijalista vidi ko je prestao da uzima robu i šta kupcu nedostaje.', p: 500, m: 10 },
+      { id: 'pre', n: 'Podsetnici, preporuke i lista „Za razgovor”', d: 'Kupac dobija mejl kada prođe njegovo uobičajeno vreme za poručivanje artikla. Komercijalista vidi ko je prestao da uzima robu.', p: 500, m: 10 },
       { id: 'uime', n: 'Komercijalista poručuje u ime kupca', d: 'Porudžbina sa terena ide pravo u kancelariju.', p: 300, m: 0 }
     ]},
     { g: 'Naplata', items: [

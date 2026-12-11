@@ -289,3 +289,15 @@
 /* Četiri stavke: jedan red na računaru, dva para na tabletu. */
 @media (min-width: 640px) { .p3-extra__grid:has(> li:nth-child(4):last-child) { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (min-width: 1100px) { .p3-extra__grid:has(> li:nth-child(4):last-child) { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+
+/* ── Iskustvo klijenta (B2B portal) ───────── */
+.p3-quote { padding: clamp(56px, 7vw, 112px) 0; background: var(--paper-2, #efece6); border-block: 1px solid var(--line); }
+.p3-quote__grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(28px, 4vw, 64px); align-items: start; }
+.p3-quote__list { list-style: none; margin: 24px 0 0; padding: 0; display: grid; gap: 12px; }
+.p3-quote__list li { padding: 14px 16px; border-radius: 14px; background: #fff; box-shadow: 0 0 0 1px var(--line); font-size: 16px; line-height: 1.5; }
+.p3-quote__card { margin: 0; padding: clamp(24px, 3vw, 40px); border-radius: 20px; background: var(--ink); color: var(--paper); }
+.p3-quote__card blockquote { margin: 0; }
+.p3-quote__card blockquote p { font-family: var(--font-serif); font-weight: 300; font-size: clamp(19px, 1.6vw, 23px); line-height: 1.45; margin: 0 0 18px; }
+.p3-quote__card figcaption { display: flex; flex-direction: column; gap: 2px; padding-top: 16px; border-top: 1px solid rgba(246, 243, 238, .16); font-size: 15px; }
+.p3-quote__card figcaption span { color: rgba(246, 243, 238, .7); }
+@media (max-width: 900px) { .p3-quote__grid { grid-template-columns: minmax(0, 1fr); } }
