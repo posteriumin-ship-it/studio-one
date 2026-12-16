@@ -16,7 +16,7 @@
 (function initAnalyticsBootstrap() {
   var config = {
     provider: 'ga4',
-    measurementId: 'REPLACE_WITH_GA4_MEASUREMENT_ID',
+    measurementId: 'G-93HKYCGNWW',
     scriptSrc: 'https://www.googletagmanager.com/gtag/js'
   };
 
