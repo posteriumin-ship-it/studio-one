@@ -34,16 +34,74 @@
   if (isLocalhost || hasPlaceholderId || !config.scriptSrc) return;
   if (document.querySelector('script[data-studio-one-analytics="ga4"]')) return;
 
-  var script = document.createElement('script');
-  script.defer = true;
-  script.src = config.scriptSrc + '?id=' + encodeURIComponent(config.measurementId);
-  script.setAttribute('data-studio-one-analytics', 'ga4');
-  document.head.appendChild(script);
+  /* Analytics se učitava tek posle pristanka. Izbor se pamti u localStorage. */
+  var KEY = 'so-analytics-consent';
+  var loaded = false;
+  var isEN = (document.documentElement.lang || '').toLowerCase().indexOf('en') === 0;
 
-  window.dataLayer = window.dataLayer || [];
-  window.gtag = window.gtag || function gtag(){ window.dataLayer.push(arguments); };
-  window.gtag('js', new Date());
-  window.gtag('config', config.measurementId);
+  function readChoice() { try { return window.localStorage.getItem(KEY); } catch (e) { return null; } }
+  function saveChoice(v) { try { window.localStorage.setItem(KEY, v); } catch (e) {} }
+
+  function loadAnalytics() {
+    window['ga-disable-' + config.measurementId] = false;
+    if (loaded) return;
+    loaded = true;
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = window.gtag || function gtag(){ window.dataLayer.push(arguments); };
+    window.gtag('js', new Date());
+    window.gtag('config', config.measurementId);
+    var script = document.createElement('script');
+    script.async = true;
+    script.src = config.scriptSrc + '?id=' + encodeURIComponent(config.measurementId);
+    script.setAttribute('data-studio-one-analytics', 'ga4');
+    document.head.appendChild(script);
+  }
+
+  function stopAnalytics() {
+    window['ga-disable-' + config.measurementId] = true;
+    document.cookie.split(';').forEach(function(c) {
+      var name = c.split('=')[0].trim();
+      if (name.indexOf('_ga') !== 0) return;
+      var end = '=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/';
+      document.cookie = name + end;
+      document.cookie = name + end + '; domain=.' + host.replace(/^www\./, '');
+    });
+  }
+
+  function showBanner() {
+    if (document.getElementById('cookieBar')) return;
+    var bar = document.createElement('div');
+    bar.className = 'cookie-bar';
+    bar.id = 'cookieBar';
+    bar.setAttribute('role', 'region');
+    bar.setAttribute('aria-label', isEN ? 'Cookies' : 'Kolačići');
+    bar.innerHTML =
+      '<p>' + (isEN
+        ? 'May we use Google Analytics cookies to see which pages help visitors? '
+        : 'Da li smemo da koristimo Google Analytics kolačiće, da vidimo koje stranice pomažu posetiocima? ') +
+      '<a href="/pages/privatnost.html">' + (isEN ? 'Privacy (in Serbian)' : 'Privatnost') + '</a></p>' +
+      '<div class="cookie-bar__btns">' +
+      '<button type="button" data-consent="no">' + (isEN ? 'Decline' : 'Odbijam') + '</button>' +
+      '<button type="button" data-consent="yes">' + (isEN ? 'Accept' : 'Prihvatam') + '</button></div>';
+    bar.addEventListener('click', function(e) {
+      var v = e.target.getAttribute && e.target.getAttribute('data-consent');
+      if (!v) return;
+      saveChoice(v);
+      if (v === 'yes') loadAnalytics(); else stopAnalytics();
+      bar.remove();
+    });
+    document.body.appendChild(bar);
+  }
+
+  if (readChoice() === 'yes') loadAnalytics();
+
+  document.addEventListener('DOMContentLoaded', function() {
+    if (!readChoice()) showBanner();
+    document.querySelectorAll('[data-cookie-settings]').forEach(function(b) {
+      b.hidden = false;
+      b.addEventListener('click', showBanner);
+    });
+  });
 })();
 
 var CTA_TRACKING_SELECTOR = [

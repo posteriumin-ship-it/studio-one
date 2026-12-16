@@ -209,3 +209,12 @@ body[data-dark-hero] .nav:not(.is-scrolled) {
     transition: none !important;
   }
 }
+
+/* ── Pristanak za kolačiće (js/nav.js) ─────── */
+.cookie-bar { position: fixed; left: 16px; bottom: 16px; z-index: 900; width: min(420px, calc(100vw - 32px)); padding: 18px 20px; border-radius: 16px; background: var(--ink, #0a0a0a); color: var(--paper, #f6f3ee); box-shadow: 0 12px 40px rgba(0,0,0,.28); font-size: 15px; line-height: 1.5; }
+.cookie-bar p { margin: 0 0 14px; color: inherit; }
+.cookie-bar a { color: inherit; text-decoration: underline; }
+.cookie-bar__btns { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.cookie-bar button { min-height: 44px; border-radius: 999px; border: 1px solid rgba(246,243,238,.45); background: transparent; color: inherit; font: inherit; font-weight: 500; cursor: pointer; }
+.cookie-bar button:hover { background: rgba(246,243,238,.12); }
+.cookie-bar button:focus-visible { outline: 2px solid var(--accent, #c3f73a); outline-offset: 2px; }
