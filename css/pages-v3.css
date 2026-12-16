@@ -262,6 +262,7 @@
 .k3-box--dark p { margin: 0; font-size: 15px; line-height: 1.55; color: #D9D4C9; }
 .k3-box--dark .h3-btn { align-self: flex-start; min-height: 48px; }
 .k3-small { margin: 0; padding-inline: 8px; font-size: 14px; color: var(--text-3); }
+.k3-small a { color: var(--ink); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
 
 @media (max-width: 1000px) {
   .page-kontakt .kontakt-main__inner { grid-template-columns: minmax(0, 1fr); }
