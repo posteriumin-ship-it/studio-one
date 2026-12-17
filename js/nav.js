@@ -250,3 +250,36 @@ function initNav() {
     });
   });
 }
+
+/* ── Izvor upita sa oglasa ────────────────────────────────
+   Link iz oglasa nosi ?izvor=google-... Oznaka se prenosi kroz
+   adresu do forme i stiže u mejlu uz upit. Ništa se ne pamti u
+   pregledaču, a Google-ov identifikator klika se ne šalje dalje. */
+(function () {
+  var params;
+  try { params = new URLSearchParams(window.location.search); } catch (e) { return; }
+  var izvor = params.get('izvor') || '';
+  if (!/^[a-z0-9-]{1,40}$/.test(izvor)) izvor = params.has('gclid') ? 'google-oglas' : '';
+  if (!izvor) return;
+
+  var form = document.getElementById('kontaktForm');
+  if (form && !form.querySelector('[name="izvor"]')) {
+    var polje = document.createElement('input');
+    polje.type = 'hidden';
+    polje.name = 'izvor';
+    polje.value = izvor;
+    form.appendChild(polje);
+  }
+
+  function oznaci(e) {
+    var a = e.target.closest && e.target.closest('a[href]');
+    if (!a || a.getAttribute('href').charAt(0) === '#') return;
+    var url;
+    try { url = new URL(a.href); } catch (err) { return; }
+    if (url.origin !== window.location.origin || url.searchParams.has('izvor')) return;
+    url.searchParams.set('izvor', izvor);
+    a.href = url.href;
+  }
+  document.addEventListener('click', oznaci, true);
+  document.addEventListener('auxclick', oznaci, true);
+})();
