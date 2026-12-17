@@ -65,8 +65,11 @@ function initRadovi() {
     {
       // B2B portal za distributere — javni demo sa izmišljenom firmom (Nova Distribucija).
       name: 'Studio One sistem',
+      name_en: 'Studio One system',
       domain: 'demo.studio-one.rs',
+      domain_en: 'demo-us.studio-one.rs',
       url: 'https://demo.studio-one.rs/demo',
+      url_en: 'https://demo-us.studio-one.rs/demo',
       type: 'B2B portal za distributere',
       type_en: 'B2B portal for distributors',
       description: 'Sajt, katalog i B2B portal za veleprodaju: kupci vide svoje cene i lager i šalju porudžbine, a vlasnik i komercijalisti prate promet, dugovanja i zahteve na jednom mestu.',
@@ -76,7 +79,7 @@ function initRadovi() {
       focus: 'Demo je izmišljena firma sa 15 kupaca i tri meseca prometa. Uđite kao kupac, vlasnik, komercijalista ili kancelarija, bez lozinke.',
       focus_en: 'The demo is a fictional company with 15 customers and three months of sales. Enter as a customer, owner, sales rep or office, no password needed.',
       services: ['Cene po kupcu', 'Porudžbine', 'Dugovanja i limiti', 'Analitika prometa', 'Veza sa ERP-om'],
-      services_en: ['Per-customer pricing', 'Ordering', 'Debts and limits', 'Sales analytics', 'ERP link'],
+      services_en: ['Per-customer pricing', 'Ordering', 'Debts and limits', 'Sales analytics', 'ERP and Excel data'],
       cta: 'Isprobajte demo',
       cta_en: 'Try the demo',
       state: 'Demo',
@@ -84,6 +87,7 @@ function initRadovi() {
       preview: {
         type: 'image',
         src: 'studio-one-sistem.webp',
+        src_en: 'studio-one-system-us.webp',
         ratio: '1600 / 920',
         accent: '#2F7DF6',
         glow: 'rgba(47, 125, 246, 0.16)',
@@ -298,40 +302,43 @@ function initRadovi() {
   function renderProject(project, index) {
     var preview = project.preview || {};
     var services = getLocalized(project, 'services') || [];
+    var url = getLocalized(project, 'url');
+    var domain = getLocalized(project, 'domain');
+    var name = getLocalized(project, 'name');
     var isDemo = project.name === 'Studio One sistem';
     var wide = index < 2;
     var cls = 'w3-card reveal' + (wide ? ' w3-card--wide' : ' reveal-d' + ((index % 2) + 1)) + (isDemo ? ' w3-card--dark' : '');
     var state = (isEN ? project.state_en : project.state) || UI.live;
-    var cta = (isEN ? project.cta_en : project.cta) || (T.open + project.domain);
+    var cta = (isEN ? project.cta_en : project.cta) || (T.open + domain);
     var loading = index < 2 ? 'eager' : 'lazy';
 
     var roles = '';
     if (isDemo) {
       roles = '<div class="w3-roles">' + T.roles.map(function(r) {
-        return '<a href="' + project.url + '" target="_blank" rel="noopener">' + T.enter + r[0] + ' →</a>';
+        return '<a href="' + url + '" target="_blank" rel="noopener">' + T.enter + r[0] + ' →</a>';
       }).join('') + '</div>';
     }
 
     return (
       '<article class="' + cls + '" data-cat="' + (CATS[project.name] || []).join(' ') + '">' +
-        '<a class="w3-shot" href="' + project.url + '" target="_blank" rel="noopener" aria-label="' + UI.openProject + project.name + '" data-cursor="view">' +
-          '<span class="w3-bar" aria-hidden="true"><i></i><i></i><i></i><span>' + project.domain + '</span><em>' + state + '</em></span>' +
+        '<a class="w3-shot" href="' + url + '" target="_blank" rel="noopener" aria-label="' + UI.openProject + name + '" data-cursor="view">' +
+          '<span class="w3-bar" aria-hidden="true"><i></i><i></i><i></i><span>' + domain + '</span><em>' + state + '</em></span>' +
           '<span class="w3-view">' +
-            '<img src="' + assetBase + preview.src + '" alt="' + project.name + ' — ' + UI.previewLabel.toLowerCase() + '" width="1200" loading="' + loading + '" decoding="async">' +
+            '<img src="' + assetBase + getLocalized(preview, 'src') + '" alt="' + name + ' — ' + UI.previewLabel.toLowerCase() + '" width="1200" loading="' + loading + '" decoding="async">' +
             '<span class="w3-view__hint" aria-hidden="true">' + T.hint + '</span>' +
           '</span>' +
         '</a>' +
         '<div class="w3-body">' +
           '<p class="w3-meta">' + getLocalized(project, 'type') + ' · ' + getLocalized(project, 'industry') + '</p>' +
-          '<h3 class="w3-name">' + project.name + '</h3>' +
+          '<h3 class="w3-name">' + name + '</h3>' +
           '<p class="w3-text">' + getLocalized(project, 'description') + '</p>' +
           (wide ? '<p class="w3-focus"><b>' + T.focus + '</b>' + getLocalized(project, 'focus') + '</p>' : '') +
           '<ul class="h3-tags">' + services.map(function(s) { return '<li>' + s + '</li>'; }).join('') + '</ul>' +
           roles +
           '<div class="w3-actions">' +
             (isDemo
-              ? '<a href="' + project.url + '" class="h3-btn h3-btn--lime" target="_blank" rel="noopener">' + cta + ' →</a>'
-              : '<a href="' + project.url + '" class="h3-link" target="_blank" rel="noopener" data-cursor="view">' + cta + ' →</a>') +
+              ? '<a href="' + url + '" class="h3-btn h3-btn--lime" target="_blank" rel="noopener">' + cta + ' →</a>'
+              : '<a href="' + url + '" class="h3-link" target="_blank" rel="noopener" data-cursor="view">' + cta + ' →</a>') +
           '</div>' +
         '</div>' +
       '</article>'
