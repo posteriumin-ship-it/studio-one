@@ -78,15 +78,15 @@
     'REPLACE_WITH_EN_FORM_ID'
   ];
   var PACKAGE_OPTIONS = isEN ? {
-    starter: { label: 'One Page / Starter (from €490)', budgetId: 'b-start' },
-    'one-page-starter': { label: 'One Page / Starter (from €490)', budgetId: 'b-start' },
-    business: { label: 'Business Website (from €890)', budgetId: 'b-business' },
-    'business-website': { label: 'Business Website (from €890)', budgetId: 'b-business' },
-    growth: { label: 'Growth Website (from €1,490)', budgetId: 'b-mid' },
-    'growth-website': { label: 'Growth Website (from €1,490)', budgetId: 'b-mid' },
-    signature: { label: 'Signature / Custom (from €2,490)', budgetId: 'b-premium' },
-    custom: { label: 'Signature / Custom (from €2,490)', budgetId: 'b-premium' },
-    'signature-custom': { label: 'Signature / Custom (from €2,490)', budgetId: 'b-premium' }
+    starter: { label: 'One Page / Starter (from $550)', budgetId: 'b-start' },
+    'one-page-starter': { label: 'One Page / Starter (from $550)', budgetId: 'b-start' },
+    business: { label: 'Business Website (from $990)', budgetId: 'b-business' },
+    'business-website': { label: 'Business Website (from $990)', budgetId: 'b-business' },
+    growth: { label: 'Growth Website (from $1,690)', budgetId: 'b-mid' },
+    'growth-website': { label: 'Growth Website (from $1,690)', budgetId: 'b-mid' },
+    signature: { label: 'Signature / Custom (from $2,790)', budgetId: 'b-premium' },
+    custom: { label: 'Signature / Custom (from $2,790)', budgetId: 'b-premium' },
+    'signature-custom': { label: 'Signature / Custom (from $2,790)', budgetId: 'b-premium' }
   } : {
     starter: { label: 'One Page / Starter (od 490 €)', budgetId: 'b-start' },
     'one-page-starter': { label: 'One Page / Starter (od 490 €)', budgetId: 'b-start' },

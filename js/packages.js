@@ -220,7 +220,7 @@ var PKG_DATA_EN = {
       slug: 'starter',
       tagline: 'For a clear first web presence without unnecessary scope expansion.',
       bestFor: 'a landing page or smaller website with a clear message and CTA logic',
-      pricePrefix: 'from', priceValue: '€490', priceNote: 'Starting point per project',
+      pricePrefix: 'from', priceValue: '$550', priceNote: 'Starting point per project',
       featured: false,
       features: [
         'One page or smaller starter website',
@@ -236,7 +236,7 @@ var PKG_DATA_EN = {
       slug: 'business',
       tagline: 'The main choice for a serious business site and a clearer inquiry flow.',
       bestFor: 'businesses that need a professional multi-page website with stronger structure',
-      pricePrefix: 'from', priceValue: '€890', priceNote: 'Starting point per project',
+      pricePrefix: 'from', priceValue: '$990', priceNote: 'Starting point per project',
       featured: true,
       features: [
         'Multi-page business website',
@@ -252,7 +252,7 @@ var PKG_DATA_EN = {
       slug: 'growth',
       tagline: 'For greater scope, deeper structure and a more serious presence.',
       bestFor: 'businesses with more content, integrations and more complex user flows',
-      pricePrefix: 'from', priceValue: '€1,490', priceNote: 'Starting point per project',
+      pricePrefix: 'from', priceValue: '$1,690', priceNote: 'Starting point per project',
       featured: false,
       features: [
         'Deeper website structure',
@@ -268,7 +268,7 @@ var PKG_DATA_EN = {
       slug: 'signature',
       tagline: 'For premium scope, more complex structure and a tailored collaboration model.',
       bestFor: 'brands that need a stronger premium presence or custom functional scope',
-      pricePrefix: 'from', priceValue: '€2,490', priceNote: 'Starting point per project',
+      pricePrefix: 'from', priceValue: '$2,790', priceNote: 'Starting point per project',
       featured: false,
       features: [
         'Business and competitor analysis',
@@ -285,7 +285,7 @@ var PKG_DATA_EN = {
       num: '01', name: 'Presence',
       tagline: 'For a clean and active presence.',
       bestFor: 'a clean, consistent monthly presence',
-      price: 'From €230 / mo.', priceNote: 'Monthly collaboration',
+      price: 'From $250 / mo.', priceNote: 'Monthly collaboration',
       featured: false,
       features: [
         '6–8 posts per month',
@@ -300,7 +300,7 @@ var PKG_DATA_EN = {
       num: '02', name: 'Grow',
       tagline: 'For growth and higher quality content.',
       bestFor: 'brands in an active growth phase',
-      price: 'From €490 / mo.', priceNote: 'Monthly collaboration',
+      price: 'From $550 / mo.', priceNote: 'Monthly collaboration',
       featured: true,
       features: [
         '9–12 posts per month',
@@ -315,7 +315,7 @@ var PKG_DATA_EN = {
       num: '03', name: 'Authority',
       tagline: 'For a stronger identity and greater continuity.',
       bestFor: 'authority building and community',
-      price: 'From €690 / mo.', priceNote: 'Monthly collaboration',
+      price: 'From $750 / mo.', priceNote: 'Monthly collaboration',
       featured: false,
       features: [
         '12–16 posts per month',
@@ -347,7 +347,7 @@ var PKG_DATA_EN = {
       num: '01', name: 'Boost',
       tagline: 'For initial testing.',
       bestFor: 'initial audience and messaging tests',
-      price: 'Meta/TikTok from €290', priceNote: 'Google Ads from €320 / mo.',
+      price: 'Meta/TikTok from $320', priceNote: 'Google Ads from $350 / mo.',
       featured: false,
       features: [
         'Account setup and connection',
@@ -362,7 +362,7 @@ var PKG_DATA_EN = {
       num: '02', name: 'Performance',
       tagline: 'For more active campaign management.',
       bestFor: 'campaigns that need active management',
-      price: 'Meta/TikTok from €490', priceNote: 'Google Ads from €550 / mo.',
+      price: 'Meta/TikTok from $550', priceNote: 'Google Ads from $590 / mo.',
       featured: true,
       features: [
         'Multiple parallel tests',
@@ -377,7 +377,7 @@ var PKG_DATA_EN = {
       num: '03', name: 'Scale',
       tagline: 'For a serious ads system.',
       bestFor: 'a serious ads system aimed at scaling',
-      price: 'From €790 / mo.', priceNote: '2 channels of choice',
+      price: 'From $850 / mo.', priceNote: '2 channels of choice',
       featured: false,
       features: [
         '2 channels of choice',
