@@ -52,6 +52,7 @@ def head(title, desc, url, prefix, ld, og_type="website"):
   <link rel="stylesheet" href="{prefix}css/pages-v3.css">
   <link rel="stylesheet" href="{prefix}css/blog.css">
   <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
+  <script defer src="/_vercel/insights/script.js"></script>
 </head>
 <body class="page-usluge page-blog lang-sr">
 """
