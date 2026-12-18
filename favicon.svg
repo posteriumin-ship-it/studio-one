@@ -1,3 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Studio One favicon">
-  <circle cx="32" cy="32" r="12" fill="#C3F73A"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Studio One">
+  <rect width="64" height="64" rx="14" fill="#0b0b0b"/>
+  <path fill="#fff" transform="translate(23.4 53) scale(.0345 -.0345)" d="M367 884V55Q367 42 372.5 34.0Q378 26 391 24L446 14Q452 14 454.0 11.5Q456 9 456 6Q456 4 454.0 2.0Q452 0 448 0H45Q42 0 39.5 2.0Q37 4 37 6Q37 9 39.0 10.5Q41 12 47 13L104 24Q117 26 122.5 34.0Q128 42 128 54V785Q128 791 125.0 794.5Q122 798 115 798H50Q45 798 43.0 800.0Q41 802 41 805Q41 808 43.5 809.5Q46 811 49 812L336 892Q345 895 348.5 895.5Q352 896 356 896Q361 896 364.0 892.5Q367 889 367 884Z"/>
+  <circle cx="32" cy="14" r="6.5" fill="#C3F73A"/>
 </svg>

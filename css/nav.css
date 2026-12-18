@@ -218,3 +218,16 @@ body[data-dark-hero] .nav:not(.is-scrolled) {
 .cookie-bar button { min-height: 44px; border-radius: 999px; border: 1px solid rgba(246,243,238,.45); background: transparent; color: inherit; font: inherit; font-weight: 500; cursor: pointer; }
 .cookie-bar button:hover { background: rgba(246,243,238,.12); }
 .cookie-bar button:focus-visible { outline: 2px solid var(--accent, #c3f73a); outline-offset: 2px; }
+
+/* Logo (18.12.2026): zelena tačka je tačka na „i” u „Studio” (nav i futer) */
+.logo-mark { white-space: nowrap; }
+.logo-i { position: relative; margin-left: .04em; }
+.logo-i__dot {
+  position: absolute; left: 50%; top: .3em;
+  width: .2em; height: .2em; margin-left: -.085em;
+  border-radius: 50%; background: var(--accent);
+}
+.logo-sr {
+  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+}

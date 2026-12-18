@@ -363,3 +363,5 @@
   .footer__links a:hover { color: var(--bone); }
   .footer__lang-item:hover { opacity: .7; }
 }
+
+.footer__brand-addr { font-style: normal; font-size: 13px; line-height: 1.6; opacity: .55; margin-top: 16px; }
