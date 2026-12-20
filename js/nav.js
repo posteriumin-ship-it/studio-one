@@ -253,7 +253,8 @@ function initNav() {
 
 /* ── Izvor upita sa oglasa ────────────────────────────────
    Link iz oglasa nosi ?izvor=google-... Oznaka se prenosi kroz
-   adresu do forme i stiže u mejlu uz upit. Ništa se ne pamti u
+   adresu do forme i stiže u mejlu uz upit, a do demo portala
+   ide kao ?f=, jer tako demo beleži odakle je poseta. Ništa se ne pamti u
    pregledaču, a Google-ov identifikator klika se ne šalje dalje. */
 (function () {
   var params;
@@ -276,6 +277,11 @@ function initNav() {
     if (!a || a.getAttribute('href').charAt(0) === '#') return;
     var url;
     try { url = new URL(a.href); } catch (err) { return; }
+    if (/^demo(-us)?\.studio-one\.rs$/.test(url.hostname)) {
+      url.searchParams.set('f', izvor);
+      a.href = url.href;
+      return;
+    }
     if (url.origin !== window.location.origin || url.searchParams.has('izvor')) return;
     url.searchParams.set('izvor', izvor);
     a.href = url.href;
