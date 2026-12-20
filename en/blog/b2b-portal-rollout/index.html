@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>How to launch a B2B portal in four steps | Studio One</title>
+  <meta name="description" content="A four-step rollout for a B2B ordering portal: clean up the data, set prices and roles, pilot with a few customers, then invite the rest." />
+  <link rel="canonical" href="https://www.studio-one.rs/en/blog/b2b-portal-rollout/" />
+  <meta property="og:title" content="How to launch a B2B portal in four steps | Studio One" />
+  <meta property="og:description" content="A four-step rollout for a B2B ordering portal: clean up the data, set prices and roles, pilot with a few customers, then invite the rest." />
+  <meta property="og:url" content="https://www.studio-one.rs/en/blog/b2b-portal-rollout/" />
+  <meta property="og:type" content="article" />
+  <meta property="og:image" content="https://www.studio-one.rs/assets/og/studio-one-en.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Studio One — websites, online stores and B2B portals" />
+  <meta property="og:site_name" content="Studio One" />
+  <meta property="og:locale" content="en_US" />
+  <meta name="twitter:image" content="https://www.studio-one.rs/assets/og/studio-one-en.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="How to launch a B2B portal in four steps | Studio One" />
+  <meta name="twitter:description" content="A four-step rollout for a B2B ordering portal: clean up the data, set prices and roles, pilot with a few customers, then invite the rest." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,ital,wght@9..144,0,300;9..144,0,400;9..144,1,300;9..144,1,400&family=Inter+Tight:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+
+  <link rel="stylesheet" href="/css/tokens.css">
+  <link rel="stylesheet" href="/css/base.css">
+  <link rel="stylesheet" href="/css/animations.css">
+  <link rel="stylesheet" href="/css/nav.css">
+  <link rel="stylesheet" href="/css/misc.css">
+  <link rel="stylesheet" href="/css/responsive.css">
+  <link rel="stylesheet" href="/css/v3.css">
+  <link rel="stylesheet" href="/css/home-v3.css">
+  <link rel="stylesheet" href="/css/pages-v3.css">
+  <link rel="stylesheet" href="/css/blog.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Studio One", "item": "https://www.studio-one.rs/en/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.studio-one.rs/en/blog/"}, {"@type": "ListItem", "position": 3, "name": "How to launch a B2B portal without stopping the business", "item": "https://www.studio-one.rs/en/blog/b2b-portal-rollout/"}]}, {"@type": "BlogPosting", "headline": "How to launch a B2B portal without stopping the business", "description": "A four-step rollout for a B2B ordering portal: clean up the data, set prices and roles, pilot with a few customers, then invite the rest.", "datePublished": "2026-12-20", "dateModified": "2026-12-20", "inLanguage": "en", "mainEntityOfPage": "https://www.studio-one.rs/en/blog/b2b-portal-rollout/", "image": "https://www.studio-one.rs/assets/og/studio-one-en.jpg", "author": {"@type": "Organization", "name": "Studio One", "url": "https://www.studio-one.rs/en/"}, "publisher": {"@type": "Organization", "name": "Studio One", "url": "https://www.studio-one.rs/en/"}}]}</script>
+  <script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body class="page-usluge lang-en page-blog">
+
+  <!-- ── CURSOR ─────────────────────────────── -->
+  <div class="c-ring" id="cRing"></div>
+  <div class="c-dot"  id="cDot"></div>
+
+  <!-- ── NAVIGATION ────────────────────────── -->
+  <nav class="nav" id="nav" aria-label="Main navigation">
+    <a href="/en/" class="nav__logo" aria-label="Studio One — home">
+      <span class="logo-mark" aria-hidden="true">Stud<span class="logo-i">ı<span class="logo-i__dot"></span></span>o One</span><span class="logo-sr">Studio One</span>
+    </a>
+
+    <div class="nav__links">
+      <a href="/en/pages/services.html">Services</a>
+      <a href="/en/pages/work.html">Work</a>
+      <a href="/en/pages/faq.html">FAQ</a>
+      <a href="/en/blog/" class="nav__link--active">Blog</a>
+      <a href="/en/pages/contact.html">Contact</a>
+    </div>
+
+    <div class="nav__lang" aria-label="Language">
+      <a href="/blog/" class="nav__lang-item" hreflang="sr">SR</a>
+      <span class="nav__lang-sep" aria-hidden="true">·</span>
+      <span class="nav__lang-item is-active" aria-current="true">EN</span>
+    </div>
+
+    <a href="/en/pages/contact.html" class="nav__cta" data-cursor="book">Book a call</a>
+
+    <button
+      class="nav__burger"
+      id="navBurger"
+      type="button"
+      aria-label="Open menu"
+      aria-expanded="false"
+      aria-controls="navMobile">
+      <span aria-hidden="true"></span>
+      <span aria-hidden="true"></span>
+      <span aria-hidden="true"></span>
+    </button>
+  </nav>
+
+  <nav class="nav__mobile" id="navMobile" aria-label="Mobile menu" aria-hidden="true">
+    <a href="/en/pages/services.html">Services</a>
+    <a href="/en/pages/work.html">Work</a>
+    <a href="/en/pages/faq.html">FAQ</a>
+    <a href="/en/blog/">Blog</a>
+    <a href="/en/pages/contact.html">Contact</a>
+
+    <div class="nav__mobile-lang" aria-label="Language">
+      <a href="/blog/" class="nav__lang-item" hreflang="sr">SR</a>
+      <span class="nav__lang-sep" aria-hidden="true">·</span>
+      <span class="nav__lang-item is-active" aria-current="true">EN</span>
+    </div>
+
+    <a href="/en/pages/contact.html" class="nav__mobile-cta">Book a call →</a>
+  </nav>
+
+  <!-- ── PAGE HERO ─────────────────────────── -->
+  <main>
+  <section class="p3-hero">
+    <div class="h3-wrap">
+      <p class="h3-kicker"><a href="/en/blog/">Blog</a> · Getting started</p>
+      <h1>How to launch a B2B portal <em>without stopping the business</em></h1>
+      <p class="b3-meta"><span><time datetime="2026-12-20">December 20, 2026</time></span><span>3 min read</span><span>Studio One</span></p>
+    </div>
+  </section>
+  <article class="b3-article">
+    <div class="h3-wrap b3-layout">
+      <div class="b3-body">
+        <p class="b3-lead">The riskiest way to launch a portal is to invite every customer on the same morning. If one price is wrong, everyone sees it.</p>
+        <p>This is the order we follow. You can use it with any vendor.</p>
+        <nav class="b3-toc b3-toc--inline" aria-label="Contents"><p>In this article</p><ol><li><a href="#step-1-data">Step 1: Data</a></li><li><a href="#step-2-setup">Step 2: Setup</a></li><li><a href="#step-3-pilot">Step 3: Pilot</a></li><li><a href="#step-4-everyone-else">Step 4: Everyone else</a></li><li><a href="#what-stays-the-same">What stays the same</a></li><li><a href="#how-long-does-it-take">How long does it take?</a></li><li><a href="#how-do-you-know-it-worked">How do you know it worked?</a></li></ol></nav>
+        <h2 id="step-1-data">Step 1: Data</h2>
+        <p>Collect four lists: products, price lists, customers and discounts. Take them from your system’s exports or from Excel.</p>
+        <p>You will find problems, and that is normal. The same item under two numbers, or a customer who closed three years ago. Maybe a discount nobody remembers approving. Fix what customers will see first, and leave the rest for later.</p>
+        <p>Pick one person who decides when two lists disagree. Without that person, this step can take longer than all the others together.</p>
+        <h2 id="step-2-setup">Step 2: Setup</h2>
+        <p>Now the rules go in: prices per customer, credit limits, and who sees what.</p>
+        <p>An owner needs different screens than a warehouse. A sales rep should see their own customers. Decide this on paper before anyone clicks anything.</p>
+        <p>Then test prices with real invoices. Take ten recent ones from different customers and check that the portal shows the same price. If one is off, find out why before you go on. It is usually a rule that applies to more than one customer.</p>
+        <h2 id="step-3-pilot">Step 3: Pilot</h2>
+        <p>Choose a few customers, and don’t pick only the friendly ones. A good mix is:</p>
+        <ul><li>one who orders every week</li><li>one who complains about everything</li><li>one who doesn’t like computers</li></ul>
+        <p>Let them place real orders. Don’t explain much. Where they stop and call you is where the portal needs work.</p>
+        <p>Keep taking their calls during the pilot. You are testing the portal, not the customers.</p>
+        <h2 id="step-4-everyone-else">Step 4: Everyone else</h2>
+        <p>Invite the rest in groups, so the office can keep up with questions. Send a short guide with each invitation: how to sign in, how to find an item, how to send an order. One page is enough.</p>
+        <p>Have sales reps show it on their next visit. A customer who sends one order together with a rep is more likely to send the second one alone.</p>
+        <h2 id="what-stays-the-same">What stays the same</h2>
+        <p>Your accounting software stays, and so does your phone number. Customers who prefer to call can keep calling. If the portal takes only the price and stock questions, the counter already gets time back.</p>
+        <h2 id="how-long-does-it-take">How long does it take?</h2>
+        <p>Plan for 4 to 8 weeks. Data is what usually decides which end of that you land on.</p>
+        <h2 id="how-do-you-know-it-worked">How do you know it worked?</h2>
+        <p>Write down three numbers before you start, then check them again after three months:</p>
+        <ol><li>How many orders arrive by phone, text and email in a week</li><li>How many orders a customer places without a call from a rep</li><li>How many customers haven’t ordered in their usual time</li></ol>
+        <p>If the first one doesn’t go down, ask the customers who stopped using the portal. They will tell you more than any report.</p>
+        <aside class="b3-box">
+          <h2>Want to see what your customers would see?</h2>
+          <p>The demo opens without a password.</p>
+          <a href="https://demo-us.studio-one.rs/demo?f=blog" target="_blank" rel="noopener" class="h3-btn h3-btn--lime">Open the demo →</a>
+        </aside>
+      </div>
+      <aside class="b3-side" aria-label="Contents and demo">
+        <div class="b3-side__inner">
+          <nav class="b3-toc b3-toc--side" aria-label="Contents"><p>In this article</p><ol><li><a href="#step-1-data">Step 1: Data</a></li><li><a href="#step-2-setup">Step 2: Setup</a></li><li><a href="#step-3-pilot">Step 3: Pilot</a></li><li><a href="#step-4-everyone-else">Step 4: Everyone else</a></li><li><a href="#what-stays-the-same">What stays the same</a></li><li><a href="#how-long-does-it-take">How long does it take?</a></li><li><a href="#how-do-you-know-it-worked">How do you know it worked?</a></li></ol></nav>
+          <div class="b3-side__cta">
+            <p class="b3-side__title">See a portal in use</p>
+            <p>Open the demo as a customer or as the owner. No password, made-up data.</p>
+            <a href="https://demo-us.studio-one.rs/demo?f=blog" target="_blank" rel="noopener" class="h3-btn h3-btn--lime">Try the demo →</a>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </article>
+  <section class="p3-related"><div class="h3-wrap"><p class="h3-kicker">Read next</p><nav class="p3-chips" aria-label="Related pages"><a class="p3-chip" href="/en/blog/website-vs-b2b-portal/">Website or B2B portal: which one does a distributor need?</a><a class="p3-chip" href="/en/pages/b2b-portal.html">B2B portal</a><a class="p3-chip" href="/en/blog/">All articles</a></nav></div></section>
+  </main>
+
+  <!-- ── FOOTER ────────────────────────────── -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <div class="footer__brand-name"><span class="logo-mark" aria-hidden="true">Stud<span class="logo-i">ı<span class="logo-i__dot"></span></span>o One</span><span class="logo-sr">Studio One</span></div>
+          <p class="footer__brand-desc">
+            Studio for website development, redesign, and growth — for brands that want a serious online presence and a clear digital foundation.
+          </p>
+          <address class="footer__brand-addr">30 N Gould St Ste R<br>Sheridan, WY 82801, USA</address>
+        </div>
+        <div>
+          <div class="footer__col-title">Website services</div>
+          <ul class="footer__links">
+            <li><a href="/en/pages/services.html#websites">Website development</a></li>
+            <li><a href="/en/pages/b2b-portal.html">B2B portal</a></li>
+            <li><a href="/en/pages/services.html#redesign">Website redesign</a></li>
+            <li><a href="/en/pages/services.html#redesign">Maintenance &amp; growth</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer__col-title">Studio</div>
+          <ul class="footer__links">
+            <li><a href="/en/pages/work.html">Work</a></li>
+            <li><a href="/en/pages/faq.html">FAQ</a></li>
+            <li><a href="/en/blog/">Blog</a></li>
+            <li><a href="/en/pages/contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span class="footer__bottom-copy">© Studio One 2026</span>
+        <span class="footer__bottom-center">Worldwide</span>
+        <div class="footer__lang">
+          <a href="/blog/" class="footer__lang-item">SR</a>
+          <span class="footer__lang-sep">·</span>
+          <span class="footer__lang-item is-active" aria-current="true">EN</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="/js/cursor.js" defer></script>
+  <script src="/js/nav.js"    defer></script>
+  <script src="/js/reveal.js" defer></script>
+  <script src="/js/motion.js" defer></script>
+  <script src="/js/main.js"   defer></script>
+  <script src="/js/blog.js" defer></script>
+
+</body>
+</html>

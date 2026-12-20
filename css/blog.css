@@ -115,3 +115,17 @@
 .b3-list { scroll-margin-top: 72px; }
 .b3-list__title { margin: 0 0 28px; font-family: var(--font-serif); font-weight: 300; font-size: clamp(32px, 3.4vw, 48px); letter-spacing: -0.03em; line-height: 1.05; }
 .b3-grid { grid-template-columns: repeat(auto-fill, minmax(min(100%, 360px), 1fr)); }
+
+/* tabela u članku; na telefonu svaki red postaje kartica */
+.b3-table { width: 100%; border-collapse: collapse; font-size: 16px; line-height: 1.5; }
+.b3-table th, .b3-table td { padding: 14px 16px 14px 0; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+.b3-table thead th { font-size: 13px; font-weight: 600; color: var(--olive); }
+.b3-table tbody th { font-weight: 600; color: var(--ink); }
+@media (max-width: 640px) {
+  .b3-table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .b3-table, .b3-table tbody, .b3-table tr, .b3-table th, .b3-table td { display: block; }
+  .b3-table tr { padding: 16px 0; border-bottom: 1px solid var(--line); }
+  .b3-table th, .b3-table td { padding: 0; border: 0; }
+  .b3-table td { margin-top: 8px; }
+  .b3-table td::before { content: attr(data-label); display: block; font-size: 13px; font-weight: 600; color: var(--olive); }
+}
