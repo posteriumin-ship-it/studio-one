@@ -131,6 +131,9 @@ def clanak(a, po_slugu):
     lista_toc = "".join(f'<li><a href="#{i}">{t}</a></li>' for i, t in a["toc"])
     inline_toc = f'<nav class="b3-toc b3-toc--inline" aria-label="Contents"><p>In this article</p><ol>{lista_toc}</ol></nav>'
     rel = po_slugu[a["related"]]
+    # Desna kolona sa demoom se na telefonu ne vidi, pa okvir na kraju dobija i link ka demou.
+    demo_telefon = "" if a["box_url"] == DEMO else (
+        f'\n          <a href="{DEMO}" target="_blank" rel="noopener" class="h3-btn h3-btn--line b3-box__demo">Try the demo</a>')
     main = f"""
   <section class="p3-hero">
     <div class="h3-wrap">
@@ -146,7 +149,7 @@ def clanak(a, po_slugu):
         <aside class="b3-box">
           <h2>{inline(a['box_title'])}</h2>
           <p>{inline(a['box_text'])}</p>
-          <a href="{a['box_url']}"{spoljni(a['box_url'])} class="h3-btn h3-btn--lime">{a['box_button']}</a>
+          <a href="{a['box_url']}"{spoljni(a['box_url'])} class="h3-btn h3-btn--lime">{a['box_button']}</a>{demo_telefon}
         </aside>
       </div>
       <aside class="b3-side" aria-label="Contents and demo">

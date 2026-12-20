@@ -61,6 +61,7 @@
 .b3-box p { margin: 0; font-size: 17px; }
 .b3-box .h3-btn { margin-top: 6px; }
 .b3-box .h3-btn:hover { color: var(--ink); }
+.b3-box .b3-box__demo, .b3-box .b3-box__demo:hover { margin-top: 0; color: var(--paper); }
 
 /* pretraga koja se kopira klikom */
 .b3-copy {
@@ -97,7 +98,7 @@
 
 @media (min-width: 1080px) {
   .b3-side { display: block; }
-  .b3-toc--inline { display: none; }
+  .b3-toc--inline, .b3-box .b3-box__demo { display: none; }
 }
 @media (max-width: 1079px) {
   .b3-layout { grid-template-columns: minmax(0, 1fr); }
