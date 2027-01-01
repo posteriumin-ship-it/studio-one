@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="sr-Latn">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex">
+<title>Panel prodavnice, primer</title>
+<link rel="icon" href="data:,"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400..700&family=Inter:wght@400..700&display=swap"><link rel="stylesheet" href="panel.css">
+</head>
+<body class="soba-posteri"><div class="pr"><a href="../../pages/panel-online-prodavnice.html">← Studio One</a><span>Primer. Ono što upišete ostaje samo u Vašem pregledaču.</span><a href="../../pages/kontakt.html?usluga=panel">Pošaljite upit</a></div>
+<main class="wrap kreatori v-panel" data-panel>
+<div class="v-vrh">
+  <button type="button" class="v-tri" data-otvori aria-haspopup="dialog" aria-label="Otvori meni"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  <div class="v-filteri" data-filteri role="region" aria-label="Filteri za ceo pregled">
+    <div class="kreator-period" role="group" aria-label="Period" data-period></div>
+    <div class="v-sobe" role="group" aria-label="Šta se prodaje" data-sobe></div>
+    <div class="v-izbori"><select data-kanal aria-label="Kanal"></select><select data-poredi aria-label="Poredi sa"><option value="pre">prema ranijem periodu</option><option value="godina">prema prošloj godini</option></select></div>
+  </div>
+  <a class="v-strana-ime" href="#/pregled" data-strana-ime hidden>← Pregled</a>
+  <a class="dugme malo v-unesi" href="#/troskovi" data-unesi hidden>Unesi trošak</a>
+</div>
+
+<dialog class="v-meni" data-meni aria-label="Meni">
+  <div class="v-meni-glava"><b>Vaša prodavnica</b><button type="button" data-zatvori aria-label="Zatvori meni">×</button></div>
+  <nav aria-label="Strane panela">
+    <p>Prodaja</p>
+    <a href="#/pregled">Pregled</a><a href="#/porudzbine">Porudžbine <span data-n="porudzbine"></span></a><a href="#/nova">Nova porudžbina</a><a href="#/kupci">Kupci</a><a href="#/posiljke">Pošiljke i naplata <span data-n="posiljke"></span></a>
+    <a href="#/proizvodi">Proizvodi</a>
+    <p>Novac</p>
+    <a href="#/troskovi">Unos troškova <span data-n="troskovi"></span></a><a href="#/materijal">Materijal na stanju <span data-n="materijal"></span></a><a href="#/cene">Cene i marže</a>
+    <p>Sistem</p>
+    <a href="#/mejlovi">Mejlovi kupcima</a>
+  </nav>
+  <button type="button" class="podvuceno" data-rezim hidden></button>
+  <button type="button" class="podvuceno" data-pocetno>Vrati probne podatke na početak</button>
+</dialog>
+
+<p class="v-novo-u-tabeli" role="status" data-novo-u-tabeli hidden><span></span> <button type="button" class="dugme malo">Osveži</button></p>
+<p class="v-greska v-cuvanje" role="alert" data-greska-cuvanja hidden></p>
+<div data-prikaz="porudzbine" hidden></div><div data-prikaz="kupci" hidden></div><div data-prikaz="nova" hidden></div><div data-prikaz="proizvodi" hidden></div><div data-prikaz="novi-proizvod" hidden></div><div data-prikaz="mejlovi" hidden></div><div data-prikaz="posiljke" hidden></div><div data-prikaz="troskovi" hidden></div><div data-prikaz="materijal" hidden></div><div data-prikaz="cene" hidden></div><div data-prikaz="podaci" hidden></div>
+
+<div data-prikaz="pregled">
+  <div class="kreatori-glava" id="pregled"><div><p class="v-proba" data-proba>Primer sa izmišljenim podacima</p><h1 class="n1">Dobar dan</h1></div><p class="v-datum" data-datum></p></div>
+
+  <nav class="kreator-meni" aria-label="Delovi panela" data-brzi-meni>
+    <button type="button" data-gore aria-label="Prethodni deo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 15l7-7 7 7"/></svg></button>
+    <a href="#pregled">Pregled</a><a href="#ceka">Čeka Vas</a><a href="#prodaja">Prodaja</a><a href="#novac">Novac</a><a href="#kanali">Kanali</a><a href="#staako">Šta ako</a><a href="#kreatori">Kreatori</a><a href="#lager">Lager</a>
+    <button type="button" data-dole aria-label="Sledeći deo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9l7 7 7-7"/></svg></button>
+  </nav>
+
+  <div class="v-kpi" data-kpi></div>
+  <div class="v-cilj" data-cilj></div>
+  <ul class="v-uvidi" data-uvidi aria-label="Najvažnije u ovom periodu"></ul>
+
+  <section id="ceka" aria-labelledby="n-ceka"><h2 class="n3" id="n-ceka">Čeka Vas <span class="v-broj" data-ceka-broj></span></h2><ul class="v-ceka" data-ceka></ul></section>
+
+  <section id="prodaja" class="kreator-posete-deo" aria-labelledby="n-prodaja">
+    <div class="v-graf-vrh"><h2 class="n3" id="n-prodaja" data-graf-naslov></h2><button type="button" class="kreator-uvecano-nazad podvuceno prazno" data-nazad disabled></button></div>
+    <div class="kreator-posete-glava"><p class="kreator-posete-ocitano" data-ocitano aria-live="polite"></p><p class="v-legenda" data-legenda></p></div>
+    <div class="kreator-linija v-linija" tabindex="0" role="group" data-graf></div>
+    <div class="kreator-linija-ose" data-ose aria-hidden="true"></div>
+    <div class="kreator-prodaje" data-detalj hidden aria-live="polite"></div>
+    <p class="mali" data-graf-opis></p>
+  </section>
+
+  <div class="kreatori-par" id="novac">
+    <section aria-labelledby="n-novac"><h2 class="n3" id="n-novac">Gde novac ode</h2><div data-novac></div></section>
+    <section aria-labelledby="n-put"><h2 class="n3" id="n-put">Put od posete do porudžbine</h2><div data-put></div></section>
+  </div>
+
+  <section id="kanali" aria-labelledby="n-kanali"><h2 class="n3" id="n-kanali">Odakle dolaze kupci</h2><p class="v-uvod">Klik na kanal menja ceo panel na samo taj kanal.</p><div class="kreatori-tabela" data-kanali tabindex="0" role="region" aria-labelledby="n-kanali"></div></section>
+
+  <section id="staako" class="v-staako" aria-labelledby="n-staako"><h2 class="n3" id="n-staako">Šta ako</h2><p class="v-uvod">Pomerite klizače i vidite procenu za mesec. Polazi se od poslednjih 30 dana, bez filtera.</p><div data-staako></div></section>
+
+  <section id="kreatori" aria-labelledby="n-kreatori"><h2 class="n3" id="n-kreatori">Kreatori</h2><div class="kreatori-tabela" data-kreatori-tabela tabindex="0" role="region" aria-labelledby="n-kreatori"></div></section>
+
+  <section id="lager" aria-labelledby="n-lager"><h2 class="n3" id="n-lager">Lager</h2><div class="v-lager" data-lager></div></section>
+</div>
+</main>
+<script type="module" src="panel.js"></script>
+</body></html>

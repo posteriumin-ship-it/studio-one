@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="sr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Upit gosta, primer</title><link rel="icon" href="data:,"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&display=swap"><link rel="stylesheet" href="panel.css"></head>
+<body><div class="pr"><a href="../../pages/sistem-za-rezervacije.html">← Studio One</a><span>Primer. Ono što upišete ostaje samo u Vašem pregledaču.</span><a href="index.html">Otvorite panel vlasnika</a></div>
+<main class="g"><h1>Pošaljite upit za termin</h1><p class="sit">Ovako gost šalje upit sa Vašeg sajta. Zauzeti apartmani se ne nude.</p>
+<form id="f"><div class="po"><label>Dolazak<input type="date" name="od" required></label><label>Odlazak<input type="date" name="do" required></label></div>
+<label>Apartman<select name="soba" required></select></label>
+<div class="po"><label>Ime<input name="ime" maxlength="60" required value="Probni gost"></label><label>Broj gostiju<input name="gostiju" type="number" min="1" max="4" value="2" required></label></div>
+<label>Poruka<textarea name="poruka" rows="3" maxlength="500">Da li ima parking?</textarea></label>
+<p class="greska" role="alert" hidden></p><button class="d d--g">Pošalji probni upit</button></form>
+<section class="ok" id="ok" role="status" hidden><h2>Upit je stigao u panel</h2><p>Otvorite panel i odgovorite kao vlasnik.</p><a class="d d--g" href="index.html">Otvorite panel vlasnika</a></section></main>
+<script src="baza.js"></script><script>
+const f=document.getElementById('f'),g=f.querySelector('.greska'),D=BAZA.danas(),dugme=f.querySelector('button');f.od.min=D;f.od.value=BAZA.plus(D,30);f.do.value=BAZA.plus(D,33);
+function puni(){f.do.min=BAZA.plus(f.od.value||D,1);if(f.do.value<=f.od.value)f.do.value=f.do.min;const pre=f.soba.value,l=BAZA.slobodni(f.od.value,f.do.value);f.soba.replaceChildren(...l.map(s=>new Option(s.naziv+', mesta: '+s.mesta,s.id)));if(l.some(s=>s.id==pre))f.soba.value=pre;dugme.disabled=!l.length;g.hidden=!!l.length;g.textContent='Za ove datume nema slobodnih apartmana.';mesta()}
+function mesta(){const s=f.soba.selectedOptions[0];if(s)f.gostiju.max=s.text.split(': ')[1]}
+f.od.onchange=f.do.onchange=puni;f.soba.onchange=mesta;puni();
+f.onsubmit=async e=>{e.preventDefault();try{await BAZA.api('rezervacije','POST',{izvor:'sajt',status:'novo',od:f.od.value,do:f.do.value,sobe:[+f.soba.value],ime:f.ime.value.trim(),gostiju:+f.gostiju.value,poruka:f.poruka.value.trim(),email:'gost@primer.example',telefon:'',beleska:'',cena:null,jezik:'sr'});f.hidden=true;document.getElementById('ok').hidden=false}catch(x){g.textContent=x.message;g.hidden=false}};
+</script></body></html>
