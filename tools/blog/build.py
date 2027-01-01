@@ -73,6 +73,7 @@ def nav(prefix, blog_href):
 
     <div class="nav__links">
       <a href="{p}usluge.html">Usluge</a>
+      <a href="{p}sistemi.html">Sistemi</a>
       <a href="{p}audit.html">Audit</a>
       <a href="{p}radovi.html">Radovi</a>
       <a href="{p}faq.html">FAQ</a>
@@ -103,6 +104,7 @@ def nav(prefix, blog_href):
 
   <nav class="nav__mobile" id="navMobile" aria-label="Mobilni meni" aria-hidden="true">
     <a href="{p}usluge.html">Usluge</a>
+    <a href="{p}sistemi.html">Sistemi</a>
     <a href="{p}audit.html">Audit</a>
     <a href="{p}radovi.html">Radovi</a>
     <a href="{p}faq.html">FAQ</a>
@@ -138,6 +140,7 @@ def foot(prefix, blog_href, extra_js=""):
           <ul class="footer__links">
             <li><a href="{p}izrada-sajtova.html">Izrada sajtova</a></li>
             <li><a href="{p}online-prodavnica.html">Online prodavnica</a></li>
+            <li><a href="{p}sistemi.html">Sistemi za firme</a></li>
             <li><a href="{p}b2b-portal.html">B2B portal</a></li>
             <li><a href="{p}usluge.html#redizajn">Redizajn i održavanje</a></li>
             <li><a href="{p}koliko-kosta-izrada-sajta.html">Cene izrade sajta</a></li>

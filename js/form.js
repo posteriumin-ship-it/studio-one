@@ -193,6 +193,15 @@
 
   initPackageInterest();
 
+  /* ?usluga=rezervacije|panel|kreatori|b2b označava uslugu u formi */
+  function initService() {
+    var kind = normalizePackageParam(new URLSearchParams(window.location.search).get('usluga'));
+    var input = kind && document.getElementById('tip-' + kind);
+    if (input && input.name === 'service') input.checked = true;
+  }
+
+  initService();
+
   /* ── Validate all fields ─────────────────── */
   function validate() {
     var valid = true;

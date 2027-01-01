@@ -1,0 +1,22 @@
+/* ============================================================
+   SISTEMI — pregled sistema i njihove strane
+   ============================================================ */
+.s3-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(20px, 2.4vw, 32px); margin: 0; padding: 0; list-style: none; }
+.s3-card { height: 100%; display: flex; flex-direction: column; overflow: hidden; border-radius: 20px; background: #fff; box-shadow: 0 0 0 1px var(--line); color: inherit; text-decoration: none; transition: box-shadow 250ms var(--ease); }
+.s3-card:hover, .s3-card:focus-visible { box-shadow: 0 0 0 1.5px var(--ink); }
+.s3-card img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; object-position: top; border-bottom: 1px solid var(--line); }
+.s3-card__text { flex: 1; display: flex; flex-direction: column; gap: 10px; padding: clamp(20px, 2.2vw, 28px); }
+.s3-card__za { font-size: 14px; font-weight: 600; color: var(--olive); }
+.s3-card h3 { margin: 0; font-family: var(--font-serif); font-weight: 400; font-size: clamp(26px, 2.4vw, 32px); line-height: 1.1; letter-spacing: -0.02em; }
+.s3-card p { margin: 0; font-size: 16px; line-height: 1.55; color: var(--text-2); }
+.s3-card__dno { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 20px; margin-top: auto; padding-top: 14px; font-size: 15px; }
+.s3-card__dno b { font-weight: 600; }
+.s3-pregled { padding-bottom: clamp(72px, 8vw, 104px); }
+.s3-pocetna { padding-block: clamp(72px, 8vw, 104px); border-top: 1px solid var(--line); }
+.s3-nota { margin: 18px 0 0; font-size: 14px; color: var(--text-3); }
+.s3-slika { padding-bottom: clamp(56px, 7vw, 88px); }
+.s3-slika .h3-browser { margin: 0; }
+.s3-slika .h3-browser img { aspect-ratio: auto; height: auto; }
+.h3-rez.s3-rez > .h3-wrap { padding-block: 0 clamp(56px, 7vw, 88px); }
+@media (max-width: 700px) { .s3-grid { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 1000px) and (min-width: 768px) { .nav__links { gap: 16px; } }
