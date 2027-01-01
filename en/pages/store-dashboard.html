@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Online store dashboard: sales and costs | Studio One</title>
+  <meta name="description" content="A dashboard for online store owners: daily sales, shipments, cash the courier owes you, costs and the amount you actually keep." />
+  <link rel="canonical" href="https://www.studio-one.rs/en/pages/store-dashboard.html" />
+  <link rel="alternate" hreflang="sr" href="https://www.studio-one.rs/pages/panel-online-prodavnice.html" />
+  <link rel="alternate" hreflang="x-default" href="https://www.studio-one.rs/pages/panel-online-prodavnice.html" />
+  <link rel="alternate" hreflang="en" href="https://www.studio-one.rs/en/pages/store-dashboard.html" />
+  <meta property="og:title" content="Online store dashboard: sales and costs | Studio One" />
+  <meta property="og:description" content="A dashboard for online store owners: daily sales, shipments, cash the courier owes you, costs and the amount you actually keep." />
+  <meta property="og:url" content="https://www.studio-one.rs/en/pages/store-dashboard.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://www.studio-one.rs/assets/og/studio-one-en.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Studio One — websites, online stores and B2B portals" />
+  <meta property="og:site_name" content="Studio One" />
+  <meta property="og:locale" content="en_US" />
+  <meta name="twitter:image" content="https://www.studio-one.rs/assets/og/studio-one-en.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Online store dashboard: sales and costs | Studio One" />
+  <meta name="twitter:description" content="A dashboard for online store owners: daily sales, shipments, cash the courier owes you, costs and the amount you actually keep." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,ital,wght@9..144,0,300;9..144,0,400;9..144,1,300;9..144,1,400&family=Inter+Tight:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+
+  <link rel="stylesheet" href="../../css/tokens.css">
+  <link rel="stylesheet" href="../../css/base.css">
+  <link rel="stylesheet" href="../../css/animations.css">
+  <link rel="stylesheet" href="../../css/nav.css">
+  <link rel="stylesheet" href="../../css/misc.css">
+  <link rel="stylesheet" href="../../css/responsive.css">
+  <link rel="stylesheet" href="../../css/v3.css">
+  <link rel="stylesheet" href="../../css/home-v3.css">
+  <link rel="stylesheet" href="../../css/pages-v3.css">
+  <link rel="stylesheet" href="../../css/sistemi.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Studio One", "item": "https://www.studio-one.rs/en/"}, {"@type": "ListItem", "position": 2, "name": "Systems", "item": "https://www.studio-one.rs/en/pages/systems.html"}, {"@type": "ListItem", "position": 3, "name": "Online store dashboard", "item": "https://www.studio-one.rs/en/pages/store-dashboard.html"}]}, {"@type": "Service", "name": "Online store dashboard", "description": "A dashboard for online store owners: daily sales, shipments, cash the courier owes you, costs and the amount you actually keep.", "url": "https://www.studio-one.rs/en/pages/store-dashboard.html", "provider": {"@type": "ProfessionalService", "@id": "https://www.studio-one.rs/#studio", "name": "Studio One", "url": "https://www.studio-one.rs/"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How much does it cost?", "acceptedAnswer": {"@type": "Answer", "text": "You get the price in the proposal, once we see where your orders come from and what needs connecting."}}, {"@type": "Question", "name": "Is the system ready?", "acceptedAnswer": {"@type": "Answer", "text": "We are developing it on our own store, Posterium. For the first stores we adapt it and check it in a trial run before you rely on it."}}, {"@type": "Question", "name": "Do I have to change my website?", "acceptedAnswer": {"@type": "Answer", "text": "No. The dashboard sits next to your store and uses its orders. How we connect it depends on your platform."}}, {"@type": "Question", "name": "Is it available in English?", "acceptedAnswer": {"@type": "Answer", "text": "The screens are in Serbian for now. If you need them in English, tell us and we will include that in the proposal."}}, {"@type": "Question", "name": "How is it different from the B2B portal?", "acceptedAnswer": {"@type": "Answer", "text": "Your customers use the B2B portal to order. Only you use this dashboard, to run your online retail."}}]}]}</script>
+  <script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body class="page-usluge lang-en">
+
+  <!-- ── CURSOR ─────────────────────────────── -->
+  <div class="c-ring" id="cRing"></div>
+  <div class="c-dot"  id="cDot"></div>
+
+  <!-- ── NAVIGATION ────────────────────────── -->
+  <nav class="nav" id="nav" aria-label="Main navigation">
+    <a href="/en/" class="nav__logo" aria-label="Studio One — home">
+      <span class="logo-mark" aria-hidden="true">Stud<span class="logo-i">ı<span class="logo-i__dot"></span></span>o One</span><span class="logo-sr">Studio One</span>
+    </a>
+
+    <div class="nav__links">
+      <a href="services.html">Services</a>
+      <a href="systems.html" class="nav__link--active">Systems</a>
+      <a href="work.html">Work</a>
+      <a href="faq.html">FAQ</a>
+      <a href="../blog/">Blog</a>
+      <a href="contact.html">Contact</a>
+    </div>
+
+    <div class="nav__lang" aria-label="Language">
+      <a href="../../pages/panel-online-prodavnice.html" class="nav__lang-item" hreflang="sr">SR</a>
+      <span class="nav__lang-sep" aria-hidden="true">·</span>
+      <span class="nav__lang-item is-active" aria-current="true">EN</span>
+    </div>
+
+    <a href="contact.html" class="nav__cta" data-cursor="book">Book a call</a>
+
+    <button
+      class="nav__burger"
+      id="navBurger"
+      type="button"
+      aria-label="Open menu"
+      aria-expanded="false"
+      aria-controls="navMobile">
+      <span aria-hidden="true"></span>
+      <span aria-hidden="true"></span>
+      <span aria-hidden="true"></span>
+    </button>
+  </nav>
+
+  <nav class="nav__mobile" id="navMobile" aria-label="Mobile menu" aria-hidden="true">
+    <a href="services.html">Services</a>
+    <a href="systems.html">Systems</a>
+    <a href="work.html">Work</a>
+    <a href="faq.html">FAQ</a>
+    <a href="../blog/">Blog</a>
+    <a href="contact.html">Contact</a>
+
+    <div class="nav__mobile-lang" aria-label="Language">
+      <a href="../../pages/panel-online-prodavnice.html" class="nav__lang-item" hreflang="sr">SR</a>
+      <span class="nav__lang-sep" aria-hidden="true">·</span>
+      <span class="nav__lang-item is-active" aria-current="true">EN</span>
+    </div>
+
+    <a href="contact.html" class="nav__mobile-cta">Book a call →</a>
+  </nav>
+
+  <!-- ── PAGE HERO ─────────────────────────── -->
+  <main>
+  <section class="p3-hero">
+    <div class="h3-wrap">
+      <p class="h3-kicker"><a href="systems.html">Systems</a> · Online store dashboard</p>
+      <h1>See how much <em>you actually keep.</em></h1>
+      <p class="p3-hero__sub">Sales, shipments and costs of your online store in one dashboard. Every morning you know what needs you and where the money goes.</p>
+      <div class="p3-actions"><a href="../../demo/panel-prodavnice/" class="h3-btn h3-btn--ink">Try the dashboard</a><a href="contact.html?usluga=panel" class="h3-link">Apply for a trial run →</a></div>
+    </div>
+  </section>
+  <section class="s3-slika"><div class="h3-wrap"><figure class="h3-browser"><div class="h3-browser__bar" aria-hidden="true"><i></i><i></i><i></i><span>Store dashboard · overview</span></div><img src="../../assets/sistemi/panel-pregled.webp" alt="Dashboard home screen: sales, amount after costs, number of orders, monthly goal and tasks waiting" width="1600" height="933"></figure><p class="s3-nota">Shown with made-up data. The screens are in Serbian for now.</p></div></section>
+  <section class="p3-svc p3-svc--dark">
+    <div class="h3-wrap p3-svc__grid">
+      <div class="p3-svc__text reveal">
+        <p class="h3-kicker">Sales</p>
+        <h2 class="h3-title">Every day is tracked, <em>and so is what moved it.</em></h2>
+        <p class="h3-lead">The chart compares sales with the previous period or last year. Promotions and ads are marked on it, so you see what caused a jump.</p>
+        <ul class="p3-list"><li>Sales by channel and product type</li><li>Amount left after costs</li><li>Monthly goal and pace</li><li>The path from visit to order</li><li>Results by creator</li><li>“What if” estimates for prices and ads</li></ul>
+        
+      </div>
+      <div class="p3-svc__media reveal reveal-d2"><figure class="h3-browser"><div class="h3-browser__bar" aria-hidden="true"><i></i><i></i><i></i><span>Store dashboard · sales</span></div><img src="../../assets/sistemi/panel-prodaja.webp" alt="Daily sales chart with the previous period and marked events" width="1600" height="933" loading="lazy"></figure></div>
+    </div>
+  </section>
+  <section class="p3-svc p3-svc--rev">
+    <div class="h3-wrap p3-svc__grid">
+      <div class="p3-svc__text reveal">
+        <p class="h3-kicker">Shipments and money</p>
+        <h2 class="h3-title">Know which cash payments <em>have not arrived yet.</em></h2>
+        <p class="h3-lead">For cash on delivery you see what was delivered but not paid out. Returned parcels count as a loss, not as a sale.</p>
+        <ul class="p3-list"><li>Orders from every channel</li><li>Shipments by status</li><li>Cash the courier owes you</li><li>Cost entry</li><li>Materials in stock</li><li>Prices and margins by group</li></ul>
+        <dl class="p3-facts"><div><dt>Price</dt><dd>in the proposal</dd></div><div><dt>Status</dt><dd>taking the first stores for a trial run</dd></div></dl>
+        <div class="p3-actions"><a href="contact.html?usluga=panel" class="h3-btn h3-btn--ink">Apply</a><a href="services.html" class="h3-link">Need a store too? →</a></div>
+      </div>
+      <div class="p3-svc__media reveal reveal-d2"><figure class="h3-browser"><div class="h3-browser__bar" aria-hidden="true"><i></i><i></i><i></i><span>Store dashboard · shipments</span></div><img src="../../assets/sistemi/panel-posiljke.webp" alt="Shipment list with status, cash on delivery and the amount the courier owes" width="1600" height="933" loading="lazy"></figure></div>
+    </div>
+  </section>
+  <section class="p3-support">
+    <div class="h3-wrap">
+      <div class="h3-head reveal"><div class="h3-head__text"><p class="h3-kicker">How we set it up</p><h2 class="h3-title">Your data first, <em>then a trial run.</em></h2></div></div>
+      <ul class="p3-extra__grid"><li class="reveal"><strong>1. Review</strong><span>We look at where orders come from and how you track costs.</span></li><li class="reveal"><strong>2. Connection</strong><span>We bring in your orders, products and prices.</span></li><li class="reveal"><strong>3. Trial run</strong><span>We compare the numbers with your own records.</span></li><li class="reveal"><strong>4. Live</strong><span>You switch to the dashboard once the numbers match.</span></li></ul>
+    </div>
+  </section>
+  <section class="h3-faq">
+    <div class="h3-wrap h3-faq__grid">
+      <div class="h3-faq__intro reveal"><p class="h3-kicker">Common questions</p><h2 class="h3-title">Before you <em>get in touch.</em></h2></div>
+      <div class="h3-faq__list reveal reveal-d2"><details open><summary data-cursor="open">How much does it cost?</summary><p>You get the price in the proposal, once we see where your orders come from and what needs connecting.</p></details><details><summary data-cursor="open">Is the system ready?</summary><p>We are developing it on our own store, Posterium. For the first stores we adapt it and check it in a trial run before you rely on it.</p></details><details><summary data-cursor="open">Do I have to change my website?</summary><p>No. The dashboard sits next to your store and uses its orders. How we connect it depends on your platform.</p></details><details><summary data-cursor="open">Is it available in English?</summary><p>The screens are in Serbian for now. If you need them in English, tell us and we will include that in the proposal.</p></details><details><summary data-cursor="open">How is it different from the B2B portal?</summary><p>Your customers use the B2B portal to order. Only you use this dashboard, to run your online retail.</p></details></div>
+    </div>
+  </section>
+  <section class="p3-related"><div class="h3-wrap"><p class="h3-kicker">Other systems</p><nav class="p3-chips" aria-label="Other systems"><a class="p3-chip" href="b2b-portal.html">B2B portal</a><a class="p3-chip" href="booking-system.html">Booking system</a><a class="p3-chip" href="creator-program.html">Creator program</a><a class="p3-chip" href="systems.html">Compare them all</a></nav></div></section>
+  <section class="h3-cta">
+    <div class="h3-wrap reveal">
+      <h2>Where do you <em>track costs today?</em></h2>
+      <p>Send us your store’s address and a sentence or two about it. We reply with a written plan.</p>
+      <div class="h3-cta__actions"><a href="contact.html?usluga=panel" class="h3-btn h3-btn--lime">Send an enquiry</a></div>
+    </div>
+  </section>
+  </main>
+
+  <!-- ── FOOTER ────────────────────────────── -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <div class="footer__brand-name"><span class="logo-mark" aria-hidden="true">Stud<span class="logo-i">ı<span class="logo-i__dot"></span></span>o One</span><span class="logo-sr">Studio One</span></div>
+          <p class="footer__brand-desc">
+            Studio for website development, redesign, and growth — for brands that want a serious online presence and a clear digital foundation.
+          </p>
+          <address class="footer__brand-addr">30 N Gould St Ste R<br>Sheridan, WY 82801, USA</address>
+        </div>
+        <div>
+          <div class="footer__col-title">Website services</div>
+          <ul class="footer__links">
+            <li><a href="services.html#websites">Website development</a></li>
+            <li><a href="systems.html">Business systems</a></li>
+            <li><a href="b2b-portal.html">B2B portal</a></li>
+            <li><a href="services.html#redesign">Website redesign</a></li>
+            <li><a href="services.html#redesign">Maintenance &amp; growth</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer__col-title">Studio</div>
+          <ul class="footer__links">
+            <li><a href="work.html">Work</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="../blog/">Blog</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span class="footer__bottom-copy">© Studio One 2026</span>
+        <span class="footer__bottom-center">Worldwide</span>
+        <div class="footer__lang">
+          <a href="../../pages/panel-online-prodavnice.html" class="footer__lang-item">SR</a>
+          <span class="footer__lang-sep">·</span>
+          <span class="footer__lang-item is-active" aria-current="true">EN</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="../../js/cursor.js" defer></script>
+  <script src="../../js/nav.js"    defer></script>
+  <script src="../../js/reveal.js" defer></script>
+  <script src="../../js/motion.js" defer></script>
+  <script src="../../js/main.js"   defer></script>
+
+</body>
+</html>
