@@ -145,8 +145,10 @@ function initRadovi() {
       description_en: 'A website for a private villa with a pool by the water, built to convey calm and nature and lead guests to an inquiry for their dates.',
       industry: 'Turizam / smeštaj',
       industry_en: 'Tourism / accommodation',
-      focus: 'Fokus je bio na atmosferi kroz fotografiju i tipografiju, jasnom upitu za rezervaciju i admin panelu u kom vlasnik vodi upite, kalendar i termine usklađene sa Airbnb-om i Booking.com-om. Za prvih mesec dana sajt je doneo 17 upita.',
-      focus_en: 'The focus was atmosphere through photography and typography, a clear booking inquiry, and an admin panel where the owner manages inquiries, the calendar and dates synced with Airbnb and Booking.com. In its first month the site brought 17 inquiries.',
+      result: '<b>17 upita</b> u jednom mesecu',
+      result_en: '<b>17 inquiries</b> in one month',
+      focus: 'Fokus je bio na atmosferi kroz fotografiju i tipografiju, jasnom upitu za rezervaciju i admin panelu u kom vlasnik vodi upite, kalendar i termine usklađene sa Airbnb-om i Booking.com-om. Sajt je doneo 17 upita u jednom mesecu.',
+      focus_en: 'The focus was atmosphere through photography and typography, a clear booking inquiry, and an admin panel where the owner manages inquiries, the calendar and dates synced with Airbnb and Booking.com. The site brought 17 inquiries in one month.',
       services: ['Vizuelni identitet sajta', 'Upit za rezervaciju', 'Admin panel i kalendar', 'Airbnb i Booking.com', 'Mobilni prikaz'],
       services_en: ['Website visual identity', 'Booking inquiry', 'Admin panel and calendar', 'Airbnb and Booking.com', 'Mobile layout'],
       preview: {
@@ -332,6 +334,7 @@ function initRadovi() {
           '<p class="w3-meta">' + getLocalized(project, 'type') + ' · ' + getLocalized(project, 'industry') + '</p>' +
           '<h3 class="w3-name">' + name + '</h3>' +
           '<p class="w3-text">' + getLocalized(project, 'description') + '</p>' +
+          (project.result ? '<p class="h3-card__rez">' + getLocalized(project, 'result') + '</p>' : '') +
           (wide ? '<p class="w3-focus"><b>' + T.focus + '</b>' + getLocalized(project, 'focus') + '</p>' : '') +
           '<ul class="h3-tags">' + services.map(function(s) { return '<li>' + s + '</li>'; }).join('') + '</ul>' +
           roles +
