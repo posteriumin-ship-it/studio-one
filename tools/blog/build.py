@@ -200,6 +200,7 @@ KATEGORIJE = [  # redosled na listi bloga
     ("ai", "Veštačka inteligencija"),
     ("seo", "Google i SEO"),
     ("poslovanje", "Poslovanje online"),
+    ("sistemi", "Sistemi za firme"),
 ]
 POTREBNO = ["slug", "kicker", "title", "h1", "seo_title", "desc", "card", "read",
             "toc", "body", "box_title", "box_text", "related"]
@@ -239,6 +240,24 @@ def toc_list(items, indent):
     return "\n".join(f'{indent}<li><a href="#{i}">{t}</a></li>' for i, t in items)
 
 
+def poziv(a, pre):
+    """Dugmad i linkovi uz članak. Članak sa poljem "sistem" vodi na stranu tog sistema,
+    a svi ostali na besplatnu proveru sajta."""
+    s = a.get("sistem")
+    if not s:
+        provera = f"{pre}pages/ciscenje-hakovanog-sajta.html#provera"
+        return {"box_href": provera, "box_dugme": "Pošaljite adresu sajta →",
+                "side_label": "Sadržaj i besplatna provera", "side_naslov": "Besplatna provera sajta",
+                "side_tekst": "Pošaljite adresu. Javljamo Vam šta se vidi u Google-u, sa snimkom ekrana.",
+                "side_href": provera, "side_dugme": "Pošaljite adresu →",
+                "chips": f'<a class="p3-chip" href="{pre}pages/audit.html">Pregled sajta</a><a class="p3-chip" href="{pre}pages/usluge.html#redizajn">Redizajn i održavanje</a>'}
+    strana = f"{pre}pages/{s['strana']}.html"
+    return {"box_href": f"{pre}pages/kontakt.html?usluga={s['usluga']}", "box_dugme": "Pošaljite upit →",
+            "side_label": "Sadržaj i sistem o kome članak govori", "side_naslov": s["ime"],
+            "side_tekst": s["opis"], "side_href": strana, "side_dugme": "Pogledajte sistem →",
+            "chips": f'<a class="p3-chip" href="{strana}">{s["ime"]}</a><a class="p3-chip" href="{pre}pages/sistemi.html">Svi sistemi</a>'}
+
+
 def clanak(a, by_slug):
     url = f"{SITE}/blog/{a['slug']}/"
     ld = {"@context": "https://schema.org", "@graph": [
@@ -252,6 +271,7 @@ def clanak(a, by_slug):
          "author": ORG, "publisher": ORG}]}
     rel = by_slug[a["related"]]
     pre = "../../"
+    cta = poziv(a, pre)
     inline_toc = f"""<nav class="b3-toc b3-toc--inline" aria-label="Sadržaj članka">
           <p>U ovom članku</p>
           <ol>
@@ -275,10 +295,10 @@ def clanak(a, by_slug):
         <aside class="b3-box">
           <h2>{a['box_title']}</h2>
           <p>{a['box_text']}</p>
-          <a href="{pre}pages/ciscenje-hakovanog-sajta.html#provera" class="h3-btn h3-btn--lime" data-cursor="book">Pošaljite adresu sajta →</a>
+          <a href="{cta['box_href']}" class="h3-btn h3-btn--lime" data-cursor="book">{cta['box_dugme']}</a>
         </aside>
       </div>
-      <aside class="b3-side" aria-label="Sadržaj i besplatna provera">
+      <aside class="b3-side" aria-label="{cta['side_label']}">
         <div class="b3-side__inner">
           <nav class="b3-toc b3-toc--side" aria-label="Sadržaj članka">
             <p>U ovom članku</p>
@@ -287,15 +307,15 @@ def clanak(a, by_slug):
             </ol>
           </nav>
           <div class="b3-side__cta">
-            <p class="b3-side__title">Besplatna provera sajta</p>
-            <p>Pošaljite adresu. Javljamo Vam šta se vidi u Google-u, sa snimkom ekrana.</p>
-            <a href="{pre}pages/ciscenje-hakovanog-sajta.html#provera" class="h3-btn h3-btn--lime" data-cursor="book">Pošaljite adresu →</a>
+            <p class="b3-side__title">{cta['side_naslov']}</p>
+            <p>{cta['side_tekst']}</p>
+            <a href="{cta['side_href']}" class="h3-btn h3-btn--lime" data-cursor="book">{cta['side_dugme']}</a>
           </div>
         </div>
       </aside>
     </div>
   </article>
-  <section class="p3-related"><div class="h3-wrap"><p class="h3-kicker">Pročitajte i</p><nav class="p3-chips" aria-label="Povezane strane"><a class="p3-chip" href="../{rel['slug']}/">{rel['title'].split(':')[0]}</a><a class="p3-chip" href="{pre}pages/audit.html">Pregled sajta</a><a class="p3-chip" href="{pre}pages/usluge.html#redizajn">Redizajn i održavanje</a><a class="p3-chip" href="../">Svi članci</a></nav></div></section>
+  <section class="p3-related"><div class="h3-wrap"><p class="h3-kicker">Pročitajte i</p><nav class="p3-chips" aria-label="Povezane strane"><a class="p3-chip" href="../{rel['slug']}/">{rel['title'].split(':')[0]}</a>{cta['chips']}<a class="p3-chip" href="../">Svi članci</a></nav></div></section>
   </main>
 """ + foot(pre, "../", extra_js=f'  <script src="{pre}js/blog.js" defer></script>\n')
 
