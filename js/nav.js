@@ -188,7 +188,7 @@ function initNav() {
 
   /* ── Mobile menu ──────────────────────────────────────── */
   if (burger && mobile) {
-    var desktopMQ = window.matchMedia('(min-width: 768px)');
+    var desktopMQ = window.matchMedia('(min-width: 1024px)');
 
     function setMenuOpen(open) {
       mobile.classList.toggle('is-open', open);

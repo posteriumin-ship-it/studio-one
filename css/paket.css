@@ -1,0 +1,163 @@
+/* ============================================================
+   PAKET — zajednički izgled svih strana po paketu brenda.
+   Učitava se POSLEDNJI. Mere i boje stoje samo u tokens.css.
+   ============================================================ */
+html body[class]{background:var(--papir);font-size:var(--s-tekst)}
+/* okvir: sadržaj najviše 1280 */
+html body[class] .h3-wrap{max-width:calc(var(--sirina) + 2*var(--ivica));padding-inline:var(--ivica)}
+html body[class] .nav{height:64px;padding-inline:max(var(--ivica),calc((100% - var(--sirina))/2))}
+html body[class] .nav__links{font-size:var(--s-napomena);gap:var(--r6);letter-spacing:0;opacity:1}
+html body[class] .nav__lang,html body[class] .nav__lang-sep{font-size:var(--s-napomena);letter-spacing:0;gap:var(--r2)}
+html body[class] .nav__lang-item{opacity:1;color:var(--tekst-3)}html body[class] .nav__lang-item.is-active{color:var(--mastilo);font-weight:600}
+html body[class] .nav__cta{display:inline-flex;align-items:center;height:var(--dugme-malo);padding:0 var(--r5);font-size:var(--s-dugme);font-weight:600;letter-spacing:0}
+/* naslovi i tekst */
+html body[class] .h3-hero__title{font-size:var(--s-strana);line-height:1;letter-spacing:-.035em}
+html body[class] :is(.h3-title,.h3-cta h2){font-size:var(--s-sekcija);line-height:1.05;letter-spacing:-.03em}
+html body[class] :is(.h3-feature__name,.h3-card__name,.h3-card--cta h3,.h3-svc h3,.h3-story__step h3,.h3-price h3,.h3-steps strong,.h3-proof__n,.h3-faq__list summary){font-family:var(--naslovi);font-weight:400;font-size:var(--s-kartica);line-height:1.15;letter-spacing:-.02em}
+html body[class] :is(.h3-hero__sub,.h3-lead,.h3-demo__lead,.h3-cta p){font-size:var(--s-uvod);line-height:1.55}
+html body[class] :is(.h3-feature__text,.h3-card__text,.h3-card--cta p:not(.h3-card__meta),.h3-svc p,.h3-steps span,.h3-story__step p,.h3-price p,.h3-faq__list details p,.h3-svc-note){font-size:var(--s-tekst);line-height:1.6}
+html body[class] :is(.h3-kicker,.h3-hero__badge,.h3-hero__note,.h3-proof__l,.h3-feature__meta,.h3-card__meta,.h3-tags li,.h3-role span,.h3-pill,.h3-story__role,.h3-story__meta,.h3-vid__cap,.h3-vid__cap b,.h3-browser__bar span,.h3-float figcaption,.h3-price__top .h3-pill,.marquee__i){font-size:var(--s-napomena);letter-spacing:0;text-transform:none}
+html body[class] :is(.h3-link,.h3-card__link,.h3-svc .h3-svc__foot,.h3-role strong){font-size:var(--s-dugme)!important;font-weight:600}
+html body[class] :is(.h3-link,.h3-card__link,.h3-svc__foot a,.h3-svc-note a){color:var(--maslina)}
+html body[class] .h3-price .h3-price__n{font-size:var(--s-sekcija);line-height:1;letter-spacing:-.03em}
+html body[class] .h3-price__n small{font-size:var(--s-tekst)}
+html body[class] .h3-steps b,html body[class] .h3-svc__n{font:300 var(--s-sekcija)/1 var(--naslovi);letter-spacing:-.03em;color:var(--mastilo)}
+html body[class] .h3-svc__n{font-size:var(--s-kartica);color:var(--tekst-3)}
+/* dugmad, oznake */
+html body[class] .h3-btn{min-height:var(--dugme);padding:0 var(--r6);gap:var(--r2);font-size:var(--s-dugme)}
+html body[class] :is(.h3-card--cta,.h3-price) .h3-btn{min-height:var(--dugme-malo);padding:0 var(--r5);align-self:flex-start}
+html body[class] .h3-hero .h3-btn--lime{background:none;box-shadow:inset 0 0 0 1.5px var(--mastilo)}
+html body[class] :is(.h3-pill,.h3-story__role,.h3-price__top .h3-pill){height:32px;padding:0 var(--r3);display:inline-flex;align-items:center}
+html body[class] .h3-tags{gap:var(--r2)}html body[class] .h3-tags li{padding:var(--r2) var(--r4)}
+/* sekcije: 96 gore i dole */
+html body[class] .h3-hero{padding-top:calc(64px + var(--sekcija));padding-bottom:var(--sekcija)}
+html body[class] :is(.h3-work,.h3-services,.h3-prices,.h3-story>.h3-wrap,.h3-demo__grid,.h3-process>.h3-wrap,.h3-faq__grid,.h3-cta>.h3-wrap){padding-block:var(--sekcija)}
+html body[class] :is(.h3-story,.h3-demo){margin-top:0}
+html body[class] .h3-head{margin-bottom:var(--r7);gap:var(--r5)}html body[class] .h3-head__text{gap:var(--r4)}
+html body[class] .h3-hero__grid,html body[class] .h3-demo__grid,html body[class] .h3-faq__grid{gap:var(--r8)}
+html body[class] .h3-hero__text{gap:var(--r5)}html body[class] .h3-hero__actions{gap:var(--r3);margin-top:var(--r2)}html body[class] .h3-hero__badge{gap:var(--r3)}
+html body[class] .h3-hero__visual{padding-bottom:var(--r8);max-width:none}html body[class] .h3-float{left:calc(-1*var(--r6))}
+html body[class] .h3-proof__grid{padding-block:var(--r6);gap:var(--r5)}html body[class] .h3-proof__item{gap:var(--r1)}
+html body[class] .marquee{padding:var(--r4) 0}html body[class] .marquee__i{padding:0 var(--r6);opacity:1;color:var(--tekst-3)}
+/* kartice: 32 sa svih strana, 24 između */
+html body[class] :is(.h3-cards,.h3-svc-grid,.h3-steps,.h3-price-grid){gap:var(--r5)}
+html body[class] .h3-feature{border-radius:var(--ugao-kartica);margin-bottom:var(--r5)}html body[class] .h3-feature__body{padding:var(--r7);gap:var(--r5)}
+html body[class] .h3-card__body{padding:var(--kartica);gap:var(--r3)}html body[class] .h3-card--cta{padding:var(--kartica);gap:var(--r5)}
+html body[class] .h3-card--cta>div{gap:var(--r3)!important}
+html body[class] .h3-svc{padding:var(--kartica);gap:var(--r5)}html body[class] .h3-steps li{padding:var(--kartica);gap:var(--r4)}
+html body[class] .h3-price{padding:var(--kartica);gap:var(--r5)}html body[class] .h3-svc-note{margin-top:var(--r5)}
+html body[class] .h3-price__top{align-items:flex-start;gap:var(--r3)}
+html body[class] :is(.h3-float,.h3-role,.h3-demo__shots img,.h3-story__mob){border-radius:var(--ugao-polje)}html body[class] .h3-vid{border-radius:var(--ugao-kartica)}
+html body[class] .h3-browser__bar{padding:var(--r3) var(--r4);gap:var(--r2)}html body[class] .h3-float figcaption{padding:var(--r2) var(--r4)}
+html body[class] .h3-role{padding:var(--r5);gap:var(--r1)}html body[class] .h3-roles{gap:var(--r3)}html body[class] .h3-demo__text{gap:var(--r5)}
+html body[class] .h3-story__grid{gap:var(--r8)}html body[class] .h3-story__step{gap:var(--r4);padding-left:var(--r6)}html body[class] .h3-story__meta{margin-top:var(--r4);gap:var(--r4)}html body[class] .h3-story__cta{margin-top:var(--r5);gap:var(--r5)}html body[class] .h3-story__count b{font-size:var(--s-uvod)}
+html body[class] .h3-story__cta span{font-size:var(--s-napomena);color:var(--tekst-3)}
+html body[class] .h3-faq__intro{gap:var(--r4)}html body[class] .h3-faq__list summary{padding:var(--r5) 0;gap:var(--r5)}html body[class] .h3-faq__list details p{margin:0 0 var(--r5)}html body[class] .h3-faq__list summary::after{font-size:var(--s-kartica)}
+html body[class] .h3-cta .h3-wrap{gap:var(--r5)}html body[class] .h3-cta__actions{gap:var(--r3);margin-top:var(--r2)}
+/* podnožje */
+html body[class] .footer{background:var(--mastilo);border-top:1px solid var(--ploca);color:var(--na-tamnom);padding:var(--r8) max(var(--ivica),calc((100% - var(--sirina))/2)) var(--r6)!important}
+html body[class] .footer__inner{max-width:none}html body[class] .footer__top{gap:var(--r8);padding-bottom:var(--r7);margin-bottom:var(--r5);border-color:#3A3934}
+html body[class] .footer__brand-name{font-size:var(--s-kartica);font-weight:400;margin-bottom:var(--r4);gap:var(--r3)}html body[class] .footer__brand-dot{width:10px;height:10px}
+html body[class] .footer :is(.footer__brand-desc,.footer__links a,.footer__col-title,.footer__bottom,.footer__lang,.footer__lang-sep){font-size:var(--s-napomena);letter-spacing:0;text-transform:none}
+html body[class] .footer__col-title{color:var(--papir);font-weight:600;margin-bottom:var(--r4)}html body[class] .footer__links{gap:var(--r3)}
+html body[class] .footer :is(.footer__bottom-copy,.footer__bottom-center,.footer__lang-sep,.footer__lang-item){opacity:1;letter-spacing:0}html body[class] .footer__lang-item.is-active{color:var(--papir);font-weight:600}html body[class] .footer__lang{gap:var(--r2)}
+@media (max-width:1180px){html body[class] .h3-price-grid,html body[class] .h3-steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:767px){
+html body[class] :is(.h3-hero__grid,.h3-demo__grid,.h3-faq__grid,.h3-story__grid){gap:var(--r7)}html body[class] .h3-feature__body{padding:var(--kartica)}html body[class] .h3-head{margin-bottom:var(--r6)}
+html body[class] .h3-float{left:auto;right:calc(-1*var(--r2))}html body[class] .footer__top{gap:var(--r6)}
+html body[class] :is(.h3-price-grid,.h3-steps){grid-template-columns:minmax(0,1fr)}html body[class] :is(.h3-price,.h3-card--cta) .h3-btn{width:auto}}
+/* sitne dopune */
+html body[class] .h3-price p.h3-price__n{font-size:var(--s-sekcija);line-height:1;letter-spacing:-.03em}
+html body[class] .marquee__s{font-size:var(--s-napomena)}
+html body[class] .h3-vid__cap{padding:var(--r2) var(--r4) var(--r2) var(--r2);gap:var(--r2)}html body[class] .h3-vid__cap b{padding:var(--r1) var(--r2)}
+html body[class] .footer__bottom{gap:var(--r3)}
+@media (max-width:767px){html body[class] .nav .nav__cta{display:none}}
+html body[class] :is(h1,h2,h3,.h3-steps strong){text-wrap:balance}
+@media (max-width:900px){html body[class] .h3-story__step{padding-bottom:var(--r7)}}
+/* cene u sve četiri kartice stoje u istoj liniji */
+@media (min-width:1181px){html body[class] .h3-price>:first-child{min-height:76px;align-content:flex-start}}
+
+/* ── sve strane: okviri i naslovi ── */
+html body[class] :is(.faq-hero,.faq-intro,.faq-body,.faq-cta,.kontakt-hero,.kontakt-main,.kontakt-alt,.kontakt-close,.audit-intro,.audit-includes,.audit-pricing,.section){padding-inline:var(--ivica)}
+html body[class] :is(.p3-hero h1,.faq-hero__title,.kontakt-hero__title){font-size:var(--s-strana);line-height:1;letter-spacing:-.035em;font-weight:300}
+html body[class] :is(.p3-svc__text .h3-title,.b3-list__title,.faq-group__title,.faq-cta__title,.audit-intro__title,.kontakt-close__title,.kontakt-success__title){font-size:var(--s-sekcija);line-height:1.05;letter-spacing:-.03em;font-weight:300}
+html body[class] :is(.s3-card h3,.p3-extra__grid strong,.p3-rollout__title,.b3-card__title,.w3-name,.h3-rez__koraci h3,.k3-box h2,.k3-box--dark h3,.b3-box h2,.b3-side__title,.faq__q h3,.audit-card__title,.audit-pricing__value,.p3-hero__stats strong,.p3-facts .p3-price,.p3-support__price b){font-family:var(--naslovi);font-weight:400;font-size:var(--s-kartica);line-height:1.15;letter-spacing:-.02em}
+html body[class] :is(.p3-hero__sub,.faq-hero__sub,.kontakt-hero__sub,.faq-intro__text,.b3-lead){font-size:var(--s-uvod);line-height:1.55;font-weight:400;opacity:1;color:var(--tekst-2)}
+html body[class] :is(.p3-hero,.faq-hero,.kontakt-hero){padding-top:calc(64px + var(--sekcija));padding-bottom:var(--r8)}
+html body[class] :is(.p3-svc,.p3-support,.p3-extra,.p3-prices,.s3-pocetna,.h3-rez>.h3-wrap,.b3-article,.faq-cta,.kontakt-close,.audit-intro,.audit-includes){padding-block:var(--sekcija)}
+html body[class] :is(.s3-pregled,.s3-slika,.w3-list){padding-bottom:var(--sekcija)}
+html body[class] .h3-rez.s3-rez>.h3-wrap{padding-block:0 var(--sekcija)}
+html body[class] .b3-list{padding-block:var(--sekcija)}html body[class] .b3-list+.b3-list{padding-top:0}
+/* ── kartice ── */
+html body[class] .s3-card__text{padding:var(--kartica);gap:var(--r3)}html body[class] .s3-card :is(p,.s3-card__dno){font-size:var(--s-tekst)}html body[class] .s3-card .s3-card__za{font-size:var(--s-napomena)}
+html body[class] .s3-grid{gap:var(--r5)}html body[class] :is(.w3-body,.b3-card,.b3-box,.k3-box,.k3-formcard,.audit-card,.kf__sum){padding:var(--kartica)}
+html body[class] :is(.b3-side__cta,.p3-rollout li,.b3-toc:not(.b3-toc--side),.b3-note){padding:var(--r5)}
+html body[class] :is(.audit-card,.k3-formcard){border-radius:var(--ugao-kartica)}
+html body[class] :is(.b3-card__text,.w3-text,.w3-focus,.h3-rez__koraci p,.p3-extra__grid span,.p3-list li,.p3-facts dd,.p3-note,.b3-body,.b3-box p,.b3-table,.b3-toc--inline ol,.audit-intro__t,.audit-card__list li,.faq__a-inner,.kontakt-submit__note,.kontakt-next__body){font-size:var(--s-tekst);line-height:1.6}
+html body[class] .h3-price h3{text-wrap:wrap}
+/* ── sitni natpisi: 14, običnim slovima, puna čitljivost ── */
+html body[class] :is([class*="__label"],[class*="__kicker"],.kontakt-field__hint,[class*="__error"],[class*="__meta"],[class*="__note"],[class*="__side"],[class*="__foot"]:not(.h3-svc__foot),[class*="__privacy"],[class*="__next-label"]):not(.c-ring__label):not(.kontakt-submit__note){font-family:var(--tekst);letter-spacing:0;text-transform:none;opacity:1}
+html body[class] :is(.faq-hero__label,.faq-hero__meta,.faq-intro__side,.faq-cta__label,.kontakt-hero__label,.kontakt-close__label,.audit-intro__label,.audit-includes__label,.audit-card__kicker,.audit-pricing__label,.w3-meta){font-size:var(--s-napomena);font-weight:600;letter-spacing:0;text-transform:none;color:var(--maslina);opacity:1}
+html body[class] :is(.faq-hero__meta,.faq-intro__side){color:var(--tekst-3);font-weight:400}
+html body[class] :is(.faq-cta,.kontakt-close,.audit-card--ink,.kontakt-hero) :is([class*="__label"],[class*="__kicker"]){color:var(--limeta)}
+html body[class] :is(.faq-cta__body,.kontakt-close__body){font-size:var(--s-uvod);color:var(--na-tamnom);opacity:1}
+html body[class] :is(.faq-cta__title,.kontakt-close__title,.audit-intro__title,.audit-pricing__value,.faq-hero__title,.kontakt-hero__title) em{opacity:1}
+html body[class] :is(.faq-group__intro,.audit-includes__sub,.audit-pricing__note,.audit-intro__t,.audit-card__list li,.faq__a-inner){opacity:1;color:var(--tekst-2)}
+html body[class] .audit-card--ink :is(.audit-card__list li,.audit-card__foot,.audit-card__price){color:var(--na-tamnom)}
+html body[class] .faq-body .faq__item:not(.is-open) .faq__a-inner{opacity:0}
+html body[class] :is(.faq-group__n,.audit-intro__n){font:300 var(--s-sekcija)/1 var(--naslovi);opacity:1;color:var(--tekst-3)}
+html body[class] .audit-intro__n{font-size:var(--s-kartica)}
+html body[class] .audit-card__price{opacity:1;font-size:var(--s-sekcija);font-style:normal;color:var(--mastilo)}html body[class] .audit-card--ink .audit-card__price{color:var(--papir)}
+html body[class] .audit-intro__h{font-size:var(--s-tekst);font-weight:600}
+/* ── dugmad i polja ── */
+html body[class] :is(.btn-primary,.btn-accent,.btn-primary-light,.btn-outline-light){min-height:var(--dugme);padding:0 var(--r6);gap:var(--r2);font-size:var(--s-dugme);font-weight:600;letter-spacing:0;border-radius:var(--ugao-pun)}
+html body[class] :is(.w3-actions,.b3-side__cta,.b3-box) .h3-btn{min-height:var(--dugme-malo);padding:0 var(--r5);font-size:var(--s-dugme)}
+html body[class] .p3-chip{min-height:var(--dugme-malo);padding:0 var(--r4);font-size:var(--s-dugme)}
+html body[class] .kontakt-input{min-height:var(--polje);padding:var(--r3) var(--r4);border:0;border-radius:var(--ugao-polje);background:var(--bela);box-shadow:inset 0 0 0 1px var(--obod);font-size:16px}
+html body[class] .kontakt-input::placeholder{color:var(--tekst-3);opacity:1}html body[class] .kontakt-input:focus{box-shadow:inset 0 0 0 2px var(--mastilo)}
+html body[class] .kontakt-field.is-error .kontakt-input{box-shadow:inset 0 0 0 2px var(--greska)}
+html body[class] .kontakt-field__label{font-size:var(--s-napomena);font-weight:600;color:var(--mastilo);margin-bottom:var(--r2)}html body[class] .kontakt-field::after{display:none}
+html body[class] .kontakt-pills{gap:var(--r2);border:0;padding-bottom:0}html body[class] .kontakt-pill+label{display:inline-flex;align-items:center;min-height:var(--dugme-malo);padding:0 var(--r4);font-size:var(--s-napomena);font-weight:600;letter-spacing:0;text-transform:none;opacity:1}
+/* ── najavljeni sistemi ── */
+html body[class] .s3-broj{font-size:var(--s-strana)}html body[class] .s3-broj span{font-size:var(--s-uvod)}
+html body[class] .p3-svc__media .h3-float{right:calc(-1*var(--r4))}html body[class] .p3-svc--rev .p3-svc__media .h3-float{right:auto;left:calc(-1*var(--r4))}
+html body[class] .p3-price-link{display:inline-flex;align-items:center;align-self:flex-start;min-height:var(--dugme-malo);padding:0 var(--r5);border-radius:var(--ugao-pun);box-shadow:inset 0 0 0 1.5px var(--mastilo);font-size:var(--s-dugme);text-decoration:none}
+html body[class] .h3-price .h3-btn{margin-top:auto}html body[class] .h3-btn--linija{background:none;color:var(--mastilo);box-shadow:inset 0 0 0 1.5px var(--mastilo)}html body[class] .h3-btn--linija:hover,html body[class] .p3-price-link:hover{background:var(--mastilo);color:var(--papir)}
+/* ── privatnost ── */
+.legal{max-width:calc(760px + 2*var(--ivica));margin:0 auto;padding:calc(64px + var(--sekcija)) var(--ivica) var(--sekcija);font-size:var(--s-tekst);line-height:1.65}
+.legal h1{font-family:var(--naslovi);font-weight:300;font-size:var(--s-sekcija);line-height:1.05;letter-spacing:-.03em;margin:0 0 var(--r5)}
+.legal h2{font-family:var(--naslovi);font-weight:400;font-size:var(--s-kartica);line-height:1.15;margin:var(--r7) 0 var(--r3)}
+.legal :is(p,ul){margin:0 0 var(--r4)}.legal ul{padding-left:var(--r5);list-style:disc}.legal a{text-decoration:underline}
+.legal button{min-height:var(--dugme-malo);padding:0 var(--r5);border-radius:var(--ugao-pun);border:1px solid currentColor;background:none;font:600 var(--s-dugme)/1 var(--tekst);cursor:pointer}
+html body[class] .b3-body :is(ul,ol){padding-left:var(--r5)}html body[class] .b3-toc--side ol{padding-left:0}
+/* ── tamne površine: linkovi i natpisi ── */
+html body[class] :is(.p3-svc--dark,.w3-card--dark,.h3-demo,.h3-cta,.b3-box,.b3-side__cta,.k3-box--dark) :is(.h3-link,.h3-card__link){color:var(--papir)}
+html body[class] :is(.p3-svc--dark,.w3-card--dark,.h3-demo,.h3-cta,.b3-box,.b3-side__cta,.k3-box--dark) :is(.h3-link,.h3-card__link):hover{color:var(--limeta)}
+html body[class] .w3-card--dark .w3-meta{color:var(--limeta)}
+html body[class] .w3-card--dark :is(.w3-text,.w3-focus),html body[class] .p3-svc--dark :is(.h3-lead,.p3-facts dd){color:var(--linija)}html body[class] .p3-svc--dark .p3-facts .p3-price{color:var(--papir)}
+html body[class] .kontakt-hero :is(.kontakt-hero__sub,[class*="sub"],li,li *),html body[class] .kontakt-close :is(p,[class*="body"],[class*="sub"]):not([class*="label"]){color:var(--linija);opacity:1}
+html body[class] .kontakt-hero li :first-child{color:var(--na-tamnom)}
+/* ── kontakt i audit: bočna kolona ── */
+html body.page-kontakt .kontakt-main__inner{max-width:var(--sirina);padding-inline:0}
+html body[class] :is(.kontakt-next__n,.kontakt-step__n,.kontakt-info__n,.kontakt-info__step-n){font:300 var(--s-kartica)/1 var(--naslovi);color:var(--tekst-3);opacity:1}
+/* ── članak ── */
+html body[class] .b3-body h2{font-family:var(--naslovi);font-weight:400;font-size:var(--s-kartica);line-height:1.15;letter-spacing:-.02em;margin-top:var(--r7)}html body[class] .b3-body h2+*{margin-top:var(--r3)}
+html body[class] .b3-body .b3-box h2{margin-top:0}html body[class] .b3-toc--side :is(ol,a){font-size:var(--s-napomena)}
+html body[class] .b3-body ul:not([class]){list-style:disc}
+html body[class] .kontakt-formhead{font:400 var(--s-kartica)/1.15 var(--naslovi);letter-spacing:-.02em;text-transform:none;opacity:1;color:var(--mastilo)}html body[class] .kontakt-formhead__n{font:600 var(--s-napomena)/1 var(--tekst);color:var(--maslina);opacity:1}
+html body[class] .kontakt-info__title{font-family:var(--naslovi);font-weight:400;font-size:var(--s-kartica);line-height:1.15}html body[class] .kontakt-step__title{font-size:var(--s-tekst);font-weight:600}
+html body[class] :is(.kontakt-step__text,.kontakt-trust__text,.kontakt-trust__quote,.kontakt-alt__value){font-size:var(--s-tekst);line-height:1.6;opacity:1;color:var(--tekst-2)}
+html body[class] :is(.p3-svc--dark,.w3-card--dark,.h3-demo,.h3-vid) :is(.h3-browser__bar,.w3-bar) span{color:var(--na-tamnom)}
+html body[data-dark-hero] .nav:not(.is-scrolled) :is(.nav__lang-item,.nav__lang-sep){color:var(--na-tamnom)}html body[data-dark-hero] .nav:not(.is-scrolled) .nav__lang-item.is-active{color:var(--papir)}
+html body[class] .logo-i__dot{top:.24em}
+html body[class] .kontakt-textarea{min-height:144px}
+html body[class] .h3-hero__note{text-wrap:balance}
+/* ── meni: do 1023 dugme sa tri crte, da se stavke ne sudaraju ── */
+@media (max-width:1023px){html body[class] .nav :is(.nav__links,.nav__lang,.nav__cta){display:none}html body[class] .nav .nav__burger{display:flex}}
+@media (min-width:1024px) and (max-width:1199px){html body[class] .nav__links{gap:var(--r5)}}
+/* naslov koji se otkriva: mesta za repove slova (g, j, p) */
+html body[class] .reveal-clip{padding-bottom:.18em}html body[class] .reveal-clip>*{padding-bottom:.18em;margin-bottom:-.18em}
+html body[class] .faq-body .faq__item.is-open .faq__a-inner{opacity:1}
+/* meni na telefonu: sitni natpisi */
+html body[class] .nav__mobile-lang,html body[class] .nav__mobile-lang .nav__lang-item{font-size:var(--s-napomena);letter-spacing:0;opacity:1;color:var(--tekst-3)}html body[class] .nav__mobile-lang .nav__lang-item.is-active{color:var(--mastilo);font-weight:600}
+html body[class] .nav__mobile .nav__mobile-cta{font:600 var(--s-dugme)/1 var(--tekst);letter-spacing:0;color:var(--maslina);opacity:1}

@@ -77,7 +77,7 @@
       var ms = Math.max.apply(0, d.map(function (x) { return x.prodaje; }).concat(1));
       var X = function (i) { return L + (W - L - R) * (n === 1 ? .5 : i / (n - 1)); }, Y = function (v) { return T + (H - T) * (1 - v / mx); }, osn = H + 34 + B;
       var g = s('svg', { viewBox: '0 0 ' + W + ' ' + (osn + 22), height: osn + 22, role: 'img', 'aria-label': 'Ulazi po danu i prodaje po danu. Tabela je ispod grafikona.' });
-      for (var v = 0; v <= mx; v += ko) g.append(s('line', { x1: L, x2: W - R, y1: Y(v), y2: Y(v), stroke: '#e4e5dd' }), s('text', { x: L - 8, y: Y(v) + 4, 'text-anchor': 'end' }, br(v)));
+      for (var v = 0; v <= mx; v += ko) g.append(s('line', { x1: L, x2: W - R, y1: Y(v), y2: Y(v), stroke: '#DDD7CC' }), s('text', { x: L - 8, y: Y(v) + 4, 'text-anchor': 'end' }, br(v)));
       /* Glatka kriva kroz svaku tačku; nagib je ograničen, pa linija ne prelazi stvarne vrednosti */
       var nag = function (a) {
         var k = [], m = [], i; for (i = 0; i < a.length - 1; i++) k.push(a[i + 1] - a[i]);
@@ -89,14 +89,14 @@
       };
       var naKrivoj = function (a, m, f) { var i = Math.min(a.length - 2, Math.floor(f)), u = f - i; if (i < 0) return a[0]; var u2 = u * u, u3 = u2 * u; return (2 * u3 - 3 * u2 + 1) * a[i] + (u3 - 2 * u2 + u) * m[i] + (3 * u2 - 2 * u3) * a[i + 1] + (u3 - u2) * m[i + 1]; };
       var uz = d.map(function (x) { return x.ulazi; });
-      g.append(s('path', { d: put(pre), fill: 'none', stroke: '#a9ab9e', 'stroke-width': 1.5 }), s('path', { d: put(uz) + 'L' + X(n - 1) + ' ' + Y(0) + 'L' + X(0) + ' ' + Y(0) + 'Z', fill: '#4f7a14', opacity: .1 }), s('path', { d: put(uz), fill: 'none', stroke: '#4f7a14', 'stroke-width': 2, 'stroke-linejoin': 'round', 'stroke-linecap': 'round' }));
+      g.append(s('path', { d: put(pre), fill: 'none', stroke: '#8A8478', 'stroke-width': 1.5 }), s('path', { d: put(uz) + 'L' + X(n - 1) + ' ' + Y(0) + 'L' + X(0) + ' ' + Y(0) + 'Z', fill: '#3E5A12', opacity: .1 }), s('path', { d: put(uz), fill: 'none', stroke: '#3E5A12', 'stroke-width': 2, 'stroke-linejoin': 'round', 'stroke-linecap': 'round' }));
       d.forEach(function (x, i) { if (ob[x.dan]) g.append(s('circle', { cx: X(i), cy: 7, r: 4.5, fill: '#14150f' })); });
-      g.append(s('text', { x: L, y: H + 24 }, 'Prodaje'), s('line', { x1: L, x2: W - R, y1: osn, y2: osn, stroke: '#c9cbbf' }));
+      g.append(s('text', { x: L, y: H + 24 }, 'Prodaje'), s('line', { x1: L, x2: W - R, y1: osn, y2: osn, stroke: '#BDB7AA' }));
       var bw = Math.min(24, Math.max(2, (W - L - R) / n - 2));
-      d.forEach(function (x, i) { if (!x.prodaje) return; var vis = (B - 4) * x.prodaje / ms, lx = Math.min(W - R - bw, Math.max(L, X(i) - bw / 2)), r = Math.min(4, bw / 2, vis); g.append(s('path', { d: 'M' + lx + ' ' + osn + 'v' + -(vis - r) + 'q0 ' + -r + ' ' + r + ' ' + -r + 'h' + (bw - 2 * r) + 'q' + r + ' 0 ' + r + ' ' + r + 'v' + (vis - r) + 'z', fill: '#4f7a14' })); });
+      d.forEach(function (x, i) { if (!x.prodaje) return; var vis = (B - 4) * x.prodaje / ms, lx = Math.min(W - R - bw, Math.max(L, X(i) - bw / 2)), r = Math.min(4, bw / 2, vis); g.append(s('path', { d: 'M' + lx + ' ' + osn + 'v' + -(vis - r) + 'q0 ' + -r + ' ' + r + ' ' + -r + 'h' + (bw - 2 * r) + 'q' + r + ' 0 ' + r + ' ' + r + 'v' + (vis - r) + 'z', fill: '#3E5A12' })); });
       var kol = Math.min(n, Math.max(2, Math.floor(W / 110)));
       for (var q = 0; q < kol; q++) { var ix = Math.round(q * (n - 1) / (kol - 1 || 1)); g.append(s('text', { x: X(ix), y: osn + 18, 'text-anchor': q === 0 ? 'start' : q === kol - 1 ? 'end' : 'middle' }, dat(d[ix].dan))); }
-      var nz = nag(uz), lin = s('line', { x1: 0, x2: 0, y1: 0, y2: osn, stroke: '#14150f', 'stroke-opacity': .45 }), tac = s('circle', { r: 5, fill: '#4f7a14', stroke: '#fff', 'stroke-width': 2 }), mar = s('g', { visibility: 'hidden' }, lin, tac); g.append(mar);
+      var nz = nag(uz), lin = s('line', { x1: 0, x2: 0, y1: 0, y2: osn, stroke: '#14150f', 'stroke-opacity': .45 }), tac = s('circle', { r: 5, fill: '#3E5A12', stroke: '#fff', 'stroke-width': 2 }), mar = s('g', { visibility: 'hidden' }, lin, tac); g.append(mar);
       var tu = n - 1, cilj = tu, sad = null, lev = 0, ram = 0, pisan = -1, mirno = matchMedia('(prefers-reduced-motion: reduce)').matches;
       function pisi(i) {
         if (i === pisan) return; pisan = i;

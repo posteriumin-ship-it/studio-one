@@ -5,15 +5,15 @@
    - krupniji i tamniji sitni natpisi
    ============================================================ */
 :root {
-  --olive: #3E5A12;
-  --paper: #F4F1EB;
-  --paper-2: #EDE9E1;
-  --line: #DDD7CC;
-  --text-2: #3B3934;
-  --text-3: #5A564D;
+  --olive: var(--maslina);
+  --paper: var(--papir);
+  --paper-2: var(--papir-2);
+  --line: var(--linija);
+  --text-2: var(--tekst-2);
+  --text-3: var(--tekst-3);
   /* --haze je korišćen za sitan tekst; tamniji ton prolazi kontrast */
-  --haze: #67635A;
-  --radius: 16px;
+  --haze: var(--tekst-3);
+  --radius: var(--ugao-kartica);
 }
 
 /* Mreža linija u pozadini heroja („milimetarski papir") — uklonjena. */
@@ -24,11 +24,11 @@
   color: var(--olive);
   border-color: rgba(62, 90, 18, 0.45);
   font-family: var(--font-sans);
-  font-size: 12px;
+  font-size: var(--s-napomena);
   letter-spacing: 0.02em;
   text-transform: none;
   font-weight: 600;
-  padding: 4px 10px;
+  padding: 4px 12px;
   opacity: 1;
 }
 .kontakt-info__note { border-left-color: var(--olive); opacity: 1; }
@@ -38,11 +38,10 @@
 .svc-section__bg-n { display: none !important; }
 
 /* Monospace natpisi → isti sans kao tekst, malo krupniji i tamniji. */
-:root { --font-mono: 'Inter Tight', system-ui, sans-serif; }
 
 /* Usluge: limeta traka iznad primarne sekcije → tamna, tabovi čitljiviji. */
 .svc-section--primary::before { background: var(--ink) !important; }
-.svc-nav__item { opacity: .55; font-size: 13px; }
+.svc-nav__item { opacity: .55; font-size: var(--s-napomena); }
 .svc-nav__item.is-active { opacity: 1; }
 
 /* Usluge: kada traka sa tabovima pređe na tamno, i slova postaju svetla
@@ -57,19 +56,6 @@
   input[type="submit"], input[type="button"], input[type="checkbox"], input[type="radio"] {
     cursor: none !important;
   }
-}
-
-/* Do 1440 px sadržaj je u okviru od 1280 px i meni je poravnat sa njim. */
-@media (min-width: 1100px) and (max-width: 1439px) {
-  .nav { padding-inline: max(var(--gutter), calc((100% - 1280px) / 2 + 32px)); }
-}
-/* Od 1440 px naviše sajt ide preko cele širine ekrana, sa istim
-   bočnim razmakom za meni, sadržaj i podnožje. */
-@media (min-width: 1440px) {
-  :root { --max: none; --side: clamp(48px, 4.2vw, 96px); --gutter: var(--side); }
-  .nav { padding-inline: var(--side); }
-  html .h3-wrap, html .page-kontakt .kontakt-main__inner { max-width: none; padding-inline: var(--side); }
-  .footer { padding-inline: var(--side) !important; }
 }
 
 /* Veliki i ultraširoki ekrani (2560, 3440…): ceo sajt se srazmerno uveća,

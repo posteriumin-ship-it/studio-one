@@ -41,7 +41,7 @@
 
 /* ── Logo ──────────────────────────────────────────────────── */
 .nav__logo {
-  font-family: var(--font-serif); font-weight: 400; font-size: 20px;
+  font-family: var(--font-serif); font-weight: 400; font-size: var(--s-uvod);
   letter-spacing: -.03em;
   display: inline-flex; align-items: center; gap: 8px;
   color: var(--nav-fg);
@@ -54,8 +54,8 @@
 
 /* ── Primary links ─────────────────────────────────────────── */
 .nav__links {
-  display: flex; align-items: center; gap: clamp(20px, 2.5vw, 40px);
-  font-family: var(--font-sans); font-size: 13px; letter-spacing: .02em;
+  display: flex; align-items: center; gap: var(--raz-24-48);
+  font-family: var(--font-sans); font-size: var(--s-napomena); letter-spacing: .02em;
   opacity: .8;
 }
 .nav__links a {
@@ -66,10 +66,10 @@
 
 /* ── CTA pill ──────────────────────────────────────────────── */
 .nav__cta {
-  font-family: var(--font-sans); font-size: 13px; letter-spacing: .04em;
+  font-family: var(--font-sans); font-size: var(--s-napomena); letter-spacing: .04em;
   color: var(--nav-fg);
   border: 1px solid var(--nav-border);
-  padding: 10px 22px; border-radius: 999px;
+  padding: 12px 24px; border-radius: var(--ugao-pun);
   white-space: nowrap;
   transition: background 250ms var(--ease),
               color      250ms var(--ease),
@@ -78,12 +78,12 @@
 
 /* ── Language switcher ─────────────────────────────────────── */
 .nav__lang {
-  display: flex; align-items: center; gap: 7px;
-  font-family: var(--font-mono); font-size: 10px;
+  display: flex; align-items: center; gap: 8px;
+  font-family: var(--font-mono); font-size: var(--s-napomena);
   letter-spacing: .18em; text-transform: uppercase;
   color: var(--nav-fg);
 }
-.nav__lang-sep { opacity: .2; font-size: 11px; }
+.nav__lang-sep { opacity: .2; font-size: var(--s-napomena); }
 .nav__lang-item {
   color: inherit; opacity: .3;
   transition: opacity 220ms var(--ease);
@@ -108,7 +108,7 @@ body[data-dark-hero] .nav:not(.is-scrolled) {
   flex-direction: column;
   justify-content: space-between;
   width: 44px; height: 44px;
-  padding: 15px 8px;
+  padding: 16px 8px;
   background: none; border: 0;
   cursor: pointer;
 }
@@ -128,10 +128,10 @@ body[data-dark-hero] .nav:not(.is-scrolled) {
 .nav__mobile {
   position: fixed; inset: 0; z-index: 190;
   display: flex; flex-direction: column;
-  align-items: center; justify-content: center; gap: 28px;
+  align-items: center; justify-content: center; gap: 32px;
   background: var(--bone);
   font-family: var(--font-serif); font-weight: 300;
-  font-size: clamp(28px, 7vw, 44px); letter-spacing: -.02em;
+  font-size: var(--s-sekcija); letter-spacing: -.02em;
 
   /* Closed: invisible AND removed from tab order.
      visibility is delayed so the fade-out can play first. */
@@ -156,12 +156,12 @@ body[data-dark-hero] .nav:not(.is-scrolled) {
 
 /* Mobile-menu language switcher — inherits .nav__lang-item colors */
 .nav__mobile-lang {
-  display: flex; align-items: center; gap: 10px;
-  font-family: var(--font-mono); font-size: 11px;
+  display: flex; align-items: center; gap: 12px;
+  font-family: var(--font-mono); font-size: var(--s-napomena);
   letter-spacing: .2em; text-transform: uppercase;
   color: var(--ink);
 }
-.nav__mobile-lang .nav__lang-item { font-size: 11px; }
+.nav__mobile-lang .nav__lang-item { font-size: var(--s-napomena); }
 
 /* ── Breakpoint: hide desktop nav, show burger ─────────────── */
 @media (max-width: 767px) {
@@ -211,11 +211,11 @@ body[data-dark-hero] .nav:not(.is-scrolled) {
 }
 
 /* ── Pristanak za kolačiće (js/nav.js) ─────── */
-.cookie-bar { position: fixed; left: 16px; bottom: 16px; z-index: 900; width: min(420px, calc(100vw - 32px)); padding: 18px 20px; border-radius: 16px; background: var(--ink, #0a0a0a); color: var(--paper, #f6f3ee); box-shadow: 0 12px 40px rgba(0,0,0,.28); font-size: 15px; line-height: 1.5; }
-.cookie-bar p { margin: 0 0 14px; color: inherit; }
+.cookie-bar { position: fixed; left: 16px; bottom: 16px; z-index: 900; width: min(420px, calc(100vw - 32px)); padding: 16px 24px; border-radius: var(--ugao-kartica); background: var(--ink, #0a0a0a); color: var(--paper, #f6f3ee); box-shadow: 0 12px 40px rgba(0,0,0,.28); font-size: var(--s-dugme); line-height: 1.5; }
+.cookie-bar p { margin: 0 0 16px; color: inherit; }
 .cookie-bar a { color: inherit; text-decoration: underline; }
-.cookie-bar__btns { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
-.cookie-bar button { min-height: 44px; border-radius: 999px; border: 1px solid rgba(246,243,238,.45); background: transparent; color: inherit; font: inherit; font-weight: 500; cursor: pointer; }
+.cookie-bar__btns { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.cookie-bar button { min-height: 44px; border-radius: var(--ugao-pun); border: 1px solid rgba(246,243,238,.45); background: transparent; color: inherit; font: inherit; font-weight: 500; cursor: pointer; }
 .cookie-bar button:hover { background: rgba(246,243,238,.12); }
 .cookie-bar button:focus-visible { outline: 2px solid var(--accent, #c3f73a); outline-offset: 2px; }
 

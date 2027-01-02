@@ -1,15 +1,40 @@
-/* ============================================================
-   TOKENS — Studio One Design System
-   ============================================================ */
+/* STUDIO ONE: jedino mesto za boje, slova, razmake i mere. Vrednost koje nema ovde ne ide na sajt. */
+:root{
+  /* boje: glavne */
+  --papir:#F4F1EB; --mastilo:#0A0A0A; --maslina:#3E5A12; --limeta:#C3F73A;
+  /* boje: pomoćne */
+  --bela:#FFFFFF; --papir-2:#EDE9E1; --linija:#DDD7CC; --obod:#8A8478;
+  --tekst-2:#3B3934; --tekst-3:#5A564D; --ploca:#1E1E1C; --na-tamnom:#BDB7AA;
+  --limeta-2:#B4E52A; --greska:#A3301C;
+  /* slova */
+  --naslovi:'Fraunces',Georgia,serif; --tekst:'Inter Tight',system-ui,sans-serif;
+  --s-strana:clamp(44px,5.6vw,80px); --s-sekcija:clamp(36px,3.9vw,56px); --s-kartica:28px;
+  --s-uvod:20px; --s-tekst:17px; --s-dugme:16px; --s-napomena:14px;
+  /* razmaci */
+  --r1:4px; --r2:8px; --r3:12px; --r4:16px; --r5:24px; --r6:32px; --r7:48px; --r8:64px; --r9:96px;
+  /* mere */
+  --sirina:1280px; --ivica:32px; --sekcija:96px; --kartica:32px;
+  --dugme:52px; --dugme-malo:44px; --polje:52px; --stavka:44px;
+  --ugao-polje:12px; --ugao-kartica:16px; --ugao-pun:999px;
+  /* pokret */
+  --brzo:200ms; --srednje:450ms; --sporo:900ms; --kriva:cubic-bezier(.2,.8,.2,1);
+}
+@media (max-width:767px){:root{--s-kartica:24px; --s-uvod:18px; --ivica:24px; --sekcija:64px; --kartica:24px}}
+
+/* razmaci koji se na telefonu smanjuju: --raz-telefon-računar */
+:root{--raz-8-12:12px; --raz-8-16:16px; --raz-8-24:24px; --raz-12-24:24px; --raz-16-24:24px; --raz-16-32:32px; --raz-24-32:32px; --raz-24-48:48px; --raz-24-64:64px; --raz-32-48:48px; --raz-32-64:64px; --raz-32-96:96px; --raz-48-64:64px; --raz-48-96:96px; --raz-64-96:96px;}
+@media (max-width:767px){:root{--raz-8-12:8px; --raz-8-16:8px; --raz-8-24:8px; --raz-12-24:12px; --raz-16-24:16px; --raz-16-32:16px; --raz-24-32:24px; --raz-24-48:24px; --raz-24-64:24px; --raz-32-48:32px; --raz-32-64:32px; --raz-32-96:32px; --raz-48-64:48px; --raz-48-96:48px; --raz-64-96:64px;}}
+
+/* ── Stara imena, sva vode na paket (koriste ih ostali stilovi sajta) ── */
 :root {
   /* Colors */
-  --ink:       #0A0A0A;
-  --bone:      #F6F3EE;
-  --fog:       #E7E3DB;
-  --fog2:      #D9D4C9;
-  --graphite:  #3A3A3A;
-  --haze:      #9A968E;
-  --accent:    #C3F73A;
+  --ink:       var(--mastilo);
+  --bone:      var(--papir);
+  --fog:       var(--papir-2);
+  --fog2:      var(--linija);
+  --graphite:  var(--tekst-2);
+  --haze:      var(--tekst-3);
+  --accent:    var(--limeta);
 
   /* WwD step backgrounds */
   --wwd-bg-1: #F6F3EE;
@@ -26,7 +51,7 @@
   /* Typography */
   --font-serif: 'Fraunces', Georgia, serif;
   --font-sans:  'Inter Tight', system-ui, sans-serif;
-  --font-mono:  'JetBrains Mono', 'Courier New', monospace;
+  --font-mono:  var(--font-sans);
 
   /* Easing */
   --ease:      cubic-bezier(0.2, 0.8, 0.2, 1);
@@ -34,18 +59,18 @@
   --ease-in:   cubic-bezier(0.65, 0, 1, 1);
 
   /* Layout */
-  --max:    1440px;
-  --gutter: clamp(20px, 5vw, 80px);
+  --max:    var(--sirina);
+  --gutter: var(--ivica);
 
   /* Section vertical rhythm */
-  --sv: clamp(84px, 9vw, 144px);
+  --sv: var(--sekcija);
 
   /* Type scale */
-  --t-xs:   11px;
-  --t-sm:   13px;
-  --t-base: clamp(15px, 1.1vw, 17px);
-  --t-md:   clamp(18px, 2vw, 26px);
-  --t-lg:   clamp(28px, 4vw, 54px);
-  --t-xl:   clamp(40px, 7vw, 100px);
-  --t-2xl:  clamp(48px, 9vw, 148px);
+  --t-xs:   var(--s-napomena);
+  --t-sm:   var(--s-napomena);
+  --t-base: var(--s-tekst);
+  --t-md:   var(--s-uvod);
+  --t-lg:   var(--s-sekcija);
+  --t-xl:   var(--s-strana);
+  --t-2xl:  var(--s-strana);
 }

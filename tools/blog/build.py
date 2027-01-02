@@ -38,7 +38,7 @@ def head(title, desc, url, prefix, ld, og_type="website"):
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,ital,wght@9..144,0,300;9..144,0,400;9..144,1,300;9..144,1,400&family=Inter+Tight:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,ital,wght@9..144,0,300;9..144,0,400;9..144,1,300;9..144,1,400&family=Inter+Tight:wght@300;400;500;600&display=swap" rel="stylesheet">
   <link rel="icon" href="{prefix}favicon.svg" type="image/svg+xml">
 
   <link rel="stylesheet" href="{prefix}css/tokens.css">
@@ -51,6 +51,7 @@ def head(title, desc, url, prefix, ld, og_type="website"):
   <link rel="stylesheet" href="{prefix}css/home-v3.css">
   <link rel="stylesheet" href="{prefix}css/pages-v3.css">
   <link rel="stylesheet" href="{prefix}css/blog.css">
+  <link rel="stylesheet" href="{prefix}css/paket.css">
   <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
   <script defer src="/_vercel/insights/script.js"></script>
 </head>

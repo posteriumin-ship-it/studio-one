@@ -11,9 +11,9 @@
   */
   min-height: 100svh;
   padding:
-    calc(64px + clamp(28px, 4vw, 56px))
+    calc(64px + var(--raz-32-64))
     var(--gutter)
-    clamp(60px, 8vw, 120px);
+    var(--raz-64-96);
   display: flex; flex-direction: column; justify-content: flex-end;
   position: relative; overflow: hidden;
 }
@@ -40,7 +40,7 @@
   font-family: var(--font-mono);
   font-size: var(--t-xs); letter-spacing: .22em; text-transform: uppercase;
   opacity: .55;
-  margin: 0 0 clamp(28px, 4vw, 56px);
+  margin: 0 0 var(--raz-32-64);
   overflow: hidden;
 }
 .hero__eyebrow span { display: inline-block; }
@@ -49,36 +49,36 @@
   font-family: var(--font-serif); font-weight: 300;
   font-size: var(--t-2xl);
   line-height: .92; letter-spacing: -.04em;
-  max-width: 14ch; margin: 0 0 clamp(44px, 5.5vw, 88px);
+  max-width: 14ch; margin: 0 0 var(--raz-48-96);
 }
 .hero__line { display: block; overflow: hidden; }
 .hero__line span { display: block; }
 
 .hero__bottom {
   display: grid; grid-template-columns: 1fr auto;
-  align-items: flex-end; gap: 40px;
+  align-items: flex-end; gap: 48px;
   border-top: 1px solid rgba(10,10,10,.12);
-  padding-top: clamp(22px, 2.5vw, 36px);
+  padding-top: var(--raz-24-32);
 }
 .hero__sub {
   font-size: var(--t-base); line-height: 1.55; opacity: .72; max-width: 52ch;
 }
-.hero__actions { display: flex; align-items: center; gap: 20px; flex-shrink: 0; }
+.hero__actions { display: flex; align-items: center; gap: 24px; flex-shrink: 0; }
 
 .hero__stats {
   position: absolute; bottom: clamp(60px, 8vw, 120px); right: var(--gutter);
-  display: flex; flex-direction: column; gap: 18px;
+  display: flex; flex-direction: column; gap: 16px;
   z-index: 1; text-align: right;
 }
 .hero__stat { display: flex; flex-direction: column; }
 .hero__stat-n {
   font-family: var(--font-serif); font-weight: 300; font-style: italic;
-  font-size: clamp(22px, 2.4vw, 32px); line-height: 1; letter-spacing: -.02em;
+  font-size: var(--s-kartica); line-height: 1; letter-spacing: -.02em;
 }
 .hero__stat-l {
-  font-family: var(--font-mono); font-size: 10px;
+  font-family: var(--font-mono); font-size: var(--s-napomena);
   letter-spacing: .14em; text-transform: uppercase; opacity: .45;
-  margin-top: 3px;
+  margin-top: 4px;
 }
 
 /* Hide stats below 1200px — prevents CTA / stats overlap at medium desktop */
@@ -87,7 +87,7 @@
 }
 /* At wide viewports: reserve right column so stats never collide with content */
 @media (min-width: 1200px) {
-  .hero__content { padding-right: 160px; }
+  .hero__content { padding-right: 96px; }
 }
 @media (max-width: 768px) {
   .hero__bottom  { grid-template-columns: 1fr; gap: 24px; }

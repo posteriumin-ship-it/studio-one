@@ -30,7 +30,7 @@ button { background: none; border: none; font: inherit; color: inherit; cursor: 
 .c-dot {
   position: fixed; top: 0; left: 0;
   width: 5px; height: 5px;
-  margin: -2.5px 0 0 -2.5px;
+  margin: -4px 0 0 -4px;
   border-radius: 50%;
   background: var(--ink);
   pointer-events: none;
@@ -72,7 +72,7 @@ button { background: none; border: none; font: inherit; color: inherit; cursor: 
 /* Pill state — triggered by hover on interactive elements */
 .c-ring.is-pill {
   width: 86px; height: 26px;
-  border-radius: 13px;
+  border-radius: var(--ugao-polje);
   border-color: var(--ink);
   background: var(--ink);
 }
@@ -87,7 +87,7 @@ button { background: none; border: none; font: inherit; color: inherit; cursor: 
 /* Label inside pill */
 .c-ring__label {
   position: absolute;
-  font-family: var(--font-mono); font-size: 9px;
+  font-family: var(--font-mono); font-size: var(--s-napomena);
   letter-spacing: .16em; text-transform: uppercase;
   color: var(--bone); white-space: nowrap;
   opacity: 0; pointer-events: none;
@@ -113,8 +113,8 @@ button { background: none; border: none; font: inherit; color: inherit; cursor: 
   font-family: var(--font-mono);
   font-size: var(--t-xs); letter-spacing: .22em; text-transform: uppercase;
   opacity: .5;
-  margin-bottom: clamp(26px, 4vw, 52px);
-  display: flex; align-items: center; gap: 14px;
+  margin-bottom: var(--raz-24-48);
+  display: flex; align-items: center; gap: 16px;
 }
 .section__label::before {
   content: ""; width: 22px; height: 1px; background: currentColor; opacity: .6; flex-shrink: 0;
@@ -122,18 +122,18 @@ button { background: none; border: none; font: inherit; color: inherit; cursor: 
 
 /* ── BUTTONS ──────────────────────────────── */
 .btn-primary {
-  display: inline-flex; align-items: center; gap: 10px;
-  font-family: var(--font-sans); font-size: 14px; letter-spacing: .04em;
+  display: inline-flex; align-items: center; gap: 12px;
+  font-family: var(--font-sans); font-size: var(--s-napomena); letter-spacing: .04em;
   line-height: 1.2;
   background: var(--ink); color: var(--bone);
-  padding: 13px 26px; border-radius: 999px; border: 1px solid var(--ink);
+  padding: 12px 24px; border-radius: var(--ugao-pun); border: 1px solid var(--ink);
   transition: background 250ms var(--ease), color 250ms var(--ease);
 }
 .btn-arrow { display: inline-block; transition: transform 250ms var(--ease); }
 
 .btn-ghost {
   display: inline-flex; align-items: center; gap: 8px;
-  font-family: var(--font-sans); font-size: 14px; letter-spacing: .04em;
+  font-family: var(--font-sans); font-size: var(--s-napomena); letter-spacing: .04em;
   line-height: 1.2;
   position: relative; opacity: .65;
 }
@@ -145,29 +145,29 @@ button { background: none; border: none; font: inherit; color: inherit; cursor: 
 }
 
 .btn-accent {
-  display: inline-flex; align-items: center; gap: 10px;
-  font-family: var(--font-sans); font-size: 14px; letter-spacing: .04em;
+  display: inline-flex; align-items: center; gap: 12px;
+  font-family: var(--font-sans); font-size: var(--s-napomena); letter-spacing: .04em;
   line-height: 1.2;
   background: var(--accent); color: var(--ink);
-  padding: 14px 32px; border-radius: 999px; border: 1px solid var(--accent);
+  padding: 16px 32px; border-radius: var(--ugao-pun); border: 1px solid var(--accent);
   transition: background 250ms var(--ease), color 250ms var(--ease);
 }
 
 .btn-primary-light {
-  display: inline-flex; align-items: center; gap: 10px;
-  font-family: var(--font-sans); font-size: 14px; letter-spacing: .04em;
+  display: inline-flex; align-items: center; gap: 12px;
+  font-family: var(--font-sans); font-size: var(--s-napomena); letter-spacing: .04em;
   line-height: 1.2;
   background: var(--bone); color: var(--ink);
-  padding: 14px 32px; border-radius: 999px; border: 1px solid var(--bone);
+  padding: 16px 32px; border-radius: var(--ugao-pun); border: 1px solid var(--bone);
   transition: background 250ms var(--ease), color 250ms var(--ease), border-color 250ms var(--ease);
 }
 
 .btn-outline-light {
-  display: inline-flex; align-items: center; gap: 10px;
-  font-family: var(--font-sans); font-size: 14px; letter-spacing: .04em;
+  display: inline-flex; align-items: center; gap: 12px;
+  font-family: var(--font-sans); font-size: var(--s-napomena); letter-spacing: .04em;
   line-height: 1.2;
   color: var(--bone);
-  padding: 14px 32px; border-radius: 999px;
+  padding: 16px 32px; border-radius: var(--ugao-pun);
   border: 1px solid rgba(246,243,238,.28);
   transition: border-color 300ms var(--ease);
 }
@@ -184,7 +184,7 @@ button { background: none; border: none; font: inherit; color: inherit; cursor: 
   overflow: hidden;
   border-top: 1px solid rgba(10,10,10,.1);
   border-bottom: 1px solid rgba(10,10,10,.1);
-  padding: 13px 0;
+  padding: 12px 0;
 }
 .marquee__track {
   display: flex; gap: 0;
@@ -194,36 +194,36 @@ button { background: none; border: none; font: inherit; color: inherit; cursor: 
 .marquee__i {
   font-family: var(--font-mono);
   font-size: var(--t-xs); letter-spacing: .2em; text-transform: uppercase;
-  opacity: .42; white-space: nowrap; padding: 0 clamp(28px, 3.5vw, 56px);
+  opacity: .42; white-space: nowrap; padding: 0 var(--raz-32-64);
 }
-.marquee__s { opacity: .18; padding: 0 4px; align-self: center; font-size: 10px; }
+.marquee__s { opacity: .18; padding: 0 4px; align-self: center; font-size: var(--s-napomena); }
 
 /* ── MANIFESTO ────────────────────────────── */
 .manifesto { background: var(--bone); }
 .manifesto__grid {
   display: grid; grid-template-columns: 1fr 1fr;
-  gap: clamp(40px, 8vw, 140px); align-items: start;
+  gap: var(--raz-48-96); align-items: start;
 }
 .manifesto__title {
   font-family: var(--font-serif); font-weight: 300;
-  font-size: clamp(36px, 5.5vw, 80px);
+  font-size: var(--s-strana);
   line-height: .95; letter-spacing: -.035em;
 }
 .manifesto__title em { font-style: italic; opacity: .6; }
 .manifesto__body {
   font-size: var(--t-base); line-height: 1.6; opacity: .75;
-  margin-bottom: 28px; max-width: 52ch;
+  margin-bottom: 32px; max-width: 52ch;
 }
 .manifesto__list { display: flex; flex-direction: column; }
 .manifesto__list li {
   font-family: var(--font-mono); font-size: var(--t-xs);
   letter-spacing: .12em; text-transform: uppercase;
-  padding: 14px 0; border-top: 1px solid rgba(10,10,10,.12);
-  display: flex; align-items: center; gap: 14px; opacity: .7;
+  padding: 16px 0; border-top: 1px solid rgba(10,10,10,.12);
+  display: flex; align-items: center; gap: 16px; opacity: .7;
 }
 .manifesto__list li::before { content: attr(data-n); opacity: .4; }
 @media (max-width: 900px) {
-  .manifesto__grid { grid-template-columns: 1fr; gap: 40px; }
+  .manifesto__grid { grid-template-columns: 1fr; gap: 48px; }
 }
 
 /* ── Hover — pointer devices only ──────────────────────────
@@ -256,7 +256,7 @@ button { background: none; border: none; font: inherit; color: inherit; cursor: 
 .work-card__cta:focus-visible {
   outline: 2px solid currentColor;
   outline-offset: 5px;
-  border-radius: 6px;
+  border-radius: var(--ugao-polje);
 }
 
 @media (max-width: 767px) {

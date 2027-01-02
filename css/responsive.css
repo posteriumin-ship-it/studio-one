@@ -56,17 +56,17 @@ body {
 
   /* ── Global section spacing ──────────────── */
   .cta-band {
-    padding: clamp(72px,10vw,120px) var(--gutter);
+    padding: var(--raz-64-96) var(--gutter);
   }
 
   /* ── Homepage hero ───────────────────────── */
   /* hero__stats are already hidden via hero.css at 1199px */
   .hero__headline {
-    font-size: clamp(52px,9vw,110px);
-    margin-bottom: clamp(36px,5vw,64px);
+    font-size: var(--s-strana);
+    margin-bottom: var(--raz-32-64);
   }
   .hero__eyebrow {
-    margin-bottom: clamp(22px,3.5vw,40px);
+    margin-bottom: var(--raz-24-48);
   }
 
   /* ── Packages intro ──────────────────────── */
@@ -86,7 +86,7 @@ body {
   input,
   textarea,
   select {
-    font-size: 16px !important;
+    font-size: var(--s-dugme) !important;
   }
 
   /* Touch-friendly tap targets */
@@ -105,7 +105,7 @@ body {
   .btn-accent,
   .btn-primary-light,
   .btn-outline-light {
-    padding: 14px 24px;
+    padding: 16px 24px;
   }
   /* Pills: increase tap area via padding (inline elements can't use min-height) */
   .kontakt-pill + label {
@@ -121,8 +121,8 @@ body {
 
   /* Section vertical spacing — tighten for mobile */
   .section {
-    padding-top: clamp(56px,9vw,80px);
-    padding-bottom: clamp(56px,9vw,80px);
+    padding-top: var(--raz-64-96);
+    padding-bottom: var(--raz-64-96);
   }
 
 
@@ -131,7 +131,7 @@ body {
   /* Reduce nav height slightly on mobile */
   .nav {
     height: 56px;
-    padding: 0 20px;
+    padding: 0 24px;
   }
 
   /* Mobile menu — premium left-aligned editorial layout */
@@ -145,9 +145,9 @@ body {
   .nav__mobile {
     align-items: flex-start;
     justify-content: flex-start;
-    padding: 88px var(--gutter) calc(clamp(32px,7vw,56px) + env(safe-area-inset-bottom, 0px));
-    gap: clamp(8px,3vw,18px);
-    font-size: clamp(28px,8vw,40px);
+    padding: 96px var(--gutter) calc(var(--raz-32-64) + env(safe-area-inset-bottom, 0));
+    gap: var(--raz-8-16);
+    font-size: var(--s-sekcija);
   }
   /*
      iOS Safari: `body { overflow: hidden }` alone does not prevent
@@ -159,7 +159,7 @@ body {
     touch-action: none;
   }
   .nav__mobile-cta {
-    font-size: 16px;
+    font-size: var(--s-dugme);
     margin-top: 16px;
     letter-spacing: .01em;
     font-family: var(--font-sans);
@@ -167,7 +167,7 @@ body {
   }
   .nav__mobile-lang {
     margin-top: 8px;
-    font-size: 10px;
+    font-size: var(--s-napomena);
   }
 
 
@@ -183,18 +183,18 @@ body {
   .hero {
     min-height: auto;
     justify-content: flex-start;
-    padding-top: calc(56px + clamp(24px,5vw,44px));
-    padding-bottom: clamp(48px,8vw,80px);
+    padding-top: calc(64px + var(--raz-24-48));
+    padding-bottom: var(--raz-48-96);
   }
   .hero__headline {
-    font-size: clamp(40px,10vw,64px);
-    margin-bottom: clamp(28px,5vw,48px);
+    font-size: var(--s-sekcija);
+    margin-bottom: var(--raz-32-48);
   }
   .hero__eyebrow {
-    margin-bottom: clamp(16px,3vw,28px);
+    margin-bottom: var(--raz-16-32);
   }
   .hero__sub {
-    font-size: 15px;
+    font-size: var(--s-dugme);
     opacity: .7;
   }
   /* hero__bottom already 1col at 768px via hero.css */
@@ -208,23 +208,23 @@ body {
 
   /* ── Marquee ──────────────────────────────── */
   .marquee {
-    padding: 11px 0;
+    padding: 12px 0;
   }
   .marquee__i {
-    font-size: 10px;
-    padding: 0 clamp(16px,4vw,32px);
+    font-size: var(--s-napomena);
+    padding: 0 var(--raz-16-32);
   }
 
   /* ── Manifesto ────────────────────────────── */
   /* Grid already 1col at 900px via base.css */
   .manifesto__title {
-    font-size: clamp(32px,9vw,52px);
+    font-size: var(--s-sekcija);
   }
   .manifesto__body {
-    font-size: 15px;
+    font-size: var(--s-dugme);
   }
   .manifesto__list li {
-    font-size: 11px;
+    font-size: var(--s-napomena);
     padding: 12px 0;
   }
 
@@ -234,7 +234,7 @@ body {
     min-height: 0;
   }
   .svc-card__name {
-    font-size: clamp(24px,7vw,36px);
+    font-size: var(--s-sekcija);
   }
 
   /* ── WwD — horizontal swipe cards ────────── */
@@ -258,7 +258,7 @@ body {
     scrollbar-width: none;
     gap: 0;
     height: auto;
-    margin-bottom: clamp(20px,4vw,32px);
+    margin-bottom: var(--raz-24-32);
   }
   .wwd__dots::-webkit-scrollbar { display: none; }
   /*
@@ -277,9 +277,9 @@ body {
     align-items: flex-start;
     justify-content: center;
     min-height: 44px;            /* guarantee tap size on iOS */
-    gap: 5px;
-    padding-right: clamp(18px,4vw,28px);
-    font-size: 9px;
+    gap: 4px;
+    padding-right: var(--raz-16-32);
+    font-size: var(--s-napomena);
     cursor: pointer;
   }
   .wwd__dot:focus-visible {
@@ -327,25 +327,25 @@ body {
     pointer-events: auto !important;
     visibility: visible !important;
     z-index: 1 !important;
-    padding: clamp(28px,5vw,40px) clamp(18px,4vw,24px) !important;
+    padding: var(--raz-32-48) var(--raz-16-24) !important;
     border: 1px solid rgba(10,10,10,.1) !important;
   }
 
   /* Panel typography */
   .wwd__panel-title {
-    font-size: clamp(22px,6vw,32px);
+    font-size: var(--s-kartica);
   }
   .wwd__panel-body {
-    font-size: 14px;
+    font-size: var(--s-napomena);
     max-width: 100%;
-    margin-bottom: 20px;
+    margin-bottom: 24px;
   }
   .wwd__micro {
     grid-template-columns: 1fr 1fr;
     gap: 8px 12px;
   }
   .wwd__micro li {
-    font-size: 10px;
+    font-size: var(--s-napomena);
     padding-top: 8px;
   }
 
@@ -362,7 +362,7 @@ body {
      overrides here are mobile typography + tap-target polish.
   */
   .packages__title {
-    font-size: clamp(28px,8vw,48px);
+    font-size: var(--s-sekcija);
   }
 
   /* Category tabs — horizontal scroll keeps room for longer SR labels */
@@ -384,8 +384,8 @@ body {
   }
   .pkg-cat {
     flex-shrink: 0;
-    padding: 14px 18px;
-    font-size: 11px;
+    padding: 16px 16px;
+    font-size: var(--s-napomena);
   }
 
   /* Selector — vertical list of tier rows */
@@ -393,8 +393,8 @@ body {
     padding: 4px 0;
   }
   .pkg-sel__item {
-    padding: 18px 18px 16px 20px;
-    gap: 6px;
+    padding: 16px 16px 16px 24px;
+    gap: 8px;
     min-height: 64px;
   }
   .pkg-sel__item::before {
@@ -402,57 +402,57 @@ body {
     bottom: 10px;
   }
   .pkg-sel__item-name {
-    font-size: clamp(17px, 5vw, 20px);
+    font-size: var(--s-uvod);
   }
   .pkg-sel__item-price {
-    font-size: 11px;
+    font-size: var(--s-napomena);
   }
   .pkg-sel__item-tag {
-    font-size: 12px;
-    padding-left: 26px;
+    font-size: var(--s-napomena);
+    padding-left: 24px;
   }
   .pkg-sel__divider {
-    margin: 6px 18px 4px 20px;
+    margin: 8px 16px 4px 24px;
   }
 
   /* Detail panel */
   .pkg-detail {
-    padding: clamp(24px, 6vw, 40px) clamp(20px, 5vw, 32px);
+    padding: var(--raz-24-48) var(--raz-24-32);
   }
   .pkg-d__top {
-    margin-bottom: 18px;
+    margin-bottom: 16px;
   }
   .pkg-d__name {
-    font-size: clamp(24px,7vw,38px);
+    font-size: var(--s-sekcija);
   }
   .pkg-d__tagline {
-    font-size: 14px;
-    margin-top: 10px;
+    font-size: var(--s-napomena);
+    margin-top: 12px;
   }
   .pkg-d__bestfor {
-    margin-top: 14px;
-    padding: 9px 12px;
-    border-radius: 14px;
+    margin-top: 16px;
+    padding: 8px 12px;
+    border-radius: var(--ugao-kartica);
   }
   .pkg-d__bestfor-text {
-    font-size: 12.5px;
+    font-size: var(--s-napomena);
   }
   .pkg-d__price {
-    font-size: clamp(22px, 7vw, 32px);
+    font-size: var(--s-kartica);
   }
   .pkg-d__feature {
-    font-size: 13.5px;
-    padding: 11px 0;
+    font-size: var(--s-napomena);
+    padding: 12px 0;
   }
   .pkg-d__cta {
     width: 100%;
     justify-content: center;
-    padding: 14px 22px;
+    padding: 16px 24px;
   }
 
   /* Outro — stacks vertically, soft prompt full-width */
   .pkg-outro {
-    margin-top: 18px;
+    margin-top: 16px;
   }
   .pkg-help {
     width: 100%;
@@ -461,40 +461,40 @@ body {
   /* ── Process (homepage) ───────────────────── */
   /* Already 2col at 900px, 1col at 500px via misc.css */
   .process__n {
-    font-size: clamp(36px,10vw,56px);
+    font-size: var(--s-sekcija);
   }
   .process__title {
-    font-size: clamp(15px,4vw,20px);
+    font-size: var(--s-uvod);
   }
 
   /* ── Clients ──────────────────────────────── */
   /* Already 1col at 800px via misc.css */
   .clients__title {
-    font-size: clamp(22px,7vw,36px);
+    font-size: var(--s-sekcija);
   }
   .stat-n {
-    font-size: clamp(36px,9vw,56px);
+    font-size: var(--s-sekcija);
   }
 
   /* ── ForWhom ──────────────────────────────── */
   /* Already 1col at 700px via misc.css */
   .forwhom__col {
-    padding: clamp(24px,5vw,36px) 20px;
+    padding: var(--raz-24-32) 24px;
   }
 
   /* ── Addl (homepage) ──────────────────────── */
   /* Already 2col at 900px, 1col at 500px via misc.css */
   .addl__name {
-    font-size: clamp(16px,5vw,22px);
+    font-size: var(--s-uvod);
   }
 
   /* ── FAQ preview (homepage) ───────────────── */
   .faq__q h3 {
-    font-size: clamp(15px,4vw,18px);
+    font-size: var(--s-tekst);
   }
   .faq__ico {
     width: 28px; height: 28px;
-    font-size: 16px;
+    font-size: var(--s-dugme);
     flex-shrink: 0;
   }
   /*
@@ -513,16 +513,16 @@ body {
 
   /* ── CTA band ─────────────────────────────── */
   .cta-band {
-    padding: clamp(60px,10vw,100px) var(--gutter);
+    padding: var(--raz-64-96) var(--gutter);
   }
   .cta-band__title {
-    font-size: clamp(36px,9vw,60px);
-    margin-bottom: clamp(24px,5vw,40px);
+    font-size: var(--s-sekcija);
+    margin-bottom: var(--raz-24-48);
   }
   .cta-band__actions {
     flex-direction: column;
     align-items: center;
-    gap: 14px;
+    gap: 16px;
   }
   .cta-band__meta {
     flex-direction: column;
@@ -537,7 +537,7 @@ body {
   .footer__bottom {
     flex-direction: column;
     align-items: flex-start;
-    gap: 10px;
+    gap: 12px;
   }
   .footer__brand-desc {
     max-width: 100%;
@@ -548,15 +548,15 @@ body {
 
   /* ── Hero ─────────────────────────────────── */
   .usluge-hero {
-    padding-top: calc(56px + clamp(36px,7vw,56px));
-    padding-bottom: clamp(36px,6vw,56px);
+    padding-top: calc(64px + var(--raz-32-64));
+    padding-bottom: var(--raz-32-64);
   }
   .usluge-hero__title {
-    font-size: clamp(40px,10vw,68px);
-    margin-bottom: 20px;
+    font-size: var(--s-sekcija);
+    margin-bottom: 24px;
   }
   .usluge-hero__sub {
-    font-size: 15px;
+    font-size: var(--s-dugme);
     max-width: 100%;
   }
 
@@ -575,7 +575,7 @@ body {
     width: var(--gutter);
   }
   .svc-nav__item {
-    font-size: 10px;
+    font-size: var(--s-napomena);
     letter-spacing: .12em;
     min-height: 44px;
   }
@@ -583,21 +583,21 @@ body {
   /* ── Service sections ─────────────────────── */
   /* Already 1col at 960px via usluge.css */
   .svc-section {
-    padding: clamp(56px,8vw,80px) var(--gutter);
+    padding: var(--raz-64-96) var(--gutter);
   }
   .svc-section--primary {
-    padding-top: clamp(64px,10vw,96px);
-    padding-bottom: clamp(64px,10vw,96px);
+    padding-top: var(--raz-64-96);
+    padding-bottom: var(--raz-64-96);
   }
   .svc-text__title {
-    font-size: clamp(28px,8vw,48px);
-    margin-bottom: 18px;
+    font-size: var(--s-sekcija);
+    margin-bottom: 16px;
   }
   .svc-text__title--secondary {
-    font-size: clamp(24px,7vw,40px);
+    font-size: var(--s-sekcija);
   }
   .svc-text__body {
-    font-size: 15px;
+    font-size: var(--s-dugme);
     margin-bottom: 24px;
   }
   .svc-section__bg-n {
@@ -615,32 +615,32 @@ body {
   /* ── Additional services (usluge page) ─────── */
   /* Already 2col at 960px, 1col at 600px via usluge.css */
   .addl-svc {
-    padding: clamp(56px,8vw,80px) var(--gutter);
+    padding: var(--raz-64-96) var(--gutter);
   }
   .addl-svc__title {
-    font-size: clamp(24px,7vw,36px);
+    font-size: var(--s-sekcija);
   }
 
   /* ── Package teaser (usluge page) ─────────── */
   /* Already 1col at 960px via usluge.css */
   .pkg-teaser {
-    padding: clamp(56px,8vw,80px) var(--gutter);
+    padding: var(--raz-64-96) var(--gutter);
   }
   .pkg-teaser__title {
-    font-size: clamp(28px,8vw,48px);
+    font-size: var(--s-sekcija);
     margin-bottom: 32px;
   }
   .pkg-teaser__item {
-    padding: clamp(20px,4vw,32px);
+    padding: var(--raz-24-32);
   }
 
   /* ── Usluge process ───────────────────────── */
   /* Already 2col at 960px, 1col at 600px via usluge.css */
   .usluge-process {
-    padding: clamp(56px,8vw,80px) var(--gutter);
+    padding: var(--raz-64-96) var(--gutter);
   }
   .usluge-process__title {
-    font-size: clamp(24px,7vw,36px);
+    font-size: var(--s-sekcija);
   }
 
 
@@ -648,34 +648,34 @@ body {
 
   /* ── Hero ─────────────────────────────────── */
   .radovi-hero {
-    padding-top: calc(56px + clamp(36px,7vw,56px));
-    padding-bottom: clamp(36px,6vw,56px);
+    padding-top: calc(64px + var(--raz-32-64));
+    padding-bottom: var(--raz-32-64);
   }
   .radovi-hero__title {
-    font-size: clamp(40px,10vw,68px);
+    font-size: var(--s-sekcija);
   }
   .radovi-hero__lede {
     max-width: 100%;
   }
   .radovi-showcase {
-    padding-bottom: clamp(72px, 10vw, 120px);
+    padding-bottom: var(--raz-64-96);
   }
   .radovi-showcase__intro {
-    padding-top: clamp(22px, 4vw, 32px);
-    padding-bottom: clamp(32px, 5vw, 52px);
+    padding-top: var(--raz-24-32);
+    padding-bottom: var(--raz-32-48);
   }
   .radovi-showcase__title {
-    font-size: clamp(30px, 8vw, 50px);
+    font-size: var(--s-sekcija);
   }
   .work-card + .work-card {
-    margin-top: clamp(48px, 7vw, 72px);
-    padding-top: clamp(48px, 7vw, 72px);
+    margin-top: var(--raz-48-64);
+    padding-top: var(--raz-48-64);
   }
   .work-card__title {
-    font-size: clamp(32px, 9vw, 54px);
+    font-size: var(--s-sekcija);
   }
   .work-card__description {
-    font-size: 15px;
+    font-size: var(--s-dugme);
   }
   .work-card__browser-state {
     display: none;
@@ -687,38 +687,38 @@ body {
   /* ── Hero ─────────────────────────────────── */
   /* Already 1col at 900px via faq-page.css */
   .faq-hero {
-    padding-top: calc(56px + clamp(36px,6vw,52px));
-    padding-bottom: clamp(32px,5vw,52px);
+    padding-top: calc(64px + var(--raz-32-48));
+    padding-bottom: var(--raz-32-48);
   }
   .faq-hero__title {
-    font-size: clamp(32px,9vw,56px);
+    font-size: var(--s-sekcija);
   }
   .faq-hero__sub {
-    font-size: 15px;
+    font-size: var(--s-dugme);
   }
 
   /* ── Intro ────────────────────────────────── */
   /* Already 1col at 700px via faq-page.css */
   .faq-intro {
-    padding: clamp(40px,6vw,64px) var(--gutter);
+    padding: var(--raz-48-64) var(--gutter);
   }
   .faq-intro__text {
-    font-size: clamp(16px,4vw,20px);
+    font-size: var(--s-uvod);
   }
 
   /* ── Body ─────────────────────────────────── */
   .faq-body {
-    padding-bottom: clamp(60px,8vw,100px);
+    padding-bottom: var(--raz-64-96);
   }
   .faq-group {
-    padding-top: clamp(44px,7vw,72px);
-    margin-top: clamp(44px,7vw,72px);
+    padding-top: var(--raz-48-64);
+    margin-top: var(--raz-48-64);
   }
   .faq-group__n {
-    font-size: clamp(40px,10vw,64px);
+    font-size: var(--s-sekcija);
   }
   .faq-group__title {
-    font-size: clamp(20px,6vw,30px);
+    font-size: var(--s-kartica);
   }
   .faq-group__intro {
     max-width: 100%;
@@ -726,15 +726,15 @@ body {
 
   /* ── Accordion tap zones ──────────────────── */
   .faq-body .faq__q {
-    padding: clamp(18px,3vw,24px) 0;
+    padding: var(--raz-16-24) 0;
     gap: 16px;
   }
   .faq-body .faq__q h3 {
-    font-size: clamp(15px,4vw,18px);
+    font-size: var(--s-tekst);
   }
   .faq-body .faq__ico {
     width: 30px; height: 30px;
-    font-size: 16px;
+    font-size: var(--s-dugme);
     flex-shrink: 0;
   }
   /* Large ceiling so no answer clips (even multi-paragraph EN answers).
@@ -745,15 +745,15 @@ body {
 
   /* ── FAQ CTA ──────────────────────────────── */
   .faq-cta {
-    padding: clamp(60px,10vw,96px) var(--gutter);
+    padding: var(--raz-64-96) var(--gutter);
   }
   .faq-cta__title {
-    font-size: clamp(26px,8vw,44px);
+    font-size: var(--s-sekcija);
   }
   .faq-cta__actions {
     flex-direction: column;
     align-items: center;
-    gap: 14px;
+    gap: 16px;
   }
 
 
@@ -766,60 +766,60 @@ body {
      correct here to avoid ~8px of extra dead space.
   */
   .kontakt-hero {
-    padding-top: calc(56px + clamp(36px,6vw,52px));
-    padding-bottom: clamp(36px,5vw,56px);
+    padding-top: calc(64px + var(--raz-32-48));
+    padding-bottom: var(--raz-32-64);
   }
   .kontakt-hero__title {
-    font-size: clamp(32px,9vw,54px);
+    font-size: var(--s-sekcija);
   }
   .kontakt-hero__sub {
-    font-size: 15px;
+    font-size: var(--s-dugme);
   }
 
   /* Trust list stays visible on mobile (it's doing real conversion
      work). Tighten its internal rhythm. */
   .kontakt-trust__label {
-    margin-bottom: 14px;
+    margin-bottom: 16px;
   }
   .kontakt-trust li {
     padding: 12px 0;
-    gap: 14px;
+    gap: 16px;
   }
   .kontakt-trust__t {
-    font-size: 13px;
+    font-size: var(--s-napomena);
   }
 
   /* ── Main section ─────────────────────────── */
   .kontakt-main {
-    padding: clamp(52px,7vw,80px) var(--gutter);
+    padding: var(--raz-48-96) var(--gutter);
   }
   /* Grid already 1col at 1000px via kontakt.css */
 
   /* ── Form ─────────────────────────────────── */
   .kontakt-formhead {
-    font-size: 11px;
+    font-size: var(--s-napomena);
     letter-spacing: .18em;
     gap: 12px;
-    margin: clamp(6px,1vw,14px) 0 clamp(18px,3vw,24px);
+    margin: var(--raz-8-16) 0 var(--raz-16-24);
   }
   .kontakt-formhead__n {
-    font-size: 18px;
+    font-size: var(--s-tekst);
   }
   .kontakt-field {
-    margin-bottom: clamp(24px,5vw,36px);
+    margin-bottom: var(--raz-24-32);
   }
   .kontakt-field__label {
-    font-size: 11px;   /* match --t-xs token; 9px was unreadably small */
+    font-size: var(--s-napomena);   /* match --t-xs token; 9px was unreadably small */
     letter-spacing: .18em;
   }
   /* Validation error message: also bump from component's 9px to 11px */
   .kontakt-field__error {
-    font-size: 11px;
+    font-size: var(--s-napomena);
   }
   .kontakt-field__hint {
-    font-size: 11px;
+    font-size: var(--s-napomena);
     letter-spacing: .16em;
-    margin-top: 10px;
+    margin-top: 12px;
   }
   /* Row already 1col at 600px via kontakt.css */
 
@@ -829,8 +829,8 @@ body {
     padding-bottom: 12px;
   }
   .kontakt-pill + label {
-    font-size: 12px;
-    padding: 10px 14px;
+    font-size: var(--s-napomena);
+    padding: 12px 16px;
   }
 
   .proof-card__link,
@@ -848,80 +848,80 @@ body {
   .kontakt-submit {
     flex-direction: column;
     align-items: flex-start;
-    gap: 18px;
+    gap: 16px;
   }
   .kontakt-submit__meta {
     max-width: 100%;
-    gap: 10px;
+    gap: 12px;
   }
   .kontakt-submit__note {
-    font-size: 13px;
+    font-size: var(--s-napomena);
     line-height: 1.55;
   }
   .kontakt-submit__privacy {
-    font-size: 11px;
+    font-size: var(--s-napomena);
     letter-spacing: .16em;
   }
 
   /* ── Success state (mobile) ────────────────── */
   .kontakt-success {
-    padding: clamp(32px,7vw,56px) 0;
+    padding: var(--raz-32-64) 0;
   }
   .kontakt-success__title {
-    font-size: clamp(24px,7vw,36px);
+    font-size: var(--s-sekcija);
   }
   .kontakt-success__text {
-    font-size: 15px;
+    font-size: var(--s-dugme);
   }
   .kontakt-success__links {
     flex-direction: column;
-    gap: 14px;
+    gap: 16px;
     align-items: flex-start;
   }
 
   /* ── Info block ───────────────────────────── */
   .kontakt-info__title {
-    font-size: clamp(20px,6vw,28px);
+    font-size: var(--s-kartica);
   }
   .kontakt-step__n {
-    font-size: clamp(28px,8vw,40px);
+    font-size: var(--s-sekcija);
     width: 40px;
   }
   .kontakt-step {
-    gap: 14px;
+    gap: 16px;
   }
   .kontakt-info__note {
     max-width: 100%;
-    font-size: 13px;
+    font-size: var(--s-napomena);
   }
 
   /* ── Reassurance ──────────────────────────── */
   .kontakt-reassurance {
-    padding: clamp(36px,6vw,56px) var(--gutter);
+    padding: var(--raz-32-64) var(--gutter);
   }
   .kontakt-reassurance__inner {
     flex-direction: column;
     align-items: flex-start;
-    gap: clamp(20px,4vw,32px);
+    gap: var(--raz-24-32);
   }
   .kontakt-reassurance__text {
-    font-size: clamp(15px,4vw,18px);
+    font-size: var(--s-tekst);
   }
 
   /* ── Alt contact ──────────────────────────── */
   .kontakt-alt {
-    padding: clamp(36px,6vw,56px) var(--gutter);
+    padding: var(--raz-32-64) var(--gutter);
   }
   .kontakt-alt__email {
-    font-size: clamp(15px,4vw,18px);
+    font-size: var(--s-tekst);
   }
 
   /* ── Closing block ────────────────────────── */
   .kontakt-close {
-    padding: clamp(64px,10vw,100px) var(--gutter);
+    padding: var(--raz-64-96) var(--gutter);
   }
   .kontakt-close__title {
-    font-size: clamp(24px,7vw,40px);
+    font-size: var(--s-sekcija);
   }
 
 
@@ -932,22 +932,22 @@ body {
      matching the kontakt-hero collapse pattern at the same
      breakpoint. */
   .audit-intro {
-    padding: clamp(52px,7vw,80px) var(--gutter);
+    padding: var(--raz-48-96) var(--gutter);
   }
   .audit-intro__inner {
     grid-template-columns: 1fr;
-    gap: 36px;
+    gap: 32px;
   }
   .audit-intro__title {
     max-width: none;
-    font-size: clamp(26px,7vw,40px);
+    font-size: var(--s-sekcija);
   }
   .audit-intro__item {
     grid-template-columns: 40px 1fr;
-    padding: clamp(16px,4vw,22px) 0;
+    padding: var(--raz-16-24) 0;
   }
   .audit-intro__n {
-    font-size: clamp(24px,7vw,32px);
+    font-size: var(--s-kartica);
   }
 
   /* ── Includes: free + paid cards ──────────── */
@@ -955,36 +955,36 @@ body {
      keeps its visual weight; ordering stays Free → Paid so
      the page reads cheapest-option-first on mobile. */
   .audit-includes {
-    padding: clamp(52px,7vw,80px) var(--gutter);
+    padding: var(--raz-48-96) var(--gutter);
   }
   .audit-includes__grid {
     grid-template-columns: 1fr;
   }
   .audit-includes__head {
-    margin-bottom: clamp(32px,5vw,48px);
+    margin-bottom: var(--raz-32-48);
   }
   .audit-card {
-    padding: clamp(24px,5vw,32px);
+    padding: var(--raz-24-32);
   }
   .audit-card__title {
-    font-size: clamp(22px,6vw,28px);
+    font-size: var(--s-kartica);
   }
   .audit-card__list li {
-    font-size: 13.5px;
+    font-size: var(--s-napomena);
   }
 
   /* ── Pricing strip ────────────────────────── */
   /* Three-column strip stacks; row gap dominates over the
      desktop column gap. */
   .audit-pricing {
-    padding: clamp(36px,6vw,56px) var(--gutter);
+    padding: var(--raz-32-64) var(--gutter);
   }
   .audit-pricing__inner {
     grid-template-columns: 1fr;
-    gap: 22px;
+    gap: 24px;
   }
   .audit-pricing__value {
-    font-size: clamp(24px,7vw,34px);
+    font-size: var(--s-kartica);
   }
 
 }
@@ -997,8 +997,8 @@ body {
 
   /* ── Global spacing tighten ───────────────── */
   .section {
-    padding-top: clamp(44px,10vw,64px);
-    padding-bottom: clamp(44px,10vw,64px);
+    padding-top: var(--raz-48-64);
+    padding-bottom: var(--raz-48-64);
   }
 
   /* ── Navigation ───────────────────────────── */
@@ -1006,20 +1006,20 @@ body {
     padding: 0 16px;
   }
   .nav__logo {
-    font-size: 17px;
+    font-size: var(--s-tekst);
   }
   .nav__mobile {
-    font-size: clamp(26px,8vw,36px);
-    gap: 18px;
+    font-size: var(--s-sekcija);
+    gap: 16px;
   }
 
   /* ── Homepage hero ───────────────────────── */
   .hero__headline {
-    font-size: clamp(36px,11vw,52px);
+    font-size: var(--s-sekcija);
     max-width: 100%;
   }
   .hero__sub {
-    font-size: 14px;
+    font-size: var(--s-napomena);
   }
   /*
      Full-width primary CTA at ≤479px — mirrors the CTA band and
@@ -1030,7 +1030,7 @@ body {
     flex-direction: column;
     align-items: stretch;
     width: 100%;
-    gap: 14px;
+    gap: 16px;
   }
   .hero__actions .btn-primary {
     width: 100%;
@@ -1043,17 +1043,17 @@ body {
 
   /* ── Manifesto ────────────────────────────── */
   .manifesto__title {
-    font-size: clamp(28px,10vw,44px);
+    font-size: var(--s-sekcija);
   }
 
   /* ── Services cards ───────────────────────── */
   .svc-card__name {
-    font-size: clamp(22px,8vw,32px);
+    font-size: var(--s-kartica);
   }
 
   /* ── Packages ─────────────────────────────── */
   .packages__title {
-    font-size: clamp(24px,9vw,40px);
+    font-size: var(--s-sekcija);
   }
   /*
      At very narrow widths the selector row's 3-col grid (num · name · price)
@@ -1073,10 +1073,10 @@ body {
     padding-left: 0;
   }
   .pkg-d__name {
-    font-size: clamp(20px,7vw,30px);
+    font-size: var(--s-kartica);
   }
   .pkg-d__price {
-    font-size: clamp(18px,6vw,26px);
+    font-size: var(--s-kartica);
   }
   .pkg-d__bestfor {
     width: 100%;
@@ -1084,10 +1084,10 @@ body {
 
   /* ── CTA band ─────────────────────────────── */
   .cta-band {
-    padding: clamp(52px,10vw,80px) var(--gutter);
+    padding: var(--raz-48-96) var(--gutter);
   }
   .cta-band__title {
-    font-size: clamp(30px,10vw,48px);
+    font-size: var(--s-sekcija);
   }
   .cta-band__actions {
     width: 100%;
@@ -1105,37 +1105,37 @@ body {
 
   /* ── Footer ───────────────────────────────── */
   .footer {
-    padding-top: clamp(44px,8vw,64px);
+    padding-top: var(--raz-48-64);
   }
   .footer__brand-name {
-    font-size: clamp(18px,6vw,24px);
+    font-size: var(--s-kartica);
   }
 
   /* ── Usluge hero ──────────────────────────── */
   .usluge-hero__title {
-    font-size: clamp(36px,11vw,56px);
+    font-size: var(--s-sekcija);
   }
 
   /* ── Usluge service sections ──────────────── */
   .svc-text__title {
-    font-size: clamp(24px,9vw,40px);
+    font-size: var(--s-sekcija);
   }
   .svc-text__title--secondary {
-    font-size: clamp(22px,8vw,34px);
+    font-size: var(--s-kartica);
   }
 
   /* ── Radovi hero ──────────────────────────── */
   .radovi-hero__title {
-    font-size: clamp(36px,11vw,56px);
+    font-size: var(--s-sekcija);
   }
   .radovi-showcase__title {
-    font-size: clamp(28px,9vw,40px);
+    font-size: var(--s-sekcija);
   }
   .work-card__title {
-    font-size: clamp(28px,10vw,42px);
+    font-size: var(--s-sekcija);
   }
   .work-card__browser-address {
-    padding: 9px 12px;
+    padding: 8px 12px;
   }
   .work-card__preview-note {
     left: 16px;
@@ -1145,27 +1145,27 @@ body {
 
   /* ── FAQ hero ─────────────────────────────── */
   .faq-hero__title {
-    font-size: clamp(28px,10vw,44px);
+    font-size: var(--s-sekcija);
   }
   .faq-group__title {
-    font-size: clamp(18px,6vw,26px);
+    font-size: var(--s-kartica);
   }
   .faq-cta__title {
-    font-size: clamp(22px,8vw,36px);
+    font-size: var(--s-sekcija);
   }
 
   /* ── Kontakt hero ─────────────────────────── */
   .kontakt-hero__title {
-    font-size: clamp(28px,10vw,44px);
+    font-size: var(--s-sekcija);
   }
   .kontakt-close__title {
-    font-size: clamp(22px,8vw,34px);
+    font-size: var(--s-kartica);
   }
 
   /* ── Kontakt pills ────────────────────────── */
   .kontakt-pill + label {
-    font-size: 11px;
-    padding: 9px 12px;
+    font-size: var(--s-napomena);
+    padding: 8px 12px;
   }
 
   /* ── Submit button ────────────────────────── */
@@ -1176,7 +1176,7 @@ body {
 
   /* ── FAQ body accordion ───────────────────── */
   .faq-body .faq__q h3 {
-    font-size: 14px;
+    font-size: var(--s-napomena);
   }
 
 
@@ -1184,9 +1184,9 @@ body {
 
   /* Small-mobile typography tightening for new audit sections.
      Keeps headline weights legible without overflow at ≤479px. */
-  .audit-intro__title  { font-size: clamp(24px, 7vw, 36px); }
-  .audit-card__title   { font-size: clamp(20px, 6vw, 28px); }
-  .audit-pricing__value{ font-size: clamp(22px, 7vw, 32px); }
-  .audit-pricing__cell { gap: 6px; }
+  .audit-intro__title  { font-size: var(--s-sekcija); }
+  .audit-card__title   { font-size: var(--s-kartica); }
+  .audit-pricing__value{ font-size: var(--s-kartica); }
+  .audit-pricing__cell { gap: 8px; }
 
 }
