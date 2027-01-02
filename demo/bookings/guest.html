@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Guest request, example</title><link rel="icon" href="data:,"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&display=swap"><link rel="stylesheet" href="../rezervacije/panel.css"></head>
+<body><div class="pr"><a href="../../en/pages/booking-system.html">← Studio One</a><span>This is an example. What you type stays in your browser.</span><a href="index.html">Open the owner’s panel</a></div>
+<main class="g"><h1>Send a booking request</h1><p class="sit">This is how a guest sends a request from your website. Booked apartments are not offered.</p>
+<form id="f"><div class="po"><label>Arrival<input type="date" name="od" required></label><label>Departure<input type="date" name="do" required></label></div>
+<label>Apartment<select name="soba" required></select></label>
+<div class="po"><label>Name<input name="ime" maxlength="60" required value="Test guest"></label><label>Guests<input name="gostiju" type="number" min="1" max="4" value="2" required></label></div>
+<label>Message<textarea name="poruka" rows="3" maxlength="500">Is there parking?</textarea></label>
+<p class="greska" role="alert" hidden></p><button class="d d--g">Send the test request</button></form>
+<section class="ok" id="ok" role="status" hidden><h2>Your request is in the panel</h2><p>Open the panel and reply as the owner.</p><a class="d d--g" href="index.html">Open the owner’s panel</a></section></main>
+<script src="baza.js"></script><script>
+const f=document.getElementById('f'),g=f.querySelector('.greska'),D=BAZA.danas(),dugme=f.querySelector('button');f.od.min=D;f.od.value=BAZA.plus(D,30);f.do.value=BAZA.plus(D,33);
+function puni(){f.do.min=BAZA.plus(f.od.value||D,1);if(f.do.value<=f.od.value)f.do.value=f.do.min;const pre=f.soba.value,l=BAZA.slobodni(f.od.value,f.do.value);f.soba.replaceChildren(...l.map(s=>new Option(s.naziv+', sleeps '+s.mesta,s.id)));if(l.some(s=>s.id==pre))f.soba.value=pre;dugme.disabled=!l.length;g.hidden=!!l.length;g.textContent='No apartments are available for these dates.';mesta()}
+function mesta(){const s=f.soba.selectedOptions[0];if(s)f.gostiju.max=s.text.split('sleeps ')[1]}
+f.od.onchange=f.do.onchange=puni;f.soba.onchange=mesta;puni();
+f.onsubmit=async e=>{e.preventDefault();try{await BAZA.api('rezervacije','POST',{izvor:'sajt',status:'novo',od:f.od.value,do:f.do.value,sobe:[+f.soba.value],ime:f.ime.value.trim(),gostiju:+f.gostiju.value,poruka:f.poruka.value.trim(),email:'guest@demo.example',telefon:'',beleska:'',cena:null,jezik:'en'});f.hidden=true;document.getElementById('ok').hidden=false}catch(x){g.textContent=x.message;g.hidden=false}};
+</script></body></html>
